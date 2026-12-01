@@ -57,6 +57,15 @@ alter table public.planes enable row level security;
 drop policy if exists "plan: leer el propio" on public.planes;
 create policy "plan: leer el propio" on public.planes for select to authenticated using ((select auth.uid()) = usuario);
 
+-- Permisos explícitos. Los proyectos de Supabase creados desde mayo de 2026 ya no exponen las tablas nuevas
+-- automáticamente; sin estas líneas el navegador recibe "permission denied" (código 42501).
+-- RLS sigue decidiendo QUÉ filas ve cada quien; estos permisos solo deciden QUÉ operaciones existen.
+revoke all on public.perfiles from anon, authenticated;
+revoke all on public.planes   from anon, authenticated;
+grant select, insert, update on public.perfiles to authenticated;   -- sin DELETE: el perfil no se borra desde el navegador
+grant select                 on public.planes   to authenticated;   -- solo lectura del propio plan
+grant all on public.perfiles, public.planes to service_role;         -- reservado al servidor (pagos premium)
+
 -- Vista para el administrador (solo desde el panel de Supabase): usuarios registrados con su perfil
 create or replace view public.registrados with (security_invoker = true) as
   select u.email, u.created_at as registrado, u.last_sign_in_at as ultimo_ingreso,
