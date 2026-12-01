@@ -96,6 +96,8 @@ muchos menos artículos, no se publica nada.
 | `plantillas/` | CSS y JS del sitio (marca navy/oro de Tribudata.co). |
 | `data/fuente*/` | Última copia de los archivos del normograma (una carpeta por norma). |
 | `data/doctrina/` | Fichas de los conceptos y oficios DIAN, un archivo por año. |
+| `plantillas/cuenta.js`, `plantillas/supabase.js` | Registro gratuito (avisos, ingreso con Google o código, perfil) y la biblioteca de Supabase (MIT). |
+| `data/cuenta.json`, `supabase/esquema.sql` | Configuración del registro y tablas de Supabase con seguridad por filas. |
 | `scripts/ctcp.py` | Conceptos y orientaciones técnicas del CTCP: texto de los PDF (OCR si son escaneados), citas y fichas. |
 | `data/ctcp/`, `data/ctcp_txt/`, `data/ctcp_meta.json` | Fichas por año, texto de cada concepto y catálogo del CTCP. |
 | `.github/workflows/actualizar.yml` | Programación y publicación automática. |
@@ -117,11 +119,72 @@ tribudata.co está hecho en Google Sites, que no aloja archivos propios. Por eso
 5. DNS del dominio (donde se administra tribudata.co): registro **CNAME** `estatuto` → `tribudata.github.io`.
 6. *Settings → Pages → Custom domain*: `estatuto.tribudata.co` → Save; cuando el certificado esté listo,
    marcar **Enforce HTTPS**.
-7. En Google Sites: agregar al menú un vínculo a `https://estatuto.tribudata.co/` (y, si se quiere, el
-   buscador incrustado de `incrustar_google_sites.html`) y publicar.
+7. En Google Sites, para mostrar el Estatuto completo (intro, buscador, índice y vista rápida) dentro de una
+   página: *Insertar → Incorporar → Por URL* → `https://estatuto.tribudata.co/` → **Página completa** →
+   *Insertar*, y estirar el recuadro a todo el alto. Si esa opción no aparece, usar *Código incorporado* con
+   `incrustar_pagina_completa_google_sites.html`. El buscador pequeño de `incrustar_google_sites.html` solo
+   sirve como acceso rápido: Google Sites obliga a abrir sus resultados en una pestaña nueva.
 
 Para otro dominio, defina la variable del repositorio `BASE_URL` (*Settings → Secrets and variables →
 Actions → Variables*).
+
+## Registro gratuito (Supabase)
+
+La herramienta es gratuita, pero pide registrarse para cuidar el servicio:
+
+* `plantillas/cuenta.js` cuenta el tiempo de uso real (pestaña visible) en todas las páginas. Cada 2 minutos propone
+  registrarse; los 4 primeros avisos se pueden cerrar ("Ahora no") y el 5.º ya es obligatorio. Todos aclaran que el
+  registro y el uso siguen siendo gratis. Quien ya se registró no vuelve a ver avisos; el botón "Ingresar" de la barra
+  permite entrar en cualquier momento.
+* Ingreso sin contraseñas: **Google** o un **código de 6 dígitos** enviado al correo (funciona también dentro de
+  Google Sites, donde Google se abre en una ventana emergente).
+* Tras el primer ingreso se pide nombre completo, profesión o perfil y celular (opcional; `celular_obligatorio` en
+  `data/cuenta.json` lo vuelve obligatorio), con la autorización de tratamiento de datos (Ley 1581 de 2012, obligatoria)
+  y, aparte, la de recibir ofertas (opcional). La política queda en `privacidad.html`.
+* Datos en Supabase con seguridad por filas (`supabase/esquema.sql`): cada usuario solo lee y escribe su propio perfil;
+  el plan (`gratis` / `premium`) solo lo cambia el servidor, nunca el navegador. La vista `registrados` (solo desde el
+  panel de Supabase) lista a los usuarios con su perfil.
+* Con `supabase_url` y `supabase_clave_publica` vacíos en `data/cuenta.json` el registro queda **apagado** y el sitio
+  funciona como antes. Para probarlo sin servidor: `ET_REGISTRO_DEMO=1 python scripts/construir_sitio.py` (código 123456).
+
+Límites de esta protección: el sitio es estático, así que el aviso detiene el uso normal pero no a alguien que borre
+los datos del navegador o descargue los archivos JSON directamente. Cuando haya contenido premium, ese contenido debe
+servirse desde Supabase (tablas protegidas por RLS o funciones), no desde los archivos públicos del sitio.
+
+### Configuración (una sola vez)
+
+1. **Proyecto.** En [supabase.com](https://supabase.com) → *New project* (región *South America (São Paulo)*). Guarde la
+   contraseña de la base de datos.
+2. **Tablas.** *SQL Editor* → *New query* → pegue `supabase/esquema.sql` → *Run*.
+3. **Direcciones.** *Authentication → URL Configuration*: *Site URL* `https://estatuto.tribudata.co` y en
+   *Redirect URLs* agregue `https://estatuto.tribudata.co/**`.
+4. **Código por correo.** *Authentication → Emails → Templates*: en **Magic Link** y en **Confirm signup** ponga como
+   asunto "Tu código de acceso al Estatuto Tributario" y como cuerpo:
+   ```html
+   <h2>Tu código de acceso</h2>
+   <p>Escribe este código en el Estatuto Tributario de Tribudata.co:</p>
+   <p style="font-size:30px;font-weight:700;letter-spacing:6px">{{ .Token }}</p>
+   <p>Vence en una hora. Si no lo pediste, ignora este correo.</p>
+   ```
+5. **Correo propio (obligatorio para producción).** El correo incluido en Supabase solo envía 2 mensajes por hora.
+   *Authentication → Emails → SMTP Settings* → *Enable custom SMTP* con un proveedor (Brevo, Resend, Amazon SES…) y un
+   remitente como `no-responder@tribudata.co` (el proveedor indica los registros DNS SPF/DKIM). Luego en
+   *Authentication → Rate Limits* suba el límite de correos por hora (por ejemplo 100).
+6. **Google.** En [console.cloud.google.com](https://console.cloud.google.com): *APIs y servicios → Pantalla de
+   consentimiento de OAuth* (externa; nombre "Tribudata.co – Estatuto Tributario"; dominio autorizado `tribudata.co`;
+   permisos `email`, `profile`, `openid`) → *Credenciales → Crear ID de cliente de OAuth → Aplicación web*:
+   orígenes autorizados `https://estatuto.tribudata.co`; URI de redireccionamiento autorizado la *Callback URL* que
+   muestra Supabase en *Authentication → Sign In / Providers → Google* (`https://<proyecto>.supabase.co/auth/v1/callback`).
+   Copie el ID y el secreto de cliente en ese proveedor de Supabase y actívelo. (Para no usar Google: `"google": false`.)
+7. **Claves.** *Project Settings → API Keys*: copie la *Project URL* y la clave **pública** (`anon` / *publishable*) en
+   `data/cuenta.json` → `supabase_url` y `supabase_clave_publica`. **Nunca** la clave `service_role` / *secret* (el
+   constructor se niega a publicarla). Complete también `contacto`, `responsable_identificacion` (NIT o cédula) y
+   `domicilio`, que aparecen en la política de datos.
+8. *Commit* y *Push*: el flujo publica el sitio con el registro activo.
+
+Pagos premium (más adelante): la pasarela (Wompi, Mercado Pago, ePayco…) avisa del pago a una *Edge Function* de
+Supabase que, con la clave secreta guardada solo en Supabase, escribe `plan = 'premium'` y `vence` en `public.planes`.
+El navegador ya lee ese plan (`window.ETC_CUENTA.actual().plan`).
 
 ## Uso local
 

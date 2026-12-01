@@ -17,6 +17,7 @@ Uso: python scripts/construir_sitio.py [--base-url https://estatuto.tribudata.co
 import argparse
 import html as H
 import json
+import os
 import re
 import shutil
 import sys
@@ -232,6 +233,118 @@ DOCS_JS = json.dumps(dict({k: {"prefijo": v["prefijo"], "dir": v["dir"], "corto"
                                 "nombre": "Conceptos del Consejo Técnico de la Contaduría Pública"}), ensure_ascii=False, separators=(",", ":"))
 
 
+def _cuenta_cfg() -> dict:
+    """Configuración del registro gratuito (data/cuenta.json); sin URL ni clave de Supabase queda apagado."""
+    ruta = RAIZ / "data" / "cuenta.json"
+    cfg = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else {}
+    cfg = {k: v for k, v in cfg.items() if not k.startswith("_")}
+    for k in ("supabase_url", "supabase_clave_publica"):     # también se pueden pasar como secretos del flujo
+        cfg[k] = os.environ.get("ET_" + k.upper(), cfg.get(k, "")) or ""
+    if os.environ.get("ET_REGISTRO_DEMO") == "1":
+        cfg["demo"] = True
+    clave = cfg.get("supabase_clave_publica") or ""
+    secreta = clave.startswith("sb_secret_")
+    if clave.count(".") == 2:                                  # clave antigua en formato JWT: revisar el rol
+        import base64
+        try:
+            carga = clave.split(".")[1]
+            secreta = secreta or '"service_role"' in base64.urlsafe_b64decode(carga + "=" * (-len(carga) % 4)).decode("utf-8", "ignore")
+        except Exception:  # noqa: BLE001
+            pass
+    if secreta:
+        raise SystemExit("data/cuenta.json: esa es la clave SECRETA de Supabase; use la clave pública (anon / publishable).")
+    return cfg
+
+
+ACCESO_JS = r"""(function(){
+  var m=document.getElementById("m"),CFG=window.ETC_CUENTA_CFG||{};
+  var h=new URLSearchParams(location.hash.slice(1)),q=new URLSearchParams(location.search);
+  var err=h.get("error_description")||q.get("error_description"),at=h.get("access_token"),rt=h.get("refresh_token");
+  var volver=function(){var v=null;try{v=sessionStorage.getItem("etc_volver");sessionStorage.removeItem("etc_volver")}catch(e){}
+    location.replace(v&&v.indexOf(location.origin+"/")===0?v:"index.html")};
+  if(err){m.textContent="No se pudo completar el ingreso: "+err;return}
+  if(!at||!rt){m.textContent="El enlace de ingreso está incompleto o venció. Vuelve a intentarlo desde el Estatuto.";return}
+  history.replaceState(null,"",location.pathname+location.search);
+  if(q.get("ventana")==="1"&&window.opener&&!window.opener.closed){
+    try{window.opener.postMessage({tipo:"etc-sesion",access_token:at,refresh_token:rt},location.origin);
+      m.textContent="Listo. Ya puedes cerrar esta ventana.";setTimeout(function(){window.close()},400);return}catch(e){}
+  }
+  var s=document.createElement("script");s.src="assets/supabase.js";
+  s.onload=function(){
+    var c=window.supabase.createClient(CFG.supabase_url,CFG.supabase_clave_publica,{auth:{flowType:"implicit",persistSession:true,autoRefreshToken:true,detectSessionInUrl:false,storageKey:"etc-sesion"}});
+    c.auth.setSession({access_token:at,refresh_token:rt}).then(function(r){if(r.error){m.textContent="No se pudo completar el ingreso: "+r.error.message;return}volver()});
+  };
+  s.onerror=function(){m.textContent="No se pudo cargar el servicio de registro."};
+  document.head.appendChild(s);
+})();"""
+
+
+def paginas_cuenta():
+    """privacidad.html (política de tratamiento de datos) y acceso.html (regreso del ingreso con Google)."""
+    if not CUENTA_ACTIVA:
+        for f in ("privacidad.html", "acceso.html"):
+            (SITE / f).unlink(missing_ok=True)
+        return
+    c = CUENTA
+    resp = E(c.get("responsable") or "Tribudata.co")
+    ident = E(c.get("responsable_identificacion") or "")
+    contacto = c.get("contacto") or ""
+    if not contacto:
+        print("AVISO: data/cuenta.json no tiene correo de contacto; la política de datos lo mostrará como pendiente.")
+    correo = f'<a href="mailto:{E(contacto)}">{E(contacto)}</a>' if contacto else "<b>[correo de contacto pendiente]</b>"
+    cuerpo = f"""<article class="articulo politica-datos">
+<header class="art-cab"><p class="art-num">{MARCA}</p><h1>Política de tratamiento de datos personales</h1></header>
+<p class="bajada">Versión {E(c.get("version_politica", "1.0"))} · Ley 1581 de 2012 y Decreto 1074 de 2015 (Capítulo 25).</p>
+<h3>1. Responsable del tratamiento</h3>
+<p>{resp}{", " + ident if ident else ""}, con domicilio en {E(c.get("domicilio") or "Colombia")}. Correo para consultas y reclamos: {correo}.</p>
+<h3>2. Datos que recogemos</h3>
+<p>Al registrarse en el Estatuto Tributario de {MARCA} recogemos: correo electrónico, nombre completo, profesión o perfil,
+número de celular (si usted lo suministra) y la constancia de su autorización (fecha y versión de esta política).
+Si ingresa con Google recibimos de Google su correo y su nombre. No pedimos datos sensibles ni datos de menores de edad.
+El servicio guarda además en su navegador el tiempo de uso y sus preferencias (tema, favoritos), que no se envían a nuestros servidores.</p>
+<h3>3. Finalidades</h3>
+<ul>
+<li>Crear y administrar su cuenta gratuita y permitirle el acceso a la herramienta.</li>
+<li>Proteger el servicio: prevenir el uso abusivo o automatizado y mantener la seguridad.</li>
+<li>Enviarle comunicaciones sobre el servicio (cambios, seguridad, condiciones de uso).</li>
+<li>Elaborar estadísticas agregadas y anónimas de uso por perfil para mejorar la herramienta.</li>
+<li>Solo si usted lo autoriza aparte: enviarle novedades y ofertas, incluidas las de planes premium. Puede retirar esta autorización en cualquier momento.</li>
+</ul>
+<h3>4. Encargados y transmisión de datos</h3>
+<p>Los datos se alojan en Supabase (autenticación y base de datos), y los correos de acceso se envían por medio de un proveedor de correo
+electrónico. Estos encargados pueden tener servidores fuera de Colombia; tratan los datos solo por cuenta de {resp}, para las finalidades
+anteriores y con medidas de seguridad. No vendemos ni cedemos sus datos a terceros.</p>
+<h3>5. Derechos del titular</h3>
+<p>Usted puede, de forma gratuita: conocer, actualizar y rectificar sus datos; pedir prueba de la autorización; ser informado del uso que se les ha dado;
+revocar la autorización o pedir la supresión de sus datos cuando no exista un deber legal o contractual de conservarlos; y presentar quejas
+ante la Superintendencia de Industria y Comercio (artículo 8 de la Ley 1581 de 2012), después de agotar el trámite de consulta o reclamo ante {resp}.</p>
+<h3>6. Cómo ejercerlos</h3>
+<p>Escriba a {correo} desde el correo con el que se registró. Las consultas se atienden en un máximo de diez (10) días hábiles y los reclamos
+en un máximo de quince (15) días hábiles, en los términos de los artículos 14 y 15 de la Ley 1581 de 2012.</p>
+<h3>7. Seguridad</h3>
+<p>El acceso no usa contraseñas: se hace con Google o con un código de un solo uso enviado a su correo. La comunicación va cifrada (HTTPS) y cada
+usuario solo puede leer y modificar su propio registro.</p>
+<h3>8. Conservación y vigencia</h3>
+<p>Conservamos los datos mientras su cuenta esté activa o hasta que usted pida su supresión. Esta política rige desde su publicación; cualquier
+cambio sustancial se informará en esta página y, si cambia las finalidades, se le pedirá una nueva autorización.</p>
+</article>"""
+    (SITE / "privacidad.html").write_text(
+        pagina(f"Tratamiento de datos personales — {MARCA}", "Política de tratamiento de datos personales del Estatuto Tributario de Tribudata.co",
+               cuerpo, "", BASE_URL + "privacidad.html", meta=DOCS["et"]["meta"]), encoding="utf-8")
+    (SITE / "acceso.html").write_text(f"""<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Ingresando… — {MARCA}</title>{TEMA_HEAD}<link rel="icon" href="{FAVICON}">
+<style>body{{margin:0;min-height:100vh;display:grid;place-items:center;font:16px system-ui,sans-serif;background:#F4F5F7;color:#151C27}}
+[data-tema="oscuro"] body{{background:#191A1A;color:#E6E7E5}}p{{max-width:420px;padding:24px;text-align:center;line-height:1.5}}</style>
+</head><body><p id="m">Completando el ingreso…</p>
+<script>window.ETC_CUENTA_CFG={CUENTA_JS};</script><script>{ACCESO_JS}</script></body></html>""", encoding="utf-8")
+
+
+CUENTA = _cuenta_cfg()
+CUENTA_ACTIVA = bool(CUENTA.get("supabase_url") and CUENTA.get("supabase_clave_publica")) or bool(CUENTA.get("demo"))
+CUENTA_JS = json.dumps(CUENTA, ensure_ascii=False, separators=(",", ":"))
+
+
 def pagina(titulo, desc, cuerpo, prefijo, canonical, clase="", extra_head="", doc="et", meta=None):
     corte = E(meta["corte_normograma"]) if meta else ""
     return f"""<!DOCTYPE html>
@@ -264,7 +377,7 @@ def pagina(titulo, desc, cuerpo, prefijo, canonical, clase="", extra_head="", do
     <form class="buscador-barra" action="{prefijo}index.html" method="get" role="search" autocomplete="off">
       <input type="search" name="q" placeholder="Buscar en ET, DUR, Res. 227, doctrina DIAN, Consejo de Estado y CTCP…" aria-label="Buscar en el Estatuto Tributario, el Decreto 1625 y la Resolución 227" aria-autocomplete="list">
     </form>
-    {BTN_TEMA}
+    {BTN_TEMA}{'<span class="cuenta-barra"></span>' if CUENTA_ACTIVA else ''}
     <a class="btn-inicio" href="{prefijo}index.html" title="Volver al inicio">{CASA}<span>Inicio</span></a>
   </div>
 </header>
@@ -288,12 +401,12 @@ def pagina(titulo, desc, cuerpo, prefijo, canonical, clase="", extra_head="", do
     {" · ".join(f'<a href="{BASE_DOCS}{v["archivo"]}.htm" target="_blank" rel="noopener">{E(v["nombre"])}</a>' for v in DOCINFO.values())}
     (texto, notas de vigencia, concordancias, doctrina y jurisprudencia).
     Última actualización de la fuente: {corte}. Jurisprudencia: relatorías del Consejo de Estado (SAMAI · Mi Relatoría y relatoría tradicional), Sección Cuarta.</p>
-    <p>Herramienta de consulta. No sustituye las ediciones oficiales publicadas en el Diario Oficial. · <a href="{prefijo}novedades.html">Novedades</a> · <a href="{prefijo}preliminar.html">Advertencias</a></p>
+    <p>Herramienta de consulta. No sustituye las ediciones oficiales publicadas en el Diario Oficial. · <a href="{prefijo}novedades.html">Novedades</a> · <a href="{prefijo}preliminar.html">Advertencias</a>{f' · <a href="{prefijo}privacidad.html">Tratamiento de datos personales</a>' if CUENTA_ACTIVA else ''}</p>
     <p class="pie-marca">{MARCA} · Asesoría Tributaria y Analítica de Datos</p>
   </div>
 </footer>
 <script>window.ETC_DOCS={DOCS_JS};</script>
-<script src="{prefijo}assets/app.js" defer></script>
+<script src="{prefijo}assets/app.js" defer></script>{f'<script>window.ETC_CUENTA_CFG={CUENTA_JS};</script><script src="{prefijo}assets/cuenta.js" defer></script>' if CUENTA_ACTIVA else ''}
 </body>
 </html>
 """
@@ -890,8 +1003,9 @@ def main():
     if origen_graf.exists() and any(origen_graf.iterdir()):
         shutil.copytree(origen_graf, SITE / "graficas", dirs_exist_ok=True)
         graf = {p.name for p in origen_graf.iterdir()}
-    for f in ("estilos.css", "app.js"):
+    for f in ("estilos.css", "app.js", "cuenta.js", "supabase.js"):
         shutil.copy(PLANTILLAS / f, SITE / "assets" / f)
+    paginas_cuenta()
 
     # ---- páginas de artículos (todas las normas)
     for doc, info in DOCINFO.items():

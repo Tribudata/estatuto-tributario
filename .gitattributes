@@ -1,0 +1,7 @@
+# Finales de línea: LF en todo el repositorio (GitHub Actions corre en Linux);
+# CRLF solo para los .bat de Windows. Evita el aviso "LF will be replaced by CRLF".
+* text=auto eol=lf
+*.bat text eol=crlf
+*.gz binary
+*.pdf binary
+*.png binary

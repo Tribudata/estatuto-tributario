@@ -37,7 +37,8 @@ def main():
     (OUT / "paquetes").mkdir(parents=True)
     shutil.copytree(SITE / "assets", OUT / "assets")
     shutil.copytree(SITE / "data", OUT / "data")
-    for f in ["index.html", "disposiciones-finales.html", "novedades.html"] + [v["pre"] for v in DOCUMENTOS.values()]:
+    extra = [f for f in ("privacidad.html", "acceso.html") if (SITE / f).exists()]   # registro gratuito
+    for f in ["index.html", "disposiciones-finales.html", "novedades.html"] + [v["pre"] for v in DOCUMENTOS.values()] + extra:
         h = enlaces((SITE / f).read_text(encoding="utf-8")).replace('<body class="', '<body data-preview="1" class="')
         (OUT / f).write_text(h, encoding="utf-8")
 
