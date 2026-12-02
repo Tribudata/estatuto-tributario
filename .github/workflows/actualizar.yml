@@ -58,7 +58,10 @@ jobs:
       - name: Consultar normograma DIAN
         id: sync
         env:
-          ET_CTCP_HIST: "450"          # conceptos antiguos del CTCP que se completan con OCR en cada corrida
+          # conceptos antiguos del CTCP (2014-2018, escaneados) que se completan con OCR: solo en las corridas programadas,
+          # para que un Push publique en pocos minutos. Cada corrida trabaja como máximo ET_CTCP_HIST_SEG segundos.
+          ET_CTCP_HIST: ${{ github.event_name == 'schedule' && '400' || '0' }}
+          ET_CTCP_HIST_SEG: "1800"
         # si el normograma no responde, igual se publica con los datos ya guardados en el repositorio
         continue-on-error: true
         run: |
@@ -75,6 +78,13 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add data/
           git commit -m "ET, DUR 1625 y Res. 227: sincronización con normograma DIAN ($(cat data/fuente/corte.txt | tr -d '\r'))" || echo "Sin cambios para guardar"
+          # si mientras corría la actualización alguien subió cambios (p. ej. desde GitHub Desktop), se integran y se reintenta;
+          # ante un conflicto en data/ prevalece lo que acaba de generar el robot
+          for intento in 1 2 3; do
+            if git push; then exit 0; fi
+            echo "El repositorio cambió durante la actualización: se integran los cambios y se reintenta ($intento/3)"
+            git pull --rebase -X theirs --autostash -q || { git rebase --abort; git pull --no-rebase -X ours --no-edit -q; }
+          done
           git push
 
       - name: ¿Publicar?

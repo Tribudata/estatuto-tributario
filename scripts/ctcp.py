@@ -457,6 +457,7 @@ def incremental(max_nuevos: int = 300) -> int:
 
 def _ocr_uno(args):
     g, pdf = args
+    os.environ["OMP_THREAD_LIMIT"] = "1"      # un hilo por tesseract: los procesos en paralelo ya ocupan los núcleos
     try:
         t, _ = a_texto(pdf)
     except Exception:  # noqa: BLE001
@@ -467,11 +468,27 @@ def _ocr_uno(args):
     return g, True
 
 
+def _bajar(s, url: str, limite: float = 60.0, maximo: int = 25_000_000):
+    """Descarga con tope de tiempo total (no solo de espera entre bloques) y de tamaño."""
+    import time
+    fin = time.time() + limite
+    with s.get(url, timeout=30, stream=True) as r:
+        if not r.ok:
+            return None
+        partes, n = [], 0
+        for b in r.iter_content(65536):
+            partes.append(b)
+            n += len(b)
+            if time.time() > fin or n > maximo:
+                return None
+        return b"".join(partes)
+
+
 def historico(max_docs: int = 400, desde: int = 2014) -> int:
     """Completa poco a poco los textos de los conceptos antiguos (2014-2018 son PDF escaneados: OCR).
 
-    Cada corrida baja como máximo max_docs PDF (pausado) y los convierte en texto en paralelo. Los conceptos ya
-    procesados quedan en data/ctcp_txt/ y no se vuelven a pedir; los que no dan texto se anotan en
+    Cada corrida trabaja como máximo ET_CTCP_HIST_SEG segundos (descarga y OCR incluidos) y procesa hasta max_docs
+    PDF, en lotes. Los ya procesados quedan en data/ctcp_txt/; los que no dan texto se anotan en
     data/ctcp_sin_texto.json para no insistir con ellos en cada corrida."""
     import time
     from concurrent.futures import ProcessPoolExecutor
@@ -492,34 +509,39 @@ def historico(max_docs: int = 400, desde: int = 2014) -> int:
     except Exception as e:  # noqa: BLE001
         print(f"CTCP histórico: sin conexión ({e})")
         return 0
-    hechos, lote = 0, []
     inicio = time.time()
-    limite = float(os.environ.get("ET_CTCP_HIST_SEG", "2400"))   # tope de tiempo por corrida
-    with ProcessPoolExecutor(max_workers=os.cpu_count() or 2) as ex:
-        for m in pend[:max_docs]:
-            if time.time() - inicio > limite:
-                break
-            try:
-                r = s.get(BASE + m["g"], timeout=90)
-                if r.ok and r.content[:4] == b"%PDF":
-                    lote.append((guid(m), r.content))
+    limite = float(os.environ.get("ET_CTCP_HIST_SEG", "1800"))
+    hechos = sin_texto = errores = intentados = 0
+    nucleos = os.cpu_count() or 2
+    tam_lote = nucleos * 6
+    with ProcessPoolExecutor(max_workers=nucleos) as ex:
+        cola = pend[:max_docs]
+        while cola and time.time() - inicio < limite:
+            lote, t0 = [], time.time()
+            while cola and len(lote) < tam_lote and time.time() - inicio < limite:
+                m = cola.pop(0)
+                intentados += 1
+                try:
+                    pdf = _bajar(s, BASE + m["g"])
+                except Exception as e:  # noqa: BLE001
+                    pdf = None
+                    print(f"CTCP {m['y']}-{m['n']}: {e}")
+                if pdf and pdf[:4] == b"%PDF":
+                    lote.append((guid(m), pdf))
                 else:
-                    fallidos.add(guid(m))
-            except Exception as e:  # noqa: BLE001
-                print(f"CTCP {m['y']}-{m['n']}: {e}")
-            if len(lote) >= 24:
-                for g, ok in ex.map(_ocr_uno, lote):
-                    hechos += ok
-                    if not ok:
-                        fallidos.add(g)
-                lote = []
-            time.sleep(0.8)
-        for g, ok in ex.map(_ocr_uno, lote):
-            hechos += ok
-            if not ok:
-                fallidos.add(g)
+                    errores += 1
+                time.sleep(0.5)
+            t1 = time.time()
+            for g, ok in ex.map(_ocr_uno, lote):
+                hechos += ok
+                if not ok:
+                    fallidos.add(g)
+                    sin_texto += 1
+            print(f"CTCP histórico: lote de {len(lote)} PDF (descarga {t1 - t0:.0f} s, OCR {time.time() - t1:.0f} s); "
+                  f"llevamos {hechos} textos en {time.time() - inicio:.0f} s", flush=True)
     fallidos_p.write_text(json.dumps(sorted(fallidos)), encoding="utf-8")
-    print(f"CTCP histórico: {hechos} textos nuevos; quedan {max(0, len(pend) - max_docs)} por procesar")
+    print(f"CTCP histórico: {hechos} textos nuevos, {sin_texto} sin texto legible, {errores} sin descarga; "
+          f"quedan {len(pend) - intentados} por procesar")
     return hechos
 
 
