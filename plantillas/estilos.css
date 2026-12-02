@@ -1028,3 +1028,6 @@ details.desp-ctcp{--c:var(--c-ctcp)}
   .mtc-c{padding-left:10px}
   .mtc-tabla{font-size:13.5px}
 }
+.mtc-motivo{display:block;font-size:13px;color:var(--suave);margin-top:2px;line-height:1.45}
+.mtc-otras-normas{font-size:13.5px;color:var(--suave);margin:10px 10px 0;line-height:1.9}
+.mtc-otras-normas small{opacity:.75}

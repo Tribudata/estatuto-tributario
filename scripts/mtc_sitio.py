@@ -415,18 +415,33 @@ class Sitio:
             por_anio.setdefault(cid.split("-")[1], {})[cid] = g
         for a, d in por_anio.items():
             (dest / "c" / f"{a}.json").write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-        normas = [[k, v["sigla"], v["nombre"], v["marco"], v["estado"], len(self.idx["normas"].get(k, []))]
-                  for k, v in sorted(self.cat.items(), key=lambda x: num_clave(x[0]))]
+        # cada norma se indexa por su nombre, por los apartados de su índice (compilación oficial) y, cuando el texto es
+        # colombiano y se publica completo (microempresas, Anexo 5), por su contenido
+        texto_unidades = lambda pred, tope: re.sub(r"\s+", " ", " ".join(
+            re.sub(r"<[^>]+>", " ", H.unescape(b["h"])) for x in self.norm.get("d2420", {"unidades": []})["unidades"] if pred(x)
+            for b in x["b"] if b["t"] == "txt"))[:tope]
+        normas = []
+        for k, v in sorted(self.cat.items(), key=lambda x: num_clave(x[0])):
+            info = self.comp.get(v.get("comp", ""), {}).get("normas", {}).get(k, {})
+            apartados = list(dict.fromkeys(sec[0] for sec in info.get("sec", [])))
+            cuerpo = ""
+            if k.startswith("micro-"):
+                cuerpo = texto_unidades(lambda x: x["id"] == f"anexo-3-capitulo-{k.split('-')[1]}", 8000)
+            elif k == "liq":
+                cuerpo = texto_unidades(lambda x: x.get("anexo") == "ANEXO 5", 12000)
+            normas.append([k, v["sigla"], v["nombre"], v["marco"], v["estado"], len(self.idx["normas"].get(k, [])),
+                           " · ".join(apartados), cuerpo + " " + v.get("nota", "")])
         arts = []
         for clave, d in self.norm.items():
             for u in d["unidades"]:
                 if u["tipo"] == "art":
-                    arts.append([clave, u["num"], oracion(u["titulo"]).rstrip(".")])
+                    txt = re.sub(r"\s+", " ", " ".join(re.sub(r"<[^>]+>", " ", H.unescape(b["h"])) for b in u["b"] if b["t"] == "txt"))
+                    arts.append([clave, u["num"], oracion(u["titulo"]).rstrip("."), txt[:2500]])
         conc = []
         for cid, f in sorted(self.fichas.items(), key=lambda x: x[1].get("fi", ""), reverse=True):
             conc.append([cid, f.get("rad", ""), oracion(f.get("t", ""))[:140], (f.get("rs") or "")[:170],
                          "".join(sorted({x for x in f.get("m", []) if x in ORDEN_MARCOS})), " ".join(x[1] for x in f.get("n", [])[:6]),
-                         1 if f.get("ti") else 0])
+                         1 if f.get("ti") else 0, " ".join(x[0] for x in f.get("n", [])), "|".join(f.get("o", []))])
         (dest / "busqueda.json").write_text(json.dumps({"n": normas, "a": arts, "c": conc, "arch": ARCH_MARCO},
                                                        ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
