@@ -178,8 +178,9 @@ servirse desde Supabase (tablas protegidas por RLS o funciones), no desde los ar
    Copie el ID y el secreto de cliente en ese proveedor de Supabase y actívelo. (Para no usar Google: `"google": false`.)
 7. **Claves.** *Project Settings → API Keys*: copie la *Project URL* y la clave **pública** (`anon` / *publishable*) en
    `data/cuenta.json` → `supabase_url` y `supabase_clave_publica`. **Nunca** la clave `service_role` / *secret* (el
-   constructor se niega a publicarla). Complete también `contacto`, `responsable_identificacion` (NIT o cédula) y
-   `domicilio`, que aparecen en la política de datos.
+   constructor se niega a publicarla). Complete también `responsable`, `responsable_identificacion` (NIT o
+   cédula), `direccion`, `telefono`, `contacto`, `domicilio` y `fecha_vigencia`, que aparecen en la política de datos
+   (`privacidad.html`, con su propio índice de secciones en el panel izquierdo); los campos vacíos no se muestran.
 8. *Commit* y *Push*: el flujo publica el sitio con el registro activo.
 
 Pagos premium (más adelante): la pasarela (Wompi, Mercado Pago, ePayco…) avisa del pago a una *Edge Function* de

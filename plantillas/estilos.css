@@ -822,6 +822,16 @@ details.desp-ctcp{--c:var(--c-ctcp)}
 @media (max-width:520px){.cta{padding:24px 18px 18px}.cta-fila{flex-direction:column}.cta-cab h2{font-size:24px}
   .btn-ingresar{width:38px;padding:0;font-size:0;background:var(--barra-campo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round'%3E%3Ccircle cx='12' cy='8.5' r='3.8'/%3E%3Cpath d='M4.5 20c1.4-3.6 4.2-5.4 7.5-5.4s6.1 1.8 7.5 5.4'/%3E%3C/svg%3E") center/20px no-repeat}}
 @media print{.cta-velo,.cuenta-barra{display:none!important}}
-.politica-datos h3{font-family:var(--serif);font-size:21px;color:var(--titulo);margin:26px 0 8px}
-.politica-datos p,.politica-datos li{line-height:1.65}
+.politica-datos h2{font-family:var(--serif);font-size:23px;line-height:1.25;color:var(--titulo);margin:34px 0 10px;scroll-margin-top:calc(var(--alto-barra) + 18px)}
+.politica-datos .pol-num{color:var(--acento-tinta)}
+.politica-datos p,.politica-datos li,.politica-datos dd{line-height:1.65}
+.politica-datos li+li{margin-top:4px}
+.politica-datos .ficha-resp{list-style:none;padding:14px 18px;margin:14px 0;border:1px solid var(--linea);border-left:3px solid var(--acento);border-radius:10px;background:var(--sup)}
+.politica-datos .definiciones{display:grid;grid-template-columns:max-content 1fr;gap:8px 18px;margin:10px 0}
+.politica-datos .definiciones dt{font-weight:600;color:var(--titulo)}
+.politica-datos .definiciones dd{margin:0}
+@media (max-width:640px){.politica-datos .definiciones{grid-template-columns:1fr;gap:2px}.politica-datos .definiciones dd{margin-bottom:8px}}
+.indice-doc ul{list-style:none;margin:0;padding:0}
+.indice-doc a{padding-left:10px}
+.indice-doc a b{display:inline-block;min-width:1.6em}
 @media (max-width:440px){.cuenta-barra~.btn-inicio{display:none}}   /* en teléfonos el logo ya lleva al inicio */

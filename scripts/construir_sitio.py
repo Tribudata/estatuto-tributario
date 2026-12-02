@@ -279,58 +279,194 @@ ACCESO_JS = r"""(function(){
 })();"""
 
 
+def politica_secciones(c):
+    """Secciones de la política de tratamiento de datos: lista de (ancla, título, html). Datos del responsable desde data/cuenta.json."""
+    resp = E(c.get("responsable") or MARCA)
+    ident = E(c.get("responsable_identificacion") or "")
+    domicilio = E(c.get("domicilio") or "Colombia")
+    direccion = E(c.get("direccion") or "")
+    telefono = E(c.get("telefono") or "")
+    contacto = c.get("contacto") or ""
+    if not contacto:
+        print("AVISO: data/cuenta.json no tiene correo de contacto; la política de datos lo mostrará como pendiente.")
+    correo = f'<a href="mailto:{E(contacto)}">{E(contacto)}</a>' if contacto else "<b>[correo de contacto pendiente]</b>"
+    vig = E(c.get("fecha_vigencia") or c.get("version_politica") or "")
+    cel = ("número de celular" if c.get("celular_obligatorio") else "número de celular, si usted decide suministrarlo")
+    ficha = [f"<li><b>Responsable:</b> {resp}{', ' + ident if ident else ''}</li>",
+             f"<li><b>Domicilio:</b> {domicilio}</li>"]
+    if direccion:
+        ficha.append(f"<li><b>Dirección:</b> {direccion}</li>")
+    ficha.append(f"<li><b>Correo para consultas y reclamos:</b> {correo}</li>")
+    if telefono:
+        num = re.sub(r"\D", "", c.get("telefono") or "")
+        if len(num) == 10:
+            num = "57" + num
+        enlace = (f"https://wa.me/{num}" if "whatsapp" in telefono.lower() else f"tel:+{num}")
+        nueva = ' target="_blank" rel="noopener"' if enlace.startswith("https") else ""
+        ficha.append(f'<li><b>Teléfono:</b> <a href="{enlace}"{nueva}>{telefono}</a></li>')
+    ficha.append(f'<li><b>Sitio:</b> <a href="{E(BASE_URL)}">{E(BASE_URL.split("//")[-1].rstrip("/"))}</a>, también incrustado en tribudata.co</li>')
+    S = []
+    S.append(("responsable", "Responsable del tratamiento", f"""
+<p>{resp} es el responsable del tratamiento de los datos personales que se recogen en el Estatuto Tributario de {MARCA}, la herramienta
+gratuita de consulta del Estatuto Tributario, el Decreto 1625 de 2016, la Resolución DIAN 227 de 2025 y sus concordancias.</p>
+<ul class="ficha-resp">{''.join(ficha)}</ul>
+<p>Las consultas y los reclamos sobre datos personales los atiende directamente {resp} por medio del correo indicado, que es el canal oficial
+para ejercer los derechos descritos en esta política.</p>"""))
+    S.append(("marco", "Marco legal y principios", """
+<p>Esta política se expide en cumplimiento del artículo 15 de la Constitución Política (derecho de <i>habeas data</i>), la Ley Estatutaria 1581 de 2012
+y el Decreto 1074 de 2015 (Parte 2, Título 2, Capítulo 25, que compiló el Decreto 1377 de 2013), y de las demás normas que los modifiquen o complementen.</p>
+<p>El tratamiento se rige por los principios del artículo 4 de la Ley 1581 de 2012: legalidad, finalidad, libertad, veracidad o calidad, transparencia,
+acceso y circulación restringida, seguridad y confidencialidad.</p>"""))
+    S.append(("definiciones", "Definiciones", """
+<dl class="definiciones">
+<dt>Titular</dt><dd>La persona natural cuyos datos personales son objeto de tratamiento: en este caso, quien se registra en la herramienta.</dd>
+<dt>Dato personal</dt><dd>Cualquier información vinculada o que pueda asociarse a una persona natural determinada o determinable.</dd>
+<dt>Tratamiento</dt><dd>Cualquier operación sobre datos personales, como la recolección, el almacenamiento, el uso, la circulación o la supresión.</dd>
+<dt>Responsable</dt><dd>Quien decide sobre la base de datos y el tratamiento de los datos.</dd>
+<dt>Encargado</dt><dd>Quien trata datos personales por cuenta del responsable, como los proveedores tecnológicos que alojan la información.</dd>
+<dt>Autorización</dt><dd>El consentimiento previo, expreso e informado del titular para el tratamiento de sus datos.</dd>
+</dl>"""))
+    S.append(("datos", "Datos que recogemos", f"""
+<p>Al registrarse, el titular entrega directamente:</p>
+<ul>
+<li>Correo electrónico, que identifica la cuenta y sirve para enviar el código de acceso.</li>
+<li>Nombre completo y profesión o perfil (por ejemplo, contador público, abogado, estudiante o funcionario público).</li>
+<li>{cel[0].upper() + cel[1:]}.</li>
+<li>La constancia de su autorización: fecha, versión de esta política y si aceptó o no recibir comunicaciones comerciales.</li>
+</ul>
+<p>Si ingresa con Google, Google nos entrega su correo y su nombre, y puede incluir la imagen de su perfil; la imagen no se usa ni se muestra.</p>
+<p>Por seguridad, los servicios de autenticación y de alojamiento del sitio registran datos técnicos del acceso: fecha y hora de registro y de
+cada ingreso, dirección IP y tipo de navegador o dispositivo.</p>
+<p>En su propio navegador, y no en nuestros servidores, la herramienta guarda el tiempo de uso, los avisos de registro mostrados, la sesión
+abierta y sus preferencias de visualización (por ejemplo, el modo claro u oscuro). El sitio no usa cookies publicitarias ni herramientas de
+analítica de terceros.</p>
+<p>Las búsquedas que hace y los artículos, conceptos o sentencias que consulta no se asocian a su cuenta ni se guardan en nuestra base de datos.
+No pedimos datos sensibles (artículo 5 de la Ley 1581 de 2012) ni datos de niños, niñas o adolescentes.</p>"""))
+    S.append(("finalidades", "Finalidades del tratamiento", """
+<ul>
+<li>Crear y administrar la cuenta gratuita y autenticar su acceso a la herramienta.</li>
+<li>Proteger el servicio: prevenir el uso abusivo o automatizado, controlar el tiempo de uso sin registro y mantener la seguridad.</li>
+<li>Administrar el plan asociado a la cuenta (gratuito o, cuando exista, premium).</li>
+<li>Enviar comunicaciones sobre el servicio: códigos de acceso, cambios en la herramienta o en sus condiciones y avisos de seguridad.</li>
+<li>Elaborar estadísticas agregadas y anónimas sobre los perfiles de usuarios, para mejorar los contenidos.</li>
+<li>Atender consultas, reclamos y requerimientos de autoridades, y cumplir las obligaciones legales.</li>
+<li>Solo si el titular lo autoriza aparte, con la casilla opcional: enviarle novedades normativas, contenidos y ofertas de Tribudata.co,
+incluidas las de planes premium. Puede retirar esta autorización en cualquier momento sin afectar su cuenta.</li>
+</ul>
+<p>Los datos no se usan para finalidades distintas de las aquí descritas sin una nueva autorización del titular.</p>"""))
+    S.append(("autorizacion", "Autorización del titular", f"""
+<p>La autorización se otorga en dos momentos del registro. En la ventana de ingreso se informa que, al continuar, el titular acepta esta política.
+Luego, en el formulario de perfil, el titular marca la casilla obligatoria de autorización del tratamiento antes de guardar sus datos; la casilla
+de comunicaciones comerciales es independiente y opcional.</p>
+<p>{resp} conserva la prueba de la autorización (fecha y versión de la política) y puede entregarla al titular cuando la solicite.
+El titular puede revocar la autorización en cualquier momento, salvo cuando exista un deber legal o contractual de conservar los datos.</p>"""))
+    S.append(("encargados", "Encargados y transmisión internacional", f"""
+<p>Para operar la herramienta, {resp} se apoya en proveedores tecnológicos que actúan como encargados y tratan los datos solo por su cuenta,
+para las finalidades de esta política y con medidas de seguridad:</p>
+<ul>
+<li><b>Supabase</b>: autenticación de usuarios y base de datos de perfiles.</li>
+<li><b>Proveedor de correo electrónico</b>: envío de los códigos de acceso.</li>
+<li><b>GitHub Pages</b>: alojamiento del sitio web.</li>
+</ul>
+<p>Si el titular elige ingresar con su cuenta de Google, Google verifica su identidad conforme a su propia política de privacidad.</p>
+<p>Algunos de estos proveedores tienen servidores fuera de Colombia, por lo que los datos pueden ser objeto de transmisión internacional.
+Al aceptar esta política el titular autoriza esa transmisión, que se hace solo para prestar el servicio. {resp} no vende, alquila ni cede
+los datos personales a terceros.</p>"""))
+    S.append(("derechos", "Derechos del titular", f"""
+<p>De acuerdo con el artículo 8 de la Ley 1581 de 2012, el titular tiene derecho a:</p>
+<ul>
+<li>Conocer, actualizar y rectificar sus datos personales.</li>
+<li>Solicitar prueba de la autorización otorgada.</li>
+<li>Ser informado, previa solicitud, del uso que se ha dado a sus datos.</li>
+<li>Presentar quejas ante la Superintendencia de Industria y Comercio por infracciones al régimen de protección de datos.</li>
+<li>Revocar la autorización o pedir la supresión de sus datos cuando no se respeten los principios, derechos y garantías legales,
+siempre que no exista un deber legal o contractual de conservarlos.</li>
+<li>Acceder en forma gratuita a sus datos personales.</li>
+</ul>
+<p>Estos derechos los puede ejercer el titular, sus causahabientes, su representante o apoderado, o quien actúe por estipulación a favor de otro.</p>"""))
+    S.append(("consultas", "Consultas", f"""
+<p>Para consultar sus datos o el uso que se les ha dado, el titular escribe a {correo} desde el correo con el que se registró, o acreditando
+su identidad, e indica qué información solicita.</p>
+<p>La consulta se responde en un término máximo de diez (10) días hábiles contados desde el día siguiente a su recibo. Si no es posible
+atenderla en ese plazo, se informarán los motivos y la fecha de respuesta, que no superará cinco (5) días hábiles más (artículo 14 de la Ley 1581 de 2012).</p>"""))
+    S.append(("reclamos", "Reclamos", f"""
+<p>Si el titular considera que sus datos deben corregirse, actualizarse o suprimirse, o advierte un incumplimiento de la ley, puede presentar
+un reclamo a {correo} con:</p>
+<ul>
+<li>Su identificación y el correo con el que se registró.</li>
+<li>La descripción de los hechos que dan lugar al reclamo y lo que solicita.</li>
+<li>La dirección o el correo donde recibirá la respuesta, y los documentos que quiera hacer valer.</li>
+</ul>
+<p>Si el reclamo está incompleto, dentro de los cinco (5) días hábiles siguientes se le pedirá completarlo; si pasan dos (2) meses sin
+que lo haga, se entenderá que desistió. Una vez recibido el reclamo completo, en no más de dos (2) días hábiles se marcará el registro con la
+leyenda "reclamo en trámite".</p>
+<p>El reclamo se resuelve en un término máximo de quince (15) días hábiles contados desde el día siguiente a su recibo. Si no es posible
+en ese plazo, se informarán los motivos y la fecha de respuesta, que no superará ocho (8) días hábiles más (artículo 15 de la Ley 1581 de 2012).</p>
+<p>Antes de acudir a la Superintendencia de Industria y Comercio, el titular debe agotar este trámite de consulta o reclamo ante {resp}
+(artículo 16 de la Ley 1581 de 2012).</p>"""))
+    S.append(("seguridad", "Seguridad de la información", """
+<ul>
+<li>El acceso no usa contraseñas: se hace con Google o con un código de un solo uso, de seis dígitos, enviado al correo del titular.</li>
+<li>Toda la comunicación viaja cifrada (HTTPS).</li>
+<li>La base de datos aplica seguridad por filas: cada usuario solo puede leer y modificar su propio perfil, y nadie puede cambiar su plan
+desde el navegador.</li>
+<li>Las claves de administración de la base de datos no se publican en el sitio y solo las conoce el responsable.</li>
+</ul>
+<p>Ningún sistema es infalible; si ocurre un incidente que comprometa datos personales, se informará a los titulares afectados y a la
+Superintendencia de Industria y Comercio en los términos de ley.</p>"""))
+    S.append(("menores", "Niños, niñas y adolescentes", f"""
+<p>La herramienta está dirigida a personas mayores de edad. {resp} no recoge a sabiendas datos de menores de 18 años; si detecta un registro
+de un menor, lo suprimirá.</p>"""))
+    S.append(("conservacion", "Conservación y supresión", f"""
+<p>Los datos de la cuenta se conservan mientras ella exista. Cuando el titular solicita la supresión de su cuenta o revoca la autorización,
+los datos se eliminan dentro de los términos previstos para los reclamos, salvo que exista un deber legal o contractual de conservarlos.</p>
+<p>Los datos técnicos de acceso permanecen en los registros de los proveedores durante los plazos que estos fijan para la seguridad de sus servicios.
+Los datos guardados en el navegador del titular se eliminan al cerrar sesión o al borrar los datos del sitio en el navegador.</p>"""))
+    S.append(("naturaleza", "Naturaleza del servicio", f"""
+<p>El Estatuto Tributario de {MARCA} es una herramienta de consulta. Sus textos, concordancias y enlaces a doctrina y jurisprudencia tienen
+carácter informativo: no sustituyen las ediciones oficiales publicadas en el Diario Oficial ni constituyen asesoría tributaria, contable o
+jurídica. Vea las <a href="preliminar.html">advertencias</a> de la herramienta.</p>"""))
+    S.append(("rnbd", "Registro Nacional de Bases de Datos", f"""
+<p>{resp} inscribirá esta base de datos en el Registro Nacional de Bases de Datos de la Superintendencia de Industria y Comercio cuando la ley
+le imponga esa obligación, y la mantendrá actualizada.</p>"""))
+    S.append(("cambios", "Cambios a esta política", """
+<p>Esta política puede actualizarse por cambios normativos o del servicio. La versión vigente siempre estará publicada en esta página, con su
+fecha. Si un cambio afecta las finalidades del tratamiento, se pedirá al titular una nueva autorización la próxima vez que ingrese.</p>"""))
+    S.append(("vigencia", "Vigencia", f"""
+<p>Esta política rige desde el {vig}. La base de datos de usuarios registrados estará vigente mientras se preste el servicio del Estatuto
+Tributario de {MARCA} y, después, durante el tiempo necesario para cumplir las obligaciones legales.</p>"""))
+    return S
+
+
+POLITICA_JS = r"""(function(){var B=document.body,bm=document.querySelector(".btn-menu"),P=[];
+document.querySelectorAll(".indice-doc a").forEach(function(a){var s=document.getElementById(a.getAttribute("href").slice(1));if(s)P.push([s,a]);
+a.addEventListener("click",function(){if(window.innerWidth<=980){B.classList.remove("menu-abierto");if(bm)bm.setAttribute("aria-expanded","false");}});});
+function marcar(){var y=window.innerHeight*.3,act=P[0],fin=window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4;
+P.forEach(function(p){if(p[0].getBoundingClientRect().top<=y)act=p;});if(fin)act=P[P.length-1];
+P.forEach(function(p){var on=p===act;p[1].classList.toggle("actual",on);if(on)p[1].setAttribute("aria-current","location");else p[1].removeAttribute("aria-current");});}
+if(P.length){window.addEventListener("scroll",marcar,{passive:true});window.addEventListener("resize",marcar);marcar();}})();"""
+
+
 def paginas_cuenta():
-    """privacidad.html (política de tratamiento de datos) y acceso.html (regreso del ingreso con Google)."""
+    """privacidad.html (política de tratamiento de datos, con su propio índice lateral) y acceso.html (regreso del ingreso con Google)."""
     if not CUENTA_ACTIVA:
         for f in ("privacidad.html", "acceso.html"):
             (SITE / f).unlink(missing_ok=True)
         return
     c = CUENTA
-    resp = E(c.get("responsable") or "Tribudata.co")
-    ident = E(c.get("responsable_identificacion") or "")
-    contacto = c.get("contacto") or ""
-    if not contacto:
-        print("AVISO: data/cuenta.json no tiene correo de contacto; la política de datos lo mostrará como pendiente.")
-    correo = f'<a href="mailto:{E(contacto)}">{E(contacto)}</a>' if contacto else "<b>[correo de contacto pendiente]</b>"
-    cuerpo = f"""<article class="articulo politica-datos">
+    secciones = politica_secciones(c)
+    cuerpo = (f"""<article class="articulo politica-datos">
 <header class="art-cab"><p class="art-num">{MARCA}</p><h1>Política de tratamiento de datos personales</h1></header>
-<p class="bajada">Versión {E(c.get("version_politica", "1.0"))} · Ley 1581 de 2012 y Decreto 1074 de 2015 (Capítulo 25).</p>
-<h3>1. Responsable del tratamiento</h3>
-<p>{resp}{", " + ident if ident else ""}, con domicilio en {E(c.get("domicilio") or "Colombia")}. Correo para consultas y reclamos: {correo}.</p>
-<h3>2. Datos que recogemos</h3>
-<p>Al registrarse en el Estatuto Tributario de {MARCA} recogemos: correo electrónico, nombre completo, profesión o perfil,
-número de celular (si usted lo suministra) y la constancia de su autorización (fecha y versión de esta política).
-Si ingresa con Google recibimos de Google su correo y su nombre. No pedimos datos sensibles ni datos de menores de edad.
-El servicio guarda además en su navegador el tiempo de uso y sus preferencias (tema, favoritos), que no se envían a nuestros servidores.</p>
-<h3>3. Finalidades</h3>
-<ul>
-<li>Crear y administrar su cuenta gratuita y permitirle el acceso a la herramienta.</li>
-<li>Proteger el servicio: prevenir el uso abusivo o automatizado y mantener la seguridad.</li>
-<li>Enviarle comunicaciones sobre el servicio (cambios, seguridad, condiciones de uso).</li>
-<li>Elaborar estadísticas agregadas y anónimas de uso por perfil para mejorar la herramienta.</li>
-<li>Solo si usted lo autoriza aparte: enviarle novedades y ofertas, incluidas las de planes premium. Puede retirar esta autorización en cualquier momento.</li>
-</ul>
-<h3>4. Encargados y transmisión de datos</h3>
-<p>Los datos se alojan en Supabase (autenticación y base de datos), y los correos de acceso se envían por medio de un proveedor de correo
-electrónico. Estos encargados pueden tener servidores fuera de Colombia; tratan los datos solo por cuenta de {resp}, para las finalidades
-anteriores y con medidas de seguridad. No vendemos ni cedemos sus datos a terceros.</p>
-<h3>5. Derechos del titular</h3>
-<p>Usted puede, de forma gratuita: conocer, actualizar y rectificar sus datos; pedir prueba de la autorización; ser informado del uso que se les ha dado;
-revocar la autorización o pedir la supresión de sus datos cuando no exista un deber legal o contractual de conservarlos; y presentar quejas
-ante la Superintendencia de Industria y Comercio (artículo 8 de la Ley 1581 de 2012), después de agotar el trámite de consulta o reclamo ante {resp}.</p>
-<h3>6. Cómo ejercerlos</h3>
-<p>Escriba a {correo} desde el correo con el que se registró. Las consultas se atienden en un máximo de diez (10) días hábiles y los reclamos
-en un máximo de quince (15) días hábiles, en los términos de los artículos 14 y 15 de la Ley 1581 de 2012.</p>
-<h3>7. Seguridad</h3>
-<p>El acceso no usa contraseñas: se hace con Google o con un código de un solo uso enviado a su correo. La comunicación va cifrada (HTTPS) y cada
-usuario solo puede leer y modificar su propio registro.</p>
-<h3>8. Conservación y vigencia</h3>
-<p>Conservamos los datos mientras su cuenta esté activa o hasta que usted pida su supresión. Esta política rige desde su publicación; cualquier
-cambio sustancial se informará en esta página y, si cambia las finalidades, se le pedirá una nueva autorización.</p>
-</article>"""
+<p class="bajada">Versión {E(c.get("version_politica", "1.0"))} · Ley 1581 de 2012 y Decreto 1074 de 2015 (Parte 2, Título 2, Capítulo 25).</p>
+"""
+              + "\n".join(f'<section class="pol-sec"><h2 id="{a}"><span class="pol-num">{i}.</span> {E(t)}</h2>{h}\n</section>'
+                          for i, (a, t, h) in enumerate(secciones, 1))
+              + f"\n</article>\n<script>{POLITICA_JS}</script>")
+    indice = "<ul>" + "".join(f'<li><a href="#{a}"><b>{i}.</b> {E(t)}</a></li>' for i, (a, t, _h) in enumerate(secciones, 1)) + "</ul>"
     (SITE / "privacidad.html").write_text(
         pagina(f"Tratamiento de datos personales — {MARCA}", "Política de tratamiento de datos personales del Estatuto Tributario de Tribudata.co",
-               cuerpo, "", BASE_URL + "privacidad.html", meta=DOCS["et"]["meta"]), encoding="utf-8")
+               cuerpo, "", BASE_URL + "privacidad.html", clase="pag-politica", meta=DOCS["et"]["meta"],
+               lateral=("Política de datos personales", indice)), encoding="utf-8")
     (SITE / "acceso.html").write_text(f"""<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex"><title>Ingresando… — {MARCA}</title>{TEMA_HEAD}<link rel="icon" href="{FAVICON}">
@@ -345,8 +481,23 @@ CUENTA_ACTIVA = bool(CUENTA.get("supabase_url") and CUENTA.get("supabase_clave_p
 CUENTA_JS = json.dumps(CUENTA, ensure_ascii=False, separators=(",", ":"))
 
 
-def pagina(titulo, desc, cuerpo, prefijo, canonical, clase="", extra_head="", doc="et", meta=None):
+def pagina(titulo, desc, cuerpo, prefijo, canonical, clase="", extra_head="", doc="et", meta=None, lateral=None):
     corte = E(meta["corte_normograma"]) if meta else ""
+    if lateral:     # índice propio de la página (p. ej. la política de datos): títulos enlazados, sin el árbol ni la búsqueda del Estatuto
+        aside = f"""  <aside id="lateral" class="lateral lateral-doc" aria-label="{E(lateral[0])}: contenido">
+    <div class="lateral-cab"><span>{E(lateral[0])}</span></div>
+    <nav class="arbol-lateral indice-doc">{lateral[1]}</nav>
+  </aside>"""
+    else:
+        aside = f"""  <aside id="lateral" class="lateral" aria-label="Índice del documento">
+    <div class="lateral-cab">
+      <span>{E(DOCINFO[doc]['nombre'])}</span>
+      <label class="chk"><input type="checkbox" id="ocultar-derogados"> Ocultar derogados</label>
+      <input type="search" class="filtro-indice" data-arbol="#arbol" placeholder="Buscar en el índice: número o tema…" aria-label="Buscar en el índice" autocomplete="off">
+      <p class="filtro-cuenta" aria-live="polite"></p>
+    </div>
+    <nav id="arbol" class="arbol-lateral"><p class="cargando">Cargando índice…</p></nav>
+  </aside>"""
     return f"""<!DOCTYPE html>
 <html lang="es">
 <head>
@@ -382,15 +533,7 @@ def pagina(titulo, desc, cuerpo, prefijo, canonical, clase="", extra_head="", do
   </div>
 </header>
 <div class="marco">
-  <aside id="lateral" class="lateral" aria-label="Índice del documento">
-    <div class="lateral-cab">
-      <span>{E(DOCINFO[doc]['nombre'])}</span>
-      <label class="chk"><input type="checkbox" id="ocultar-derogados"> Ocultar derogados</label>
-      <input type="search" class="filtro-indice" data-arbol="#arbol" placeholder="Buscar en el índice: número o tema…" aria-label="Buscar en el índice" autocomplete="off">
-      <p class="filtro-cuenta" aria-live="polite"></p>
-    </div>
-    <nav id="arbol" class="arbol-lateral"><p class="cargando">Cargando índice…</p></nav>
-  </aside>
+{aside}
   <main id="contenido" class="principal">
 {cuerpo}
   </main>
