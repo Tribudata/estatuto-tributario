@@ -198,8 +198,36 @@ def main():
     if nuevos_ctcp:
         resumen["ctcp_nuevos"] = nuevos_ctcp
 
+    # conceptos antiguos del CTCP (2014-2018, PDF escaneados): se completan por lotes con OCR. No son novedades.
+    historicos = 0
+    if "--sin-ctcp" not in sys.argv:
+        try:
+            import ctcp
+            historicos = ctcp.historico(int(os.environ.get("ET_CTCP_HIST", "0")))
+            if historicos:
+                ctcp.fichas(str(ctcp.META), conservar_dot=True)
+        except Exception as e:  # noqa: BLE001
+            print(f"CTCP histórico: error {e}")
+    hubo = hubo or historicos > 0
+
+    # Marco Técnico Contable: Ley 1314 y DUR 2420 (Colpensiones) y fichas de todos los conceptos del CTCP
+    if "--sin-mtc" not in sys.argv:
+        try:
+            import mtc
+            cambio_mtc = mtc.descargar()
+            if cambio_mtc or forzar:
+                mtc.normativa()
+            if cambio_mtc or forzar or nuevos_ctcp or historicos:
+                mtc.conceptos()
+            hubo = hubo or cambio_mtc
+        except Exception as e:  # noqa: BLE001 - nunca debe tumbar la actualización de las normas
+            print(f"MTC: error {e}")
+
     for k, clave in (("doctrina", "doctrina_ids"), ("jurisprudencia", "jurisprudencia_ids"), ("ctcp", "ctcp_ids")):
         nuevos_ids = sorted(ids_de(k) - antes[k])
+        if k == "ctcp":   # los conceptos antiguos completados por OCR no son novedades
+            anio = datetime.now(BOGOTA).year
+            nuevos_ids = [i for i in nuevos_ids if re.match(r"t-(\d{4})-", i) and int(i[2:6]) >= anio - 1]
         if nuevos_ids:
             resumen[clave] = nuevos_ids[:300]
 

@@ -342,9 +342,28 @@
         '<p class="c-pie">' + botones + "</p></article>";
     });
   }
+  /* normas del Marco Técnico Contable que cita un concepto del CTCP (enlazadas a su ficha en mtc/norma/) */
+  function mtcFicha(mt) {
+    if (!mt || !(mt.n || mt.a || mt.l || mt.w)) return "";
+    var h = "";
+    if ((mt.n || []).length) h += '<h3 class="c-sub">Marco técnico que cita</h3><ul class="lista-concordia mtc-citas">' + mt.n.map(function (x) {
+      return '<li><a href="' + P + "mtc/norma/" + x[0] + '.html"><span class="badge badge-mtc">' + esc(x[1]) + "</span> " + esc(x[2]) + (x[3] && x[3].length ? ' <small>· párr. ' + esc(x[3].slice(0, 8).join(", ")) + "</small>" : "") + "</a></li>";
+    }).join("") + "</ul>";
+    var arts = (mt.a || []).map(function (a) { return '<a class="chip-c chip-mtc" href="' + P + "mtc/dur-2420.html#a-" + a + '">DUR 2420 art. ' + esc(a) + "</a>"; })
+      .concat((mt.l || []).map(function (a) { return '<a class="chip-c chip-mtc" href="' + P + "mtc/ley-1314.html#a-" + a + '">Ley 1314 art. ' + esc(a) + "</a>"; }))
+      .concat((mt.o || []).map(function (o) { return '<span class="chip-c">' + esc(o) + "</span>"; }));
+    if (arts.length) h += '<h3 class="c-sub">Otras normas que cita</h3><p class="chips-c">' + arts.join(" ") + "</p>";
+    if ((mt.w || []).length) h += '<h3 class="c-sub">Revisión frente al marco vigente</h3>' + mt.w.map(function (x) { return '<p class="nota-c mtc-aviso">' + esc(x[1]) + " — " + esc(x[2]) + "</p>"; }).join("");
+    return h;
+  }
   function fichaCtcp(id) {
-    return json("data/ctcp/" + (anioDe(id) || "0") + ".json").then(function (d) {
-      var c = d[id]; if (!c) throw new Error("sin ficha");
+    var an = anioDe(id) || "0";
+    var vacio = function () { return {}; };
+    /* la ficha tributaria (ET) y la del Marco Técnico Contable se combinan: normas tributarias + normas del marco técnico */
+    return Promise.all([json("data/ctcp/" + an + ".json").catch(vacio), json("data/mtc/c/" + an + ".json").catch(vacio)]).then(function (dd) {
+      var mt = dd[1][id] || {};
+      var c = dd[0][id] || mt; if (!c || !c.r) throw new Error("sin ficha");
+      if (!c.rs && mt.rs) c = Object.assign({}, c, { rs: mt.rs, rx: mt.rx });
       var sec = function (t, v) { return v ? '<h3 class="c-sub">' + t + '</h3><p class="c-txt">' + esc(v) + "</p>" : ""; };
       var dato = function (k, v) { return v ? "<dt>" + k + "</dt><dd>" + esc(v) + "</dd>" : ""; };
       var citas = (c.c || []).map(function (x) {
@@ -354,10 +373,11 @@
       return '<article class="articulo concepto concepto-ctcp" data-id="' + id + '" data-externo="' + esc(c.u || "") + '"><header class="art-cab"><p class="art-num"><span class="badge badge-ctcp">CTCP</span> ' +
         esc(c.r) + (c.f ? " · " + esc(c.f) : "") + chipEstado(c.e) + "</p><h1>" + esc(c.t || c.r) + "</h1></header>" +
         '<dl class="datos-s">' + dato("Entidad", "Consejo Técnico de la Contaduría Pública") + dato(c.ti ? "Documento" : "Radicación CTCP", c.ti ? c.ti + " No. " + c.rad.replace(/^DOT\s*/, "") : c.rad) + dato("Fecha", c.f) + dato("Consejero ponente", c.po) + "</dl>" +
-        sec("Resumen", c.rs) + sec("Consulta", c.cs) + sec(c.ti ? "Introducción (extracto)" : "Respuesta del CTCP (extracto)", c.x) +
+        sec(c.ti ? "Resumen" : (c.rx ? "Tesis (extracto de la respuesta)" : "Tesis del CTCP"), c.rs) + sec("Consulta", c.cs) + sec(c.ti ? "Introducción (extracto)" : "Respuesta del CTCP (extracto)", c.x) +
         (citas ? '<h3 class="c-sub">Normas tributarias que cita (enlazadas en este sitio)</h3><ul class="lista-concordia">' + citas + "</ul>" : "") +
-        (otras ? '<h3 class="c-sub">Otra normativa concordante</h3><p class="chips-c">' + otras + "</p>" : "") +
-        '<p class="c-pie">' + (c.u ? '<a class="btn" href="' + esc(c.u) + '" target="_blank" rel="noopener">Leer el concepto completo en ctcp.gov.co ↗</a>' : "") + "</p></article>";
+        mtcFicha(mt) +
+        (otras && !(mt.n || []).length ? '<h3 class="c-sub">Otra normativa concordante</h3><p class="chips-c">' + otras + "</p>" : "") +
+        '<p class="c-pie">' + (c.u ? '<a class="btn" href="' + esc(c.u) + '" target="_blank" rel="noopener">' + (c.ti ? "Documento completo" : "Leer el concepto completo") + ' en ctcp.gov.co ↗</a>' : "") + "</p></article>";
     });
   }
   function obtenerArticulo(id) {

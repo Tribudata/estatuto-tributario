@@ -791,6 +791,12 @@ document.addEventListener('toggle',function(e){var d=e.target;if(!d.classList||!
 irA();window.addEventListener('hashchange',irA);
 })();"""
 
+MTC_PIE = ("<p><b>Marco Técnico Contable:</b> Ley 1314 de 2009 y Decreto 2420 de 2015 tomados de la compilación jurídica de Colpensiones; "
+           "índices de las NIIF, la NIIF para las Pymes y las NIA construidos sobre las compilaciones normativas oficiales del CTCP "
+           "(los textos internacionales son de la Fundación IFRS y de IFAC y se consultan en esos PDF); conceptos y orientaciones técnicas "
+           "del Consejo Técnico de la Contaduría Pública (ctcp.gov.co). Vigencias revisadas contra la normatividad vigente de MinCIT.</p>\n    ")
+
+
 def pagina(titulo, desc, cuerpo, prefijo, canonical, clase="", extra_head="", doc="et", meta=None, lateral=None):
     corte = E(meta["corte_normograma"]) if meta else ""
     if lateral:     # índice propio de la página (p. ej. la política de datos): títulos enlazados, sin el árbol ni la búsqueda del Estatuto
@@ -850,7 +856,7 @@ def pagina(titulo, desc, cuerpo, prefijo, canonical, clase="", extra_head="", do
 </div>
 <footer class="pie">
   <div class="pie-in">
-    <p><b>Fuente:</b> Compilación Jurídica de la DIAN — Normograma:
+    {MTC_PIE if clase == "pag-mtc" else ""}<p><b>Fuente:</b> Compilación Jurídica de la DIAN — Normograma:
     {" · ".join(f'<a href="{BASE_DOCS}{v["archivo"]}.htm" target="_blank" rel="noopener">{E(v["nombre"])}</a>' for v in DOCINFO.values())}
     (texto, notas de vigencia, concordancias, doctrina y jurisprudencia).
     Última actualización de la fuente: {corte}. Jurisprudencia: relatorías del Consejo de Estado (SAMAI · Mi Relatoría y relatoría tradicional), Sección Cuarta.</p>
@@ -1456,8 +1462,9 @@ def main():
     if origen_graf.exists() and any(origen_graf.iterdir()):
         shutil.copytree(origen_graf, SITE / "graficas", dirs_exist_ok=True)
         graf = {p.name for p in origen_graf.iterdir()}
-    for f in ("estilos.css", "app.js", "cuenta.js", "supabase.js"):
-        shutil.copy(PLANTILLAS / f, SITE / "assets" / f)
+    for f in ("estilos.css", "app.js", "cuenta.js", "supabase.js", "mtc.js"):
+        if (PLANTILLAS / f).exists():
+            shutil.copy(PLANTILLAS / f, SITE / "assets" / f)
     paginas_cuenta()
 
     # ---- páginas de artículos (todas las normas)
@@ -1691,6 +1698,15 @@ def main():
     }
     atajos = "".join(f'<a class="atajo" href="{ruta(por_num[n]["id"])}">Art. {E(n)}</a>' for n in ATAJOS if n in por_num) + \
         "".join(f'<button type="button" class="atajo atajo-tema" data-q="{E(t)}">{E(t)}</button>' for t in ATAJOS_TEMA)
+    # ---- Marco Técnico Contable (Ley 1314, DUR 2420, NIIF, Pymes, microempresas, NIA y conceptos del CTCP)
+    MTC = None
+    if (RAIZ / "data" / "mtc" / "catalogo.json").exists():
+        try:
+            import mtc_sitio
+            MTC = mtc_sitio.Sitio(SITE, pagina, BASE_URL, meta, miles)
+        except Exception as e:  # noqa: BLE001 - el marco técnico nunca debe impedir publicar el Estatuto
+            print(f"MTC: no se pudo preparar ({e})")
+    seccion_mtc = MTC.seccion_portada() if MTC else ""
     portada = f"""<script>window.ETC_DESTACADOS={json.dumps(destacados, ensure_ascii=False)};</script>
 <section class="heroe">
   <h1>Estatuto Tributario</h1>
@@ -1716,11 +1732,23 @@ def main():
 <section id="indice-portada" class="indice-portada">
   <div class="pestanas" role="tablist">{pestanas}</div>
   {indices}
-</section>"""
+</section>
+{seccion_mtc}"""
     (SITE / "index.html").write_text(pagina(
         f"Estatuto Tributario concordado con el DUR 1625 y la Resolución DIAN 227 | {MARCA}",
         "Estatuto Tributario de Colombia, Decreto 1625 de 2016 y Resolución Única DIAN 227 de 2025 concordados: texto vigente, notas de vigencia, concordancias, doctrina DIAN y jurisprudencia, con búsqueda en vivo y actualización automática desde el normograma DIAN.",
-        portada, "", BASE_URL, "pag-portada", meta=meta), encoding="utf-8")
+        portada, "", BASE_URL, "pag-portada", meta=meta,
+        extra_head='<script src="assets/mtc.js" defer></script>' if MTC else ""), encoding="utf-8")
+    paginas_mtc = []
+    if MTC:
+        try:
+            n_mtc = MTC.todo()
+            paginas_mtc = sorted(str(x.relative_to(SITE)).replace("\\", "/") for x in (SITE / "mtc").rglob("*.html"))
+            print(f"MTC: {n_mtc} normas, {len(paginas_mtc)} páginas del marco técnico contable")
+        except Exception as e:  # noqa: BLE001
+            import traceback
+            traceback.print_exc()
+            print(f"MTC: error al construir ({e})")
 
     # ---- páginas auxiliares
     def pag_aux(doc, bloques, extra_html, titulo_h1, archivo, titulo, desc):
@@ -1767,7 +1795,7 @@ def main():
 
     # ---- sitemap / robots
     hoy = datetime.now(timezone.utc).date().isoformat()
-    urls = [BASE_URL] + [f"{BASE_URL}{ruta(i)}" for i in ARTS] + [BASE_URL + x for x in paginas_s]
+    urls = [BASE_URL] + [f"{BASE_URL}{ruta(i)}" for i in ARTS] + [BASE_URL + x for x in paginas_s] + [BASE_URL + x for x in paginas_mtc]
     (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                       + "".join(f"<url><loc>{u}</loc><lastmod>{hoy}</lastmod></url>" for u in urls) + "</urlset>", encoding="utf-8")
     (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE_URL}sitemap.xml\n")

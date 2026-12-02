@@ -51,10 +51,14 @@ jobs:
       - name: Instalar dependencias
         run: |
           pip install -r requirements.txt
-          sudo apt-get install -y --no-install-recommends poppler-utils   # pdftotext para los conceptos del CTCP
+          sudo apt-get update -qq
+          # pdftotext para los conceptos del CTCP; tesseract (español) para los conceptos escaneados de 2014-2018
+          sudo apt-get install -y --no-install-recommends poppler-utils tesseract-ocr tesseract-ocr-spa
 
       - name: Consultar normograma DIAN
         id: sync
+        env:
+          ET_CTCP_HIST: "450"          # conceptos antiguos del CTCP que se completan con OCR en cada corrida
         # si el normograma no responde, igual se publica con los datos ya guardados en el repositorio
         continue-on-error: true
         run: |

@@ -324,6 +324,66 @@ def orientaciones(ruta):
 META = RAIZ / "data" / "ctcp_meta.json"
 
 
+def _intermedios(host: str) -> list[str]:
+    """Certificados intermedios del servidor (vía AIA «CA Issuers»).
+
+    El servidor del CTCP no envía su certificado intermedio, así que fuera de un navegador la verificación
+    TLS falla («unable to get local issuer certificate»). Se descarga el intermedio que el propio certificado
+    anuncia y se agrega a los certificados de confianza: la conexión sigue verificada contra las CA raíz."""
+    import socket
+    import ssl
+    import urllib.request
+    ctx = ssl.create_default_context()
+    ctx.check_hostname, ctx.verify_mode = False, ssl.CERT_NONE   # solo para leer el certificado
+    with socket.create_connection((host, 443), timeout=30) as s, ctx.wrap_socket(s, server_hostname=host) as ss:
+        der = ss.getpeercert(binary_form=True)
+    pems = []
+    for _ in range(3):
+        with tempfile.NamedTemporaryFile("w", suffix=".pem", delete=False) as f:
+            f.write(ssl.DER_cert_to_PEM_cert(der))
+        try:
+            info = ssl._ssl._test_decode_cert(f.name)  # noqa: SLF001 (lector de certificados de la biblioteca estándar)
+        finally:
+            os.unlink(f.name)
+        urls = [u for u in info.get("caIssuers", ()) if u.startswith("http")]
+        if not urls or info.get("issuer") == info.get("subject"):
+            break
+        crudo = urllib.request.urlopen(urls[0], timeout=30).read()
+        if crudo.lstrip().startswith(b"-----BEGIN"):
+            bloques = re.findall(rb"-----BEGIN CERTIFICATE-----.+?-----END CERTIFICATE-----", crudo, re.S)
+            der = ssl.PEM_cert_to_DER_cert(bloques[0].decode())
+        elif crudo[:2] == b"\x30\x82" and b"\x06\x09\x2a\x86\x48\x86\xf7\x0d\x01\x07\x02" in crudo[:40]:
+            # PKCS#7 (.p7c): se extrae con openssl
+            r = subprocess.run(["openssl", "pkcs7", "-inform", "DER", "-print_certs"], input=crudo, capture_output=True)
+            bloques = re.findall(rb"-----BEGIN CERTIFICATE-----.+?-----END CERTIFICATE-----", r.stdout, re.S)
+            if not bloques:
+                break
+            der = ssl.PEM_cert_to_DER_cert(bloques[0].decode())
+        else:
+            der = crudo
+        pems.append(ssl.DER_cert_to_PEM_cert(der))
+    return pems
+
+
+def sesion_http():
+    """Sesión de requests para ctcp.gov.co con la cadena de certificados completa."""
+    import requests
+    s = requests.Session()
+    s.headers["User-Agent"] = "Mozilla/5.0 (compatible; Tribudata.co ET concordado)"
+    try:
+        s.get(BASE, timeout=30)
+        return s
+    except requests.exceptions.SSLError:
+        pass
+    import certifi
+    pems = _intermedios(BASE.split("//", 1)[1].split("/")[0])
+    destino = Path(tempfile.gettempdir()) / "ctcp-cadena.pem"
+    destino.write_text(Path(certifi.where()).read_text(encoding="utf-8") + "\n" + "".join(pems), encoding="utf-8")
+    s.verify = str(destino)
+    print(f"CTCP: cadena TLS completada con {len(pems)} certificado(s) intermedio(s)")
+    return s
+
+
 def catalogo_anio(sesion, anio: int) -> list[dict]:
     """Filas de https://www.ctcp.gov.co/conceptos/<año>: número, fecha, tema, resumen y enlace al PDF."""
     from bs4 import BeautifulSoup
@@ -353,8 +413,11 @@ def incremental(max_nuevos: int = 300) -> int:
         return 0
     meta = json.loads(META.read_text(encoding="utf-8"))
     conocidos = {guid(m) for m in meta}
-    s = requests.Session()
-    s.headers["User-Agent"] = "Mozilla/5.0 (compatible; Tribudata.co ET concordado)"
+    try:
+        s = sesion_http()
+    except Exception as e:  # noqa: BLE001
+        print(f"CTCP: sin conexión ({e})")
+        return 0
     hoy = date.today().year
     nuevos = []
     for anio in (hoy, hoy - 1):
@@ -392,8 +455,80 @@ def incremental(max_nuevos: int = 300) -> int:
     return hechos
 
 
+def _ocr_uno(args):
+    g, pdf = args
+    try:
+        t, _ = a_texto(pdf)
+    except Exception:  # noqa: BLE001
+        return g, False
+    if len(re.sub(r"\s", "", t)) < 80:
+        return g, False
+    (TXT / f"{g}.txt.gz").write_bytes(gzip.compress(t.encode("utf-8")))
+    return g, True
+
+
+def historico(max_docs: int = 400, desde: int = 2014) -> int:
+    """Completa poco a poco los textos de los conceptos antiguos (2014-2018 son PDF escaneados: OCR).
+
+    Cada corrida baja como máximo max_docs PDF (pausado) y los convierte en texto en paralelo. Los conceptos ya
+    procesados quedan en data/ctcp_txt/ y no se vuelven a pedir; los que no dan texto se anotan en
+    data/ctcp_sin_texto.json para no insistir con ellos en cada corrida."""
+    import time
+    from concurrent.futures import ProcessPoolExecutor
+    if max_docs <= 0 or not META.exists():
+        return 0
+    meta = json.loads(META.read_text(encoding="utf-8"))
+    fallidos_p = RAIZ / "data" / "ctcp_sin_texto.json"
+    fallidos = set(json.loads(fallidos_p.read_text(encoding="utf-8"))) if fallidos_p.exists() else set()
+    TXT.mkdir(parents=True, exist_ok=True)
+    pend = [m for m in meta if int(m["y"]) >= desde and "guid=" in m.get("g", "") and len(guid(m)) > 30
+            and not re.search(r"CONSECUTIVO", m.get("t", ""), re.I)
+            and guid(m) not in fallidos and not (TXT / f"{guid(m)}.txt.gz").exists()]
+    pend.sort(key=lambda m: (-int(m["y"]), m["n"]))
+    if not pend:
+        return 0
+    try:
+        s = sesion_http()
+    except Exception as e:  # noqa: BLE001
+        print(f"CTCP histórico: sin conexión ({e})")
+        return 0
+    hechos, lote = 0, []
+    inicio = time.time()
+    limite = float(os.environ.get("ET_CTCP_HIST_SEG", "2400"))   # tope de tiempo por corrida
+    with ProcessPoolExecutor(max_workers=os.cpu_count() or 2) as ex:
+        for m in pend[:max_docs]:
+            if time.time() - inicio > limite:
+                break
+            try:
+                r = s.get(BASE + m["g"], timeout=90)
+                if r.ok and r.content[:4] == b"%PDF":
+                    lote.append((guid(m), r.content))
+                else:
+                    fallidos.add(guid(m))
+            except Exception as e:  # noqa: BLE001
+                print(f"CTCP {m['y']}-{m['n']}: {e}")
+            if len(lote) >= 24:
+                for g, ok in ex.map(_ocr_uno, lote):
+                    hechos += ok
+                    if not ok:
+                        fallidos.add(g)
+                lote = []
+            time.sleep(0.8)
+        for g, ok in ex.map(_ocr_uno, lote):
+            hechos += ok
+            if not ok:
+                fallidos.add(g)
+    fallidos_p.write_text(json.dumps(sorted(fallidos)), encoding="utf-8")
+    print(f"CTCP histórico: {hechos} textos nuevos; quedan {max(0, len(pend) - max_docs)} por procesar")
+    return hechos
+
+
 if __name__ == "__main__":
-    if sys.argv[1] == "texto":
+    if sys.argv[1] == "historico":
+        n = historico(int(sys.argv[2]) if len(sys.argv) > 2 else 400)
+        if n:
+            fichas(str(META), conservar_dot=True)
+    elif sys.argv[1] == "texto":
         textos(sys.argv[2:])
     elif sys.argv[1] == "incremental":
         incremental()
