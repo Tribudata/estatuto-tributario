@@ -74,7 +74,11 @@ def datos_correo(entradas: list[dict]) -> dict:
         j = leer(DATA / info["json"], {"articulos": []})
         arts_doc[doc] = {a["id"]: a for a in j["articulos"]}
     nuevos, modif, elim = [], [], set()
+    from diferencias import slug_fecha
     for e in sorted(entradas, key=lambda x: x["fecha"]):
+        # los artículos cuyo único cambio fue de formato en el normograma no se anuncian
+        det = leer(DATA / "cambios_detalle" / f"{slug_fecha(e['fecha'])}.json", {})
+        e = dict(e, modificados=[i for i in e.get("modificados", []) if det.get(i, {"sin_detalle": True})])
         for i in e.get("eliminados", []):
             elim.add(i)
         for i in e.get("nuevos", []):

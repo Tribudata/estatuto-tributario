@@ -545,6 +545,22 @@ def fecha_bitacora(f: str) -> str:
     return f"{d.day} de {MESES_ES[d.month - 1]} de {d.year} · {h}:{d.minute:02d} {'a. m.' if d.hour < 12 else 'p. m.'}"
 
 
+def cambios_visibles(cambios: list) -> list:
+    """Quita de la bitácora los artículos cuyo único cambio fue de formato en el normograma (tablas, enlaces o estilos,
+    sin cambios en el texto ni en las notas) y las actualizaciones que, sin ellos, no traen ninguna novedad."""
+    from diferencias import slug_fecha
+    out = []
+    for c in cambios:
+        det = DETALLE.get(slug_fecha(c.get("fecha", "0000-00-00 00:00")))
+        if det:
+            c = dict(c, modificados=[i for i in c.get("modificados", []) if det.get(i, {"sin_detalle": True})])
+        x = dict(IDS_BITACORA.get(c.get("fecha", ""), {}), **c)
+        if (x.get("nuevos") or x.get("modificados") or x.get("eliminados")
+                or any(int(x.get(k) or 0) for k in ("doctrina_nuevos", "jurisprudencia_nuevas", "ctcp_nuevos"))):
+            out.append(c)
+    return out
+
+
 def frase_bitacora(c: dict) -> str:
     """Resumen de una entrada de la bitácora: '4 artículos del ET, 16 conceptos DIAN y 32 sentencias'."""
     from correo_novedades import resumen_frase
@@ -1327,7 +1343,7 @@ def main():
     cargar_jurisprudencia()
     cargar_ctcp()
     meta = DOCS["et"]["meta"]
-    cambios = json.loads(CAMBIOS.read_text(encoding="utf-8")) if CAMBIOS.exists() else []
+    cambios = cambios_visibles(json.loads(CAMBIOS.read_text(encoding="utf-8")) if CAMBIOS.exists() else [])
 
     if SITE.exists():
         for hijo in SITE.iterdir():
