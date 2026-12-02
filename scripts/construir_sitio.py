@@ -516,6 +516,19 @@ CUENTA_ACTIVA = bool(CUENTA.get("supabase_url") and CUENTA.get("supabase_clave_p
 CUENTA_JS = json.dumps(CUENTA, ensure_ascii=False, separators=(",", ":"))
 
 
+def _tg_nov() -> str:
+    """Enlace al canal de Telegram en la bitácora (data/cuenta.json → telegram_canal), si está configurado."""
+    try:
+        url = json.loads((RAIZ / "data" / "cuenta.json").read_text(encoding="utf-8")).get("telegram_canal") or ""
+    except Exception:  # noqa: BLE001
+        url = ""
+    return (f' Reciba cada resumen en el <a href="{E(url)}" target="_blank" rel="noopener">canal de Telegram de {MARCA}</a>.'
+            if url.startswith("https://t.me/") else "")
+
+
+TG_NOV = _tg_nov()
+
+
 MESES_ES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
 
 
@@ -1535,7 +1548,7 @@ def main():
 
     items = [bitacora_entrada(c, abierta=(n == 0)) for n, c in enumerate(cambios)]
     nov = f"""<article class="articulo"><header class="art-cab"><p class="art-num">Bitácora</p><h1>Novedades</h1></header>
-<p class="bajada">Cada vez que el normograma DIAN publica una nueva versión del Estatuto, del Decreto 1625 o de la Resolución 227, o llegan conceptos y sentencias nuevos, el sitio se regenera y aquí queda el registro. Pulse <b>+</b> para ver el detalle de cada actualización.</p>
+<p class="bajada">Cada vez que el normograma DIAN publica una nueva versión del Estatuto, del Decreto 1625 o de la Resolución 227, o llegan conceptos y sentencias nuevos, el sitio se regenera y aquí queda el registro. Pulse <b>+</b> para ver el detalle de cada actualización.{TG_NOV}</p>
 {''.join(items) or '<p>Aún no se han detectado cambios desde la publicación inicial.</p>'}</article>"""
     (SITE / "novedades.html").write_text(pagina(f"Novedades | {MARCA}", "Registro de artículos del Estatuto Tributario, el DUR 1625 y la Resolución 227 modificados según el normograma DIAN.",
                                                 nov, "", BASE_URL + "novedades.html", meta=meta), encoding="utf-8")

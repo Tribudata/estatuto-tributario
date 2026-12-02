@@ -19,6 +19,10 @@ on:
         description: "Enviar ahora el correo de novedades pendiente a los usuarios que lo autorizaron"
         type: boolean
         default: false
+      publicar_telegram:
+        description: "Publicar ahora en el canal de Telegram el resumen de la última actualización"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ["plantillas/**", "scripts/**", "data/*.json"]
@@ -103,7 +107,7 @@ jobs:
     # resumen de novedades por correo: una vez al día (corrida de las 6:23 p. m.), después de publicar el sitio,
     # o a mano desde "Run workflow" (envío real o prueba a un solo correo). Nunca afecta la publicación.
     needs: [actualizar, publicar]
-    if: always() && needs.actualizar.result == 'success' && ((github.event_name == 'schedule' && github.event.schedule == '23 23 * * *') || (github.event_name == 'workflow_dispatch' && (inputs.enviar_novedades || inputs.correo_prueba != '')))
+    if: always() && needs.actualizar.result == 'success' && ((github.event_name == 'schedule' && github.event.schedule == '23 23 * * *') || (github.event_name == 'workflow_dispatch' && (inputs.enviar_novedades || inputs.publicar_telegram || inputs.correo_prueba != '')))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -118,6 +122,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Correo de novedades
+        if: github.event_name == 'schedule' || inputs.enviar_novedades || inputs.correo_prueba != ''
         continue-on-error: true
         env:
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
@@ -128,9 +133,21 @@ jobs:
             python scripts/enviar_novedades.py --prueba "$CORREO_PRUEBA"
           else
             python scripts/enviar_novedades.py ${{ github.event_name == 'workflow_dispatch' && '--forzar' || '' }}
-            git config user.name "tribudata-bot"
-            git config user.email "actions@users.noreply.github.com"
-            git add data/correo_novedades.json
-            git commit -m "Correo de novedades: estado del envío" || echo "Sin cambios de estado"
-            git pull --rebase --autostash -q && git push || echo "No se pudo guardar el estado del correo"
           fi
+
+      - name: Canal de Telegram
+        if: github.event_name == 'schedule' || inputs.publicar_telegram
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/enviar_novedades.py --telegram ${{ inputs.publicar_telegram && '--forzar' || '' }}
+
+      - name: Guardar estado de los envíos
+        if: always() && inputs.correo_prueba == ''
+        run: |
+          git config user.name "tribudata-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/correo_novedades.json
+          git commit -m "Novedades: estado del correo y de Telegram" || echo "Sin cambios de estado"
+          git pull --rebase --autostash -q && git push || echo "No se pudo guardar el estado"

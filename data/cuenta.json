@@ -1,5 +1,5 @@
 {
-  "_ayuda": "Registro gratuito. Pegue aquí la URL del proyecto y la clave pública (anon / publishable) de Supabase: Project Settings → API. NUNCA ponga la clave service_role. Con los dos campos vacíos el registro queda apagado. Datos del responsable para la política de privacidad: responsable, responsable_identificacion (NIT o cédula), direccion, telefono, contacto (correo) y domicilio; los vacíos no se muestran. Correo de novedades: correo_remitente y correo_nombre (remitente verificado en Brevo) y correo_max_diario (tope por día; el plan gratuito de Brevo permite 300 correos diarios en total, incluidos los códigos de acceso).",
+  "_ayuda": "Registro gratuito. Pegue aquí la URL del proyecto y la clave pública (anon / publishable) de Supabase: Project Settings → API. NUNCA ponga la clave service_role. Con los dos campos vacíos el registro queda apagado. Datos del responsable para la política de privacidad: responsable, responsable_identificacion (NIT o cédula), direccion, telefono, contacto (correo) y domicilio; los vacíos no se muestran. Correo de novedades: correo_remitente y correo_nombre (remitente verificado en Brevo) y correo_max_diario (tope por día; el plan gratuito de Brevo permite 300 correos diarios en total, incluidos los códigos de acceso). telegram_canal: enlace público del canal (https://t.me/...), se muestra en la bitácora de novedades.",
   "supabase_url": "https://bnslcolginkkhtopqagz.supabase.co",
   "supabase_clave_publica": "sb_publishable_0WSFIeZPrqVGgB_UpJeBYw_TgAzC9a2",
   "google": true,
@@ -16,5 +16,6 @@
   "fecha_vigencia": "1 de diciembre de 2026",
   "correo_remitente": "tribudata@tribudata.co",
   "correo_nombre": "Tribudata.co",
-  "correo_max_diario": 250
+  "correo_max_diario": 250,
+  "telegram_canal": ""
 }

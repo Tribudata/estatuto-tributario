@@ -16,6 +16,9 @@ Uso:
   python scripts/enviar_novedades.py                    envío normal (respeta la regla de uno al día)
   python scripts/enviar_novedades.py --prueba a@b.co    envía el resumen pendiente solo a ese correo (no cambia el estado)
   python scripts/enviar_novedades.py --simular          arma el correo y lo guarda en correo_simulado.html, sin enviar
+  python scripts/enviar_novedades.py --telegram         publica el resumen pendiente en el canal de Telegram
+                                                        (TELEGRAM_BOT_TOKEN y TELEGRAM_CHAT_ID; con --forzar publica
+                                                        la última actualización aunque ya se haya publicado)
 """
 from __future__ import annotations
 
@@ -163,12 +166,82 @@ def enviar(clave: str, remitente: tuple[str, str], correo: str, nombre: str, asu
     return False, "sin respuesta"
 
 
+# ------------------------------------------------------------------ Telegram
+def _h(t) -> str:
+    return str(t).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def mensaje_telegram(d: dict) -> str:
+    """Resumen corto para el canal (HTML de Telegram, máx. 4096 caracteres)."""
+    from correo_novedades import CORTO, contra, corto, resumen_frase, tema_doctrina, tema_sentencia
+    n_arts = {k: len(v) for k, v in d["articulos"].items() if v}
+    frase = resumen_frase(n_arts, d["n_doctrina"], d["n_sentencias"], d["n_ctcp"])
+    L = ["📘 <b>Estatuto Tributario · Novedades</b>", f"{_h(d['fecha'])} · corte del normograma DIAN: {_h(d['corte'])}", "",
+         f"<b>{_h(frase[:1].upper() + frase[1:])}</b>"]
+    for k in ("et", "dur", "r227"):
+        lst = d["articulos"].get(k) or []
+        if lst:
+            arts = ", ".join(f'<a href="{_h(url)}">{_h(etq)}</a>' + (" (nuevo)" if tipo == "nuevo" else "") for _i, etq, _e, url, tipo in lst[:12])
+            L += ["", f"<b>{CORTO[k]}</b>: {arts}" + (f" y {len(lst) - 12} más" if len(lst) > 12 else "")]
+    if d["n_doctrina"]:
+        L += ["", f"<b>Doctrina DIAN</b> ({d['n_doctrina']})"]
+        L += [f'• <a href="{_h(x["url"])}">{_h(x["rotulo"])}</a>: {_h(corto(tema_doctrina(x["tema"]), 110))}' for x in d["doctrina"][:3]]
+    if d["n_sentencias"]:
+        L += ["", f"<b>Consejo de Estado</b> ({d['n_sentencias']})"]
+        L += [f'• <a href="{_h(x["url"])}">Sentencia {_h(x.get("interno") or x.get("rad") or "")}</a> {_h(corto(contra(x), 60))}: {_h(corto(tema_sentencia(x), 100))}'
+              for x in d["sentencias"][:3]]
+    if d["n_ctcp"]:
+        L += ["", f"<b>CTCP</b> ({d['n_ctcp']})"]
+        L += [f'• <a href="{_h(x["url"])}">{_h(x["rotulo"])}</a>: {_h(corto(x["tema"], 100))}' for x in d["ctcp"][:3]]
+    L += ["", f'🔎 <a href="{SITIO}novedades.html">Ver el detalle en la bitácora</a>']
+    texto = "\n".join(L)
+    return texto if len(texto) <= 4000 else texto[:3900].rsplit("\n", 1)[0] + f'\n…\n\n🔎 <a href="{SITIO}novedades.html">Ver el detalle en la bitácora</a>'
+
+
+def publicar_telegram(a, cambios: list, estado: dict, hoy: str):
+    token, chat = os.environ.get("TELEGRAM_BOT_TOKEN", ""), os.environ.get("TELEGRAM_CHAT_ID", "")
+    if not (token and chat):
+        print("Telegram: faltan los secretos TELEGRAM_BOT_TOKEN o TELEGRAM_CHAT_ID; no se publica nada.")
+        return
+    if "telegram_hasta" not in estado and not a.forzar:
+        estado["telegram_hasta"] = cambios[0]["fecha"] if cambios else ""
+        ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print("Telegram: estado inicial creado; se publicará a partir de la próxima actualización.")
+        return
+    desde = estado.get("telegram_hasta", "")
+    entradas = [c for c in cambios if c["fecha"] > desde]
+    if a.forzar:
+        entradas = entradas or cambios[:1]
+    elif estado.get("telegram_ultimo") == hoy:
+        print("Telegram: ya se publicó hoy; lo pendiente sale mañana.")
+        return
+    if not entradas:
+        print("Telegram: no hay novedades pendientes.")
+        return
+    datos = datos_correo(entradas)
+    if hay_algo(datos):
+        texto = mensaje_telegram(datos)
+        r = requests.post(f"{os.environ.get('ET_TELEGRAM_URL', 'https://api.telegram.org')}/bot{token}/sendMessage",
+                          json={"chat_id": chat, "text": texto, "parse_mode": "HTML", "link_preview_options": {"is_disabled": True}},
+                          timeout=60)
+        if not r.ok:
+            print(f"Telegram: no se pudo publicar ({r.status_code}): {r.text[:300]}")
+            sys.exit(1)
+        print("Telegram: resumen publicado en el canal.")
+        estado["telegram_ultimo"] = hoy
+    else:
+        print("Telegram: las entradas pendientes no traen nada que avisar.")
+    estado["telegram_hasta"] = max(estado.get("telegram_hasta", ""), max(c["fecha"] for c in entradas))
+    ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
 # ------------------------------------------------------------------ principal
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--prueba", help="enviar solo a este correo, sin tocar el estado")
     ap.add_argument("--simular", action="store_true")
     ap.add_argument("--forzar", action="store_true", help="ignorar la regla de un correo al día")
+    ap.add_argument("--telegram", action="store_true", help="publicar en el canal de Telegram en vez de enviar correos")
     a = ap.parse_args()
 
     cfg = leer(DATA / "cuenta.json", {})
@@ -177,6 +250,9 @@ def main():
     cambios = leer(DATA / "cambios.json", [])
     estado = leer(ESTADO, {})
     hoy = datetime.now(BOGOTA).strftime("%Y-%m-%d")
+    if a.telegram:
+        publicar_telegram(a, cambios, estado, hoy)
+        return
 
     if not estado.get("incluido_hasta") and not a.prueba and not a.simular:
         # primera vez: no se envía el historial; desde aquí en adelante sí

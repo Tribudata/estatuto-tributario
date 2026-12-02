@@ -205,6 +205,14 @@ Configuración (una sola vez):
    `SUPABASE_SECRET_KEY`. Nunca las ponga en archivos del repositorio.
 5. Prueba: *Actions → Run workflow* con "correo_prueba" = su correo. Envío real a mano: marque "enviar_novedades".
 
+### Canal de Telegram
+
+El mismo flujo publica el resumen (como máximo uno al día, después del correo) en un canal de Telegram donde solo
+publica Tribudata.co. Secretos del repositorio: `TELEGRAM_BOT_TOKEN` (lo entrega @BotFather) y `TELEGRAM_CHAT_ID`
+(`@nombre_del_canal` si es público). El bot debe ser administrador del canal con permiso para publicar. Prueba:
+*Actions → Run workflow* marcando "publicar_telegram". `telegram_canal` en `data/cuenta.json` (https://t.me/…) agrega el
+enlace al canal en la bitácora del sitio.
+
 Pagos premium (más adelante): la pasarela (Wompi, Mercado Pago, ePayco…) avisa del pago a una *Edge Function* de
 Supabase que, con la clave secreta guardada solo en Supabase, escribe `plan = 'premium'` y `vence` en `public.planes`.
 El navegador ya lee ese plan (`window.ETC_CUENTA.actual().plan`).
