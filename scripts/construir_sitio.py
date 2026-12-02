@@ -527,6 +527,7 @@ def _tg_nov() -> str:
 
 
 TG_NOV = _tg_nov()
+IDS_BITACORA = json.loads((RAIZ / "data" / "cambios_ids.json").read_text(encoding="utf-8")) if (RAIZ / "data" / "cambios_ids.json").exists() else {}
 
 
 MESES_ES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
@@ -542,9 +543,25 @@ def fecha_bitacora(f: str) -> str:
     return f"{d.day} de {MESES_ES[d.month - 1]} de {d.year} · {h}:{d.minute:02d} {'a. m.' if d.hour < 12 else 'p. m.'}"
 
 
+def frase_bitacora(c: dict) -> str:
+    """Resumen de una entrada de la bitácora: '4 artículos del ET, 16 conceptos DIAN y 32 sentencias'."""
+    from correo_novedades import resumen_frase
+    n_arts, n_elim = {}, len(c.get("eliminados", []))
+    for i in c.get("nuevos", []) + c.get("modificados", []):
+        try:
+            n_arts[doc_de(i)] = n_arts.get(doc_de(i), 0) + 1
+        except Exception:  # noqa: BLE001
+            pass
+    frase = resumen_frase(n_arts, int(c.get("doctrina_nuevos") or 0), int(c.get("jurisprudencia_nuevas") or 0), int(c.get("ctcp_nuevos") or 0))
+    if n_elim:
+        frase = (frase + " · " if frase != "sin cambios" else "") + f"{n_elim} retirados de la compilación"
+    return frase
+
+
 def bitacora_entrada(c: dict, abierta: bool = False) -> str:
     """Una actualización de la bitácora: fecha, resumen y, al desplegar (+), el detalle segmentado por fuente."""
-    from correo_novedades import contra, fecha_larga, resumen_frase, tema_doctrina, tema_sentencia
+    from correo_novedades import contra, corto, fecha_larga, problema_sentencia, resumen_doctrina, resumen_frase, tema_doctrina, tema_sentencia
+    c = dict(IDS_BITACORA.get(c.get("fecha", ""), {}), **c)   # ids reconstruidos para entradas antiguas
     por_doc = {d: {"nuevo": [], "mod": [], "elim": []} for d in DOCINFO}
     for tipo, clave in (("nuevo", "nuevos"), ("mod", "modificados"), ("elim", "eliminados")):
         for i in c.get(clave, []):
@@ -552,18 +569,14 @@ def bitacora_entrada(c: dict, abierta: bool = False) -> str:
                 por_doc[doc_de(i)][tipo].append(i)
             except Exception:  # noqa: BLE001
                 pass
-    n_arts = {d: len(v["nuevo"]) + len(v["mod"]) for d, v in por_doc.items()}
     n_doc, n_jur, n_ctcp = (int(c.get("doctrina_nuevos") or 0), int(c.get("jurisprudencia_nuevas") or 0), int(c.get("ctcp_nuevos") or 0))
-    frase = resumen_frase(n_arts, n_doc, n_jur, n_ctcp)
-    n_elim = sum(len(v["elim"]) for v in por_doc.values())
-    if n_elim:
-        frase = (frase if frase != "sin cambios" else "") + (" · " if frase != "sin cambios" else "") + f"{n_elim} retirados de la compilación"
+    frase = frase_bitacora(c)
 
     def art_li(i):
         if i not in ARTS:
             return f"<li>{E(i)}</li>"
         return (f'<li><a href="{ruta(i)}"><b>{E(etiqueta_art(ARTS[i]))}</b></a> '
-                f'<span>{E(oracion(ARTS[i]["epigrafe"])[:120])}</span></li>')
+                f'<span class="tema">{E(oracion(ARTS[i]["epigrafe"])[:120])}</span></li>')
 
     segs = []
     for d, v in por_doc.items():
@@ -577,22 +590,30 @@ def bitacora_entrada(c: dict, abierta: bool = False) -> str:
     ver = "index.html?ver="
     if n_doc:
         ids = [i for i in c.get("doctrina_ids", []) if i in CONC]
-        lis = "".join(f'<li><a href="{ver}{E(i)}"><b>{E(CONC[i].get("rotulo", i))}</b></a> <span class="fecha">{E(CONC[i].get("fecha", ""))}</span> '
-                      f'<span>{E(tema_doctrina(CONC[i].get("tema", "")))}</span></li>' for i in ids)
+        lis = "".join(f'<li><a href="{ver}{E(i)}"><b>{E(CONC[i].get("rotulo", i))}</b></a> <span class="fecha">{E(CONC[i].get("fecha", ""))}</span>'
+                      f'<span class="tema">{E(tema_doctrina(CONC[i].get("tema", "")))}</span>'
+                      + (f'<span class="sintesis">{E(resumen_doctrina(CONC[i]))}</span>' if resumen_doctrina(CONC[i]) else "") + '</li>'
+                      for i in ids)
         segs.append(f'<section class="seg seg-doc"><h3><span class="badge badge-doc">DIAN</span> Doctrina DIAN</h3>'
                     f'<p class="seg-n">{miles(n_doc)} {"concepto u oficio nuevo" if n_doc == 1 else "conceptos y oficios nuevos"} incorporados.</p>'
                     f'{f"<ul class=lista-cambios>{lis}</ul>" if lis else ""}</section>')
     if n_jur:
         ids = [i for i in c.get("jurisprudencia_ids", []) if i in JUR]
         lis = "".join(f'<li><a href="{ver}{E(i)}"><b>Sentencia {E(JUR[i].get("interno") or JUR[i].get("rad") or "")}</b></a> '
-                      f'<span class="fecha">{E(fecha_larga(JUR[i].get("fecha", "")))} · {E(contra(JUR[i]))}</span> <span>{E(tema_sentencia(JUR[i]))}</span></li>' for i in ids)
+                      f'<span class="fecha">{E(fecha_larga(JUR[i].get("fecha", "")))} · {E(corto(contra(JUR[i]), 90))}</span>'
+                      f'<span class="tema">{E(tema_sentencia(JUR[i]))}</span>'
+                      + (f'<span class="sintesis"><i>Problema jurídico:</i> {E(problema_sentencia(JUR[i]))}</span>' if problema_sentencia(JUR[i])
+                         else (f'<span class="sintesis">{E(corto(JUR[i].get("extracto") or "", 240))}</span>' if JUR[i].get("extracto") else "")) + '</li>'
+                      for i in ids)
         segs.append(f'<section class="seg seg-jur"><h3><span class="badge badge-jur">CE</span> Consejo de Estado · Sección Cuarta</h3>'
                     f'<p class="seg-n">{miles(n_jur)} {"sentencia nueva incorporada" if n_jur == 1 else "sentencias nuevas incorporadas"}.</p>'
                     f'{f"<ul class=lista-cambios>{lis}</ul>" if lis else ""}</section>')
     if n_ctcp:
         ids = [i for i in c.get("ctcp_ids", []) if i in CTCP]
         lis = "".join(f'<li><a href="{ver}{E(i)}"><b>Concepto {E(str(CTCP[i].get("num", "")))} de {E(str(CTCP[i].get("anio", "")))}</b></a> '
-                      f'<span>{E((CTCP[i].get("tema") or "")[:150])}</span></li>' for i in ids)
+                      f'<span class="tema">{E(corto(CTCP[i].get("tema") or "", 150))}</span>'
+                      + (f'<span class="sintesis">{E(corto(CTCP[i].get("resumen") or "", 260))}</span>' if CTCP[i].get("resumen") else "") + '</li>'
+                      for i in ids)
         segs.append(f'<section class="seg seg-ctcp"><h3><span class="badge badge-ctcp">CTCP</span> Consejo Técnico de la Contaduría Pública</h3>'
                     f'<p class="seg-n">{miles(n_ctcp)} {"concepto nuevo revisado" if n_ctcp == 1 else "conceptos nuevos revisados"}.</p>'
                     f'{f"<ul class=lista-cambios>{lis}</ul>" if lis else ""}</section>')
@@ -1455,8 +1476,8 @@ def main():
     n_rel = sum(len(l) for k, v in REL.items() if doc_de(k) == "et" for l in v.values()) + \
         sum(len(l) for k, v in REL.items() if doc_de(k) != "et" for o, l in v.items() if o != "et") // 2
     ult = cambios[0] if cambios else None
-    aviso = (f'<a class="aviso-nov" href="novedades.html"><b>Última actualización:</b> {E(ult["fecha"])} — '
-             f'{len(ult.get("modificados", []))} modificados, {len(ult.get("nuevos", []))} nuevos</a>') if ult else ""
+    aviso = (f'<a class="aviso-nov" href="novedades.html"><b>Última actualización:</b> {E(fecha_bitacora(ult["fecha"]).split(" · ")[0])} — '
+             f'{E(frase_bitacora(ult))}</a>') if ult else ""
     radios = "".join(f'<label><input type="radio" name="fuente" value="{d}"> {E(DOCINFO[d]["corto"] if d != "et" else "Estatuto")}</label>' for d in DOCINFO)
     if CONC:
         radios += '<label><input type="radio" name="fuente" value="doc"> Doctrina DIAN</label>'

@@ -46,6 +46,23 @@ def tema_sentencia(s: dict) -> str:
     return " · ".join(utiles) or oracion(s.get("clase") or "Sentencia")
 
 
+def resumen_doctrina(x: dict, n: int = 260) -> str:
+    """Tesis del concepto o, si no la hay, el inicio de su análisis, sin la numeración del documento."""
+    t = (x.get("tesis") or "").strip() or (x.get("extracto") or "").strip()
+    t = re.sub(r"^\s*(\d+(\.\d+)*[.)]|[IVX]+\.)\s*", "", t)
+    return corto(t, n)
+
+
+def problema_sentencia(s: dict, n: int = 240) -> str:
+    """'¿Pregunta del problema jurídico? Sí/No.' a partir del primer problema registrado en la relatoría."""
+    for p in s.get("problemas") or []:
+        if isinstance(p, (list, tuple)) and p and p[0]:
+            r = (p[1] if len(p) > 1 else "") or ""
+            r = {"si": "Sí", "sí": "Sí", "no": "No"}.get(r.strip().lower(), r.strip())
+            return corto(p[0].strip(), n) + (f" {r}." if r else "")
+    return ""
+
+
 def contra(s: dict) -> str:
     d = (s.get("demandado") or "").strip()
     if "IMPUESTOS Y ADUANAS" in d.upper():

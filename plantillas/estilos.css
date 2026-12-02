@@ -379,7 +379,11 @@ details.desp[open]{box-shadow:inset 3px 0 0 var(--c)}
 .cambio .lista-cambios{margin:0;padding-left:0;list-style:none}
 .cambio .lista-cambios li{padding:4px 0;line-height:1.45;font-size:14.5px}
 .cambio .lista-cambios li .fecha{color:var(--tenue);font-size:13px}
-.cambio .lista-cambios li>span:last-child{display:block;color:var(--tinta)}
+.cambio .lista-cambios li{padding:7px 0}
+.cambio .lista-cambios li+li{border-top:1px solid var(--linea)}
+.cambio .lista-cambios .tema{display:block;color:var(--tinta)}
+.cambio .lista-cambios .sintesis{display:block;margin-top:3px;font-size:13.5px;line-height:1.5;color:var(--suave)}
+.cambio .lista-cambios .sintesis i{font-style:normal;font-weight:600;color:var(--tinta)}
 @media (max-width:640px){.cambio>summary{padding:14px 14px;gap:10px}.cambio-res{font-size:17px}.cambio-det{padding:4px 14px 16px}}
 .notas-pie{border-top:1px solid var(--linea);margin-top:22px;padding-top:12px;font-size:14px}
 
