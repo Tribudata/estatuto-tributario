@@ -87,7 +87,7 @@ def resumen_frase(n_arts: dict, n_doc: int = 0, n_jur: int = 0, n_ctcp: int = 0)
 
 
 # ------------------------------------------------------------------ plantilla
-def _seg(clave: str, titulo: str, items_html: str, pie: str = "") -> str:
+def _seg(clave: str, titulo: str, items_html: str, pie: str = "", sub: bool = True) -> str:
     c = COLOR[clave]
     return f"""
 <tr><td style="padding:22px 32px 0">
@@ -95,7 +95,7 @@ def _seg(clave: str, titulo: str, items_html: str, pie: str = "") -> str:
     <tr><td style="border-left:4px solid {c};padding:2px 0 2px 14px">
       <span style="display:inline-block;font:700 11px/1 Arial,Helvetica,sans-serif;letter-spacing:.4px;color:#fff;background:{c};border-radius:4px;padding:4px 7px">{E(CORTO[clave])}</span>
       <div style="font:700 18px/1.3 Georgia,'Times New Roman',serif;color:#14202E;margin:8px 0 2px">{titulo}</div>
-      <div style="font:400 13px/1.4 Arial,Helvetica,sans-serif;color:#5B6474">{E(NOMBRE[clave])}</div>
+      {f'<div style="font:400 13px/1.4 Arial,Helvetica,sans-serif;color:#5B6474">{E(NOMBRE[clave])}</div>' if sub else ''}
     </td></tr>
     <tr><td style="padding:10px 0 0 18px">{items_html}</td></tr>
     {f'<tr><td style="padding:6px 0 0 18px;font:400 13px/1.5 Arial,Helvetica,sans-serif">{pie}</td></tr>' if pie else ''}
@@ -110,62 +110,105 @@ def _item(titulo: str, detalle: str, url: str = "") -> str:
             f'{"<br>" + detalle if detalle else ""}</p>')
 
 
-def armar(d: dict, nombre: str = "", baja_url: str = "#") -> tuple[str, str, str]:
-    """d: {'corte', 'fecha', 'articulos': {doc: [(id, etiqueta, epígrafe, url, tipo)]}, 'doctrina': [...], 'sentencias': [...],
-    'n_doctrina', 'n_sentencias', 'n_ctcp', 'ctcp': [...]} → (asunto, texto, html)"""
-    arts = d.get("articulos", {})
+def epi_txt(t: str) -> str:
+    t = (t or "").strip().rstrip(".")
+    return (t[:1].upper() + t[1:].lower()) if t.isupper() else t
+
+
+def estructura(d: dict, max_art: int = 8, max_item: int = 4) -> dict:
+    """Contenido común del canal de Telegram y del correo: mismos segmentos, mismos elementos, mismos textos y los
+    mismos enlaces a la bitácora del sitio, abierta en el punto exacto (artículo, concepto o sentencia)."""
+    nov = SITIO + "novedades.html"
+    anclas, base = d.get("anclas") or {}, d.get("ancla") or ""
+    ancla = lambda i, url="": f"{nov}#n-{anclas.get(i, base)}-{i}" if base else (url or nov)
+    seg = lambda clave, ej=None: f"{nov}#n-{anclas.get(ej, base)}-{clave}" if base else nov
+    arts = d.get("articulos") or {}
     n_arts = {k: len(v) for k, v in arts.items() if v}
-    resumen = resumen_frase(n_arts, d.get("n_doctrina", 0), d.get("n_sentencias", 0), d.get("n_ctcp", 0))
-    asunto = f"Novedades del Estatuto Tributario: {resumen}"
-
-    # cifras de cabecera
-    cifras = []
-    for k, n, etq in (("et", sum(n_arts.get(x, 0) for x in ("et", "dur", "r227")), "artículos modificados o nuevos"),
-                      ("doc", d.get("n_doctrina", 0), "conceptos y oficios DIAN"),
-                      ("jur", d.get("n_sentencias", 0), "sentencias del Consejo de Estado"),
-                      ("ctcp", d.get("n_ctcp", 0), "conceptos del CTCP")):
-        if n:
-            cifras.append(f'<td align="center" style="padding:12px 6px;border-top:3px solid {COLOR[k]};background:#F6F8FB">'
-                          f'<div style="font:700 26px/1 Georgia,serif;color:#14202E">{n}</div>'
-                          f'<div style="font:400 12px/1.35 Arial,Helvetica,sans-serif;color:#5B6474;margin-top:6px">{etq}</div></td>')
-    sep = '<td width="8" style="font-size:0">&nbsp;</td>'
-    tabla_cifras = (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{sep.join(cifras)}</tr></table>'
-                    if cifras else "")
-
-    segs, sin = [], []
+    frase = resumen_frase(n_arts, d.get("n_doctrina", 0), d.get("n_sentencias", 0), d.get("n_ctcp", 0))
+    segs = []
     for k in ("et", "dur", "r227"):
         lst = arts.get(k) or []
         if not lst:
-            sin.append(CORTO[k])
             continue
-        items = "".join(_item(f"{E(etq)}" + (' <span style="font-weight:400;color:#2E7D32">· nuevo</span>' if tipo == "nuevo" else ""),
-                              E(oracion(epi)), url) for _i, etq, epi, url, tipo in lst[:MAX_ITEMS])
-        mas = len(lst) - MAX_ITEMS
-        pie = f'<a href="{SITIO}novedades.html" style="color:#1D5FA8">Ver los {len(lst)} artículos</a>' if mas > 0 else ""
-        segs.append(_seg(k, f"{len(lst)} {'artículo modificado' if len(lst) == 1 else 'artículos con cambios'}", items, pie))
+        items = []
+        for i, etq, epi, url, tipo in lst[:max_art]:
+            cs = (d.get("citas") or {}).get(i, [])
+            items.append({"t": etq, "u": ancla(i, url), "nuevo": tipo == "nuevo", "d": corto(epi_txt(epi), 90) if epi_txt(epi) else "",
+                          "sep": " · ", "citas": [(c, ancla(i, url)) for c in cs[:3]], "citas_mas": max(0, len(cs) - 3)})
+        segs.append({"k": k, "emoji": "📑", "titulo": NOMBRE[k], "n": len(lst), "u": seg(k, lst[0][0]), "items": items,
+                     "mas": (f"Ver los {len(lst)} artículos", seg(k, lst[0][0])) if len(lst) > max_art else None})
     if d.get("n_doctrina"):
-        items = "".join(_item(E(x["rotulo"]), f'<span style="color:#5B6474">{E(x["fecha"])}</span> · {E(tema_doctrina(x["tema"]))}',
-                              x.get("url") or (BASE_DOCS + x["archivo"])) for x in d.get("doctrina", [])[:MAX_ITEMS])
-        segs.append(_seg("doc", f"{d['n_doctrina']} conceptos y oficios nuevos", items,
-                         f'<a href="{SITIO}novedades.html" style="color:#1D5FA8">Ver todos en la bitácora</a>' if d["n_doctrina"] > MAX_ITEMS else ""))
-    else:
-        sin.append("Doctrina DIAN")
+        lst = d.get("doctrina") or []
+        u = seg("doc", (lst or [{}])[0].get("id"))
+        segs.append({"k": "doc", "emoji": "🏛", "titulo": "Doctrina DIAN", "n": d["n_doctrina"], "u": u,
+                     "items": [{"t": x["rotulo"], "u": ancla(x["id"], x.get("url", "")), "d": corto(tema_doctrina(x["tema"]), 110), "sep": ": "}
+                               for x in lst[:max_item]],
+                     "mas": (f"Ver los {d['n_doctrina']} conceptos y oficios", u) if d["n_doctrina"] > max_item else None})
     if d.get("n_sentencias"):
-        items = "".join(_item(f"Sentencia {E(x.get('interno') or x.get('rad', ''))}",
-                              f'<span style="color:#5B6474">{E(fecha_larga(x.get("fecha", "")))} · {E(contra(x))}</span><br>{E(tema_sentencia(x))}',
-                              x.get("url", "")) for x in d.get("sentencias", [])[:MAX_ITEMS])
-        segs.append(_seg("jur", f"{d['n_sentencias']} sentencias nuevas", items,
-                         f'<a href="{SITIO}novedades.html" style="color:#1D5FA8">Ver las {d["n_sentencias"]} sentencias</a>' if d["n_sentencias"] > MAX_ITEMS else ""))
-    else:
-        sin.append("Consejo de Estado")
+        lst = d.get("sentencias") or []
+        u = seg("jur", (lst or [{}])[0].get("id"))
+        segs.append({"k": "jur", "emoji": "⚖️", "titulo": "Consejo de Estado", "n": d["n_sentencias"], "u": u,
+                     "items": [{"t": f"Sentencia {x.get('interno') or x.get('rad') or ''}", "u": ancla(x["id"], x.get("url", "")),
+                                "x": corto(contra(x), 60), "d": corto(tema_sentencia(x), 100), "sep": ": "} for x in lst[:max_item]],
+                     "mas": (f"Ver las {d['n_sentencias']} sentencias", u) if d["n_sentencias"] > max_item else None})
     if d.get("n_ctcp"):
-        items = "".join(_item(E(x["rotulo"]), E(corto(x.get("tema", ""), 150)), x.get("url", "")) for x in d.get("ctcp", [])[:MAX_ITEMS])
-        segs.append(_seg("ctcp", f"{d['n_ctcp']} conceptos nuevos", items))
-    else:
-        sin.append("CTCP")
+        lst = d.get("ctcp") or []
+        segs.append({"k": "ctcp", "emoji": "📗", "titulo": "CTCP", "n": d["n_ctcp"], "u": seg("ctcp", (lst or [{}])[0].get("id")),
+                     "items": [{"t": x["rotulo"], "u": ancla(x["id"], x.get("url", "")), "d": corto(x.get("tema", ""), 100), "sep": ": "}
+                               for x in lst[:max_item]], "mas": None})
+    return {"fecha": d.get("fecha", ""), "corte": d.get("corte", ""), "frase": frase[:1].upper() + frase[1:], "segs": segs,
+            "pie": f"{nov}#n-{base}" if base else nov}
+
+
+def _linea_item(it: dict, enlace) -> str:
+    """'• Título (nuevo) extra · detalle' con el enlace que arme cada canal."""
+    return (enlace(it["t"], it["u"]) + (" (nuevo)" if it.get("nuevo") else "") + (f" {_esc(it['x'])}" if it.get("x") else "")
+            + ((it["sep"] + _esc(it["d"])) if it.get("d") or it["sep"] == ": " else ""))
+
+
+def _esc(t) -> str:
+    return str(t).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def telegram(e: dict) -> str:
+    """Mensaje del canal (HTML de Telegram)."""
+    a = lambda t, u: f'<a href="{u}">{_esc(t)}</a>'
+    L = ["📘 <b>Estatuto Tributario · Novedades</b>", f"{_esc(e['fecha'])} · corte del normograma DIAN: {_esc(e['corte'])}", "",
+         f"<b>{_esc(e['frase'])}</b>"]
+    for s in e["segs"]:
+        L += ["", f'{s["emoji"]} <b>{a(s["titulo"], s["u"])}</b> ({s["n"]})']
+        for it in s["items"]:
+            L.append("• " + _linea_item(it, a))
+            if it.get("citas"):
+                L.append("   ↳ " + ", ".join(a(c, u) for c, u in it["citas"]) + (f" y {it['citas_mas']} más" if it.get("citas_mas") else ""))
+        if s.get("mas"):
+            L.append("• " + a(*s["mas"]))
+    return "\n".join(L) + f'\n\n🔎 <a href="{e["pie"]}">Ver todas las novedades en la bitácora</a>'
+
+
+def armar(d: dict, nombre: str = "", baja_url: str = "#", limites: tuple = (8, 4)) -> tuple[str, str, str]:
+    """d: resultado de enviar_novedades.datos_correo → (asunto, texto, html). El contenido es el mismo del mensaje de
+    Telegram (función estructura): mismos segmentos, elementos, textos y enlaces a la bitácora; cambia solo la presentación."""
+    e = estructura(d, *limites)
+    asunto = f"Novedades del Estatuto Tributario: {e['frase'][:1].lower() + e['frase'][1:]}"
+    enl = lambda t, u: f'<a href="{E(u)}" style="color:#1D5FA8;text-decoration:none;font-weight:700">{_esc(t)}</a>'
+    segs = []
+    for s in e["segs"]:
+        items = ""
+        for it in s["items"]:
+            linea = _linea_item(it, enl)
+            if it.get("citas"):
+                linea += ('<br><span style="font:400 13px/1.5 Arial,Helvetica,sans-serif;color:#5B6474">↳ '
+                          + ", ".join(f'<a href="{E(u)}" style="color:#1D5FA8;text-decoration:none">{_esc(c)}</a>' for c, u in it["citas"])
+                          + (f" y {it['citas_mas']} más" if it.get("citas_mas") else "") + "</span>")
+            items += f'<p style="margin:0 0 10px;font:400 14px/1.5 Arial,Helvetica,sans-serif;color:#2B3542">• {linea}</p>'
+        pie = f'• <a href="{E(s["mas"][1])}" style="color:#1D5FA8">{_esc(s["mas"][0])}</a>' if s.get("mas") else ""
+        titulo = (f'{s["emoji"]} <a href="{E(s["u"])}" style="color:#14202E;text-decoration:none">{_esc(s["titulo"])}</a>'
+                  f' <span style="font-weight:400;color:#5B6474">({s["n"]})</span>')
+        segs.append(_seg(s["k"], titulo, items, pie, sub=NOMBRE[s["k"]] != s["titulo"]))
 
     saludo = f"Hola, {E(nombre.split()[0])}:" if nombre else "Hola:"
-    preheader = f"Corte del normograma DIAN: {d.get('corte', '')}. {resumen[:1].upper() + resumen[1:]}."
+    preheader = f"{e['fecha']} · corte del normograma DIAN: {e['corte']}. {e['frase']}."
     cuerpo = f"""<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>{E(asunto)}</title></head>
@@ -176,21 +219,19 @@ def armar(d: dict, nombre: str = "", baja_url: str = "#") -> tuple[str, str, str
 <tr><td style="background:#0E1A2B;padding:22px 32px">
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
     <td style="font:700 22px/1 Georgia,'Times New Roman',serif;color:#FFFFFF">Tribudata.co</td>
-    <td align="right" style="font:400 12px/1.3 Arial,Helvetica,sans-serif;color:#9FB3CC">Bitácora de novedades<br>{E(d.get('fecha', ''))}</td>
+    <td align="right" style="font:400 12px/1.3 Arial,Helvetica,sans-serif;color:#9FB3CC">Bitácora de novedades<br>{E(e['fecha'])}</td>
   </tr></table>
-  <div style="font:600 30px/1.15 Georgia,'Times New Roman',serif;color:#3E9BF3;margin-top:18px">Estatuto Tributario</div>
+  <div style="font:600 30px/1.15 Georgia,'Times New Roman',serif;color:#3E9BF3;margin-top:18px">📘 Estatuto Tributario · Novedades</div>
   <div style="width:56px;height:2px;background:#34CBF4;margin:12px 0 0"></div>
 </td></tr>
 <tr><td style="padding:26px 32px 4px;font:400 15px/1.6 Arial,Helvetica,sans-serif;color:#2B3542">
   <p style="margin:0 0 10px">{saludo}</p>
-  <p style="margin:0 0 18px">El normograma de la DIAN publicó una nueva versión, con corte al <b>{E(d.get('corte', ''))}</b>.
-  Este es el resumen de lo que cambió en el Estatuto Tributario de Tribudata.co:</p>
-  {tabla_cifras}
+  <p style="margin:0 0 6px;color:#5B6474">{E(e['fecha'])} · corte del normograma DIAN: {E(e['corte'])}</p>
+  <p style="margin:0 0 4px;font-weight:700;color:#14202E">{E(e['frase'])}</p>
 </td></tr>
 {''.join(segs)}
-{f'<tr><td style="padding:18px 32px 0;font:400 13px/1.5 Arial,Helvetica,sans-serif;color:#5B6474">Sin cambios en esta actualización: {E(", ".join(sin))}.</td></tr>' if sin else ''}
 <tr><td align="center" style="padding:26px 32px 30px">
-  <a href="{SITIO}novedades.html" style="display:inline-block;background:#1D6FA3;color:#FFFFFF;font:700 15px/1 Arial,Helvetica,sans-serif;text-decoration:none;padding:14px 26px;border-radius:8px">Ver la bitácora completa</a>
+  <a href="{E(e['pie'])}" style="display:inline-block;background:#1D6FA3;color:#FFFFFF;font:700 15px/1 Arial,Helvetica,sans-serif;text-decoration:none;padding:14px 26px;border-radius:8px">🔎 Ver todas las novedades en la bitácora</a>
 </td></tr>
 <tr><td style="background:#F6F8FB;padding:20px 32px;font:400 12px/1.55 Arial,Helvetica,sans-serif;color:#6B7480;border-top:1px solid #E3E8EF">
   Recibes este correo porque al registrarte en el Estatuto Tributario de Tribudata.co autorizaste recibir novedades normativas.
@@ -200,17 +241,18 @@ def armar(d: dict, nombre: str = "", baja_url: str = "#") -> tuple[str, str, str
 </td></tr>
 </table></td></tr></table></body></html>"""
 
-    texto = [saludo.replace("&nbsp;", " "), "",
-             f"El normograma de la DIAN publicó una nueva versión, con corte al {d.get('corte', '')}.",
-             f"Resumen: {resumen}.", ""]
-    for k in ("et", "dur", "r227"):
-        for _i, etq, epi, url, _t in (arts.get(k) or [])[:MAX_ITEMS]:
-            texto.append(f"- {CORTO[k]} {etq}: {oracion(epi)} {url}")
-    for x in d.get("doctrina", [])[:MAX_ITEMS]:
-        texto.append(f"- {x['rotulo']} ({x['fecha']}): {tema_doctrina(x['tema'])}")
-    for x in d.get("sentencias", [])[:MAX_ITEMS]:
-        texto.append(f"- Sentencia {x.get('interno')} ({x.get('fecha')}) {contra(x)}: {tema_sentencia(x)}")
-    texto += ["", f"Bitácora completa: {SITIO}novedades.html", "", f"Dejar de recibir estos correos: {baja_url}"]
+    # versión de texto: el mismo mensaje del canal, con las direcciones a la vista
+    plano = lambda t, u: f"{t} ({u})"
+    texto = [saludo, "", "📘 Estatuto Tributario · Novedades", f"{e['fecha']} · corte del normograma DIAN: {e['corte']}", "", e["frase"]]
+    for s in e["segs"]:
+        texto += ["", f"{s['emoji']} {s['titulo']} ({s['n']}): {s['u']}"]
+        for it in s["items"]:
+            texto.append("• " + html.unescape(_linea_item(it, plano)))
+            if it.get("citas"):
+                texto.append("   ↳ " + ", ".join(c for c, _u in it["citas"]) + (f" y {it['citas_mas']} más" if it.get("citas_mas") else ""))
+        if s.get("mas"):
+            texto.append("• " + plano(*s["mas"]))
+    texto += ["", f"🔎 Ver todas las novedades en la bitácora: {e['pie']}", "", f"Dejar de recibir estos correos: {baja_url}"]
     return asunto, "\n".join(texto), cuerpo
 
 

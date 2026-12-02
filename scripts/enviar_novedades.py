@@ -92,6 +92,9 @@ def etiqueta_cita(t: str) -> str:
 
 def datos_correo(entradas: list[dict]) -> dict:
     """Une varias entradas de la bitácora en un solo resumen segmentado por fuente."""
+    # las entradas anteriores al registro de identificadores los traen de data/cambios_ids.json (igual que la bitácora del sitio)
+    ids_hist = leer(DATA / "cambios_ids.json", {})
+    entradas = [dict(e, **{k: v for k, v in ids_hist.get(e["fecha"], {}).items() if not e.get(k)}) for e in entradas]
     arts_doc = {}
     for doc, info in DOCUMENTOS.items():
         j = leer(DATA / info["json"], {"articulos": []})
@@ -209,43 +212,10 @@ def _h(t) -> str:
 
 def mensaje_telegram(d: dict, MAX_ART: int = 8, MAX_ITEM: int = 4) -> str:
     """Resumen para el canal (HTML de Telegram, máx. 4096 caracteres). Todos los enlaces llevan a la bitácora del sitio,
-    abierta en el punto exacto (artículo, concepto o sentencia), para que desde ahí se consulte la ficha completa."""
-    from correo_novedades import CORTO, NOMBRE, contra, corto, resumen_frase, tema_doctrina, tema_sentencia
-    nov = SITIO + "novedades.html"
-    ancla = lambda i: f"{nov}#n-{d['anclas'].get(i, d['ancla'])}-{i}"
-    seg = lambda clave, ej=None: f"{nov}#n-{d['anclas'].get(ej, d['ancla'])}-{clave}"     # segmento en la actualización donde aparece
-    n_arts = {k: len(v) for k, v in d["articulos"].items() if v}
-    frase = resumen_frase(n_arts, d["n_doctrina"], d["n_sentencias"], d["n_ctcp"])
-    L = ["📘 <b>Estatuto Tributario · Novedades</b>", f"{_h(d['fecha'])} · corte del normograma DIAN: {_h(d['corte'])}", "",
-         f"<b>{_h(frase[:1].upper() + frase[1:])}</b>"]
-    for k in ("et", "dur", "r227"):
-        lst = d["articulos"].get(k) or []
-        if not lst:
-            continue
-        L += ["", f'📑 <b><a href="{seg(k, lst[0][0])}">{_h(NOMBRE[k])}</a></b> ({len(lst)})']
-        for i, etq, epi, _url, tipo in lst[:MAX_ART]:
-            L.append(f'• <a href="{ancla(i)}">{_h(etq)}</a>' + (" (nuevo)" if tipo == "nuevo" else "") + (f" · {_h(corto(epi_txt(epi), 90))}" if epi_txt(epi) else ""))
-            cs = d["citas"].get(i, [])
-            if cs:
-                L.append("   ↳ " + ", ".join(f'<a href="{ancla(i)}">{_h(c)}</a>' for c in cs[:3]) + (f" y {len(cs) - 3} más" if len(cs) > 3 else ""))
-        if len(lst) > MAX_ART:
-            L.append(f'• <a href="{seg(k, lst[0][0])}">Ver los {len(lst)} artículos</a>')
-    if d["n_doctrina"]:
-        L += ["", f'🏛 <b><a href="{seg("doc", (d["doctrina"] or [{}])[0].get("id"))}">Doctrina DIAN</a></b> ({d["n_doctrina"]})']
-        L += [f'• <a href="{ancla(x["id"])}">{_h(x["rotulo"])}</a>: {_h(corto(tema_doctrina(x["tema"]), 110))}' for x in d["doctrina"][:MAX_ITEM]]
-        if d["n_doctrina"] > MAX_ITEM:
-            L.append(f'• <a href="{seg("doc", (d["doctrina"] or [{}])[0].get("id"))}">Ver los {d["n_doctrina"]} conceptos y oficios</a>')
-    if d["n_sentencias"]:
-        L += ["", f'⚖️ <b><a href="{seg("jur", (d["sentencias"] or [{}])[0].get("id"))}">Consejo de Estado</a></b> ({d["n_sentencias"]})']
-        L += [f'• <a href="{ancla(x["id"])}">Sentencia {_h(x.get("interno") or x.get("rad") or "")}</a> {_h(corto(contra(x), 60))}: '
-              f'{_h(corto(tema_sentencia(x), 100))}' for x in d["sentencias"][:MAX_ITEM]]
-        if d["n_sentencias"] > MAX_ITEM:
-            L.append(f'• <a href="{seg("jur", (d["sentencias"] or [{}])[0].get("id"))}">Ver las {d["n_sentencias"]} sentencias</a>')
-    if d["n_ctcp"]:
-        L += ["", f'📗 <b><a href="{seg("ctcp", (d["ctcp"] or [{}])[0].get("id"))}">CTCP</a></b> ({d["n_ctcp"]})']
-        L += [f'• <a href="{ancla(x["id"])}">{_h(x["rotulo"])}</a>: {_h(corto(x["tema"], 100))}' for x in d["ctcp"][:MAX_ITEM]]
-    pie = f'\n\n🔎 <a href="{nov}#n-{d["ancla"]}">Ver todas las novedades en la bitácora</a>'
-    return "\n".join(L) + pie
+    abierta en el punto exacto (artículo, concepto o sentencia). El correo usa exactamente el mismo contenido
+    (correo_novedades.estructura)."""
+    from correo_novedades import estructura, telegram
+    return telegram(estructura(d, MAX_ART, MAX_ITEM))
 
 
 def visible(html_: str) -> int:
@@ -255,18 +225,21 @@ def visible(html_: str) -> int:
     return len(h.unescape(re.sub(r"<[^>]+>", "", html_)))
 
 
-def mensaje_telegram_ajustado(d: dict) -> str:
-    """Reduce los elementos por segmento hasta que el mensaje quepa en el límite de Telegram (4096 caracteres)."""
+def limites_telegram(d: dict) -> tuple:
+    """Cuántos artículos y cuántos elementos por segmento caben en el límite de Telegram (4096 caracteres).
+    El correo usa los mismos para que ambos canales muestren exactamente lo mismo."""
     for ma, mi in ((8, 4), (6, 3), (4, 3), (3, 2), (2, 2), (1, 1), (0, 0)):
-        t = mensaje_telegram(d, ma, mi)
-        if visible(t) <= 4000:
-            return t
-    return t
+        if visible(mensaje_telegram(d, ma, mi)) <= 4000:
+            return ma, mi
+    return 0, 0
 
 
-def epi_txt(t: str) -> str:
-    t = (t or "").strip().rstrip(".")
-    return (t[:1].upper() + t[1:].lower()) if t.isupper() else t
+def mensaje_telegram_ajustado(d: dict) -> str:
+    """Reduce los elementos por segmento hasta que el mensaje quepa en el límite de Telegram."""
+    return mensaje_telegram(d, *limites_telegram(d))
+
+
+from correo_novedades import epi_txt  # noqa: E402,F401  (la usa también el correo)
 
 
 def publicar_telegram(a, cambios: list, estado: dict, hoy: str):
@@ -354,7 +327,7 @@ def main():
         return
 
     if a.simular:
-        asunto, texto, html_ = armar(datos, "Ronald Fonseca", SITIO + "baja.html?t=SIMULADO")
+        asunto, texto, html_ = armar(datos, "Ronald Fonseca", SITIO + "baja.html?t=SIMULADO", limites_telegram(datos))
         Path("correo_simulado.html").write_text(html_, encoding="utf-8")
         print("Asunto:", asunto)
         print(texto)
@@ -366,7 +339,7 @@ def main():
         return
 
     if a.prueba:
-        asunto, texto, html_ = armar(datos, "", SITIO + "baja.html")
+        asunto, texto, html_ = armar(datos, "", SITIO + "baja.html", limites_telegram(datos))
         ok, err = enviar(brevo, remitente, a.prueba, "", "[Prueba] " + asunto, texto, html_, SITIO + "baja.html")
         print(f"Prueba a {oculto(a.prueba)}: {'enviada' if ok else 'falló ' + err}")
         if not ok:
@@ -382,9 +355,10 @@ def main():
     lista = sb.destinatarios(envio)
     print(f"Correo de novedades {envio}: {len(lista)} destinatarios pendientes.")
     enviados = fallidos = resueltos = 0
+    limites = limites_telegram(datos)
     for p in lista[:maximo]:
         baja = f"{SITIO}baja.html?t={p['token_baja']}"
-        asunto, texto, html_ = armar(datos, p.get("nombre") or "", baja)
+        asunto, texto, html_ = armar(datos, p.get("nombre") or "", baja, limites)
         ok, err = enviar(brevo, remitente, p["correo"], p.get("nombre") or "", asunto, texto, html_, baja)
         if ok:
             sb.anotar(envio, p["usuario"])
