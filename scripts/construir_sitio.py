@@ -516,6 +516,81 @@ CUENTA_ACTIVA = bool(CUENTA.get("supabase_url") and CUENTA.get("supabase_clave_p
 CUENTA_JS = json.dumps(CUENTA, ensure_ascii=False, separators=(",", ":"))
 
 
+MESES_ES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
+
+
+def fecha_bitacora(f: str) -> str:
+    """'2026-12-01 18:31' -> '1 de diciembre de 2026 · 6:31 p. m.'"""
+    try:
+        d = datetime.strptime(f, "%Y-%m-%d %H:%M")
+    except ValueError:
+        return f
+    h = d.hour % 12 or 12
+    return f"{d.day} de {MESES_ES[d.month - 1]} de {d.year} · {h}:{d.minute:02d} {'a. m.' if d.hour < 12 else 'p. m.'}"
+
+
+def bitacora_entrada(c: dict, abierta: bool = False) -> str:
+    """Una actualización de la bitácora: fecha, resumen y, al desplegar (+), el detalle segmentado por fuente."""
+    from correo_novedades import contra, fecha_larga, resumen_frase, tema_doctrina, tema_sentencia
+    por_doc = {d: {"nuevo": [], "mod": [], "elim": []} for d in DOCINFO}
+    for tipo, clave in (("nuevo", "nuevos"), ("mod", "modificados"), ("elim", "eliminados")):
+        for i in c.get(clave, []):
+            try:
+                por_doc[doc_de(i)][tipo].append(i)
+            except Exception:  # noqa: BLE001
+                pass
+    n_arts = {d: len(v["nuevo"]) + len(v["mod"]) for d, v in por_doc.items()}
+    n_doc, n_jur, n_ctcp = (int(c.get("doctrina_nuevos") or 0), int(c.get("jurisprudencia_nuevas") or 0), int(c.get("ctcp_nuevos") or 0))
+    frase = resumen_frase(n_arts, n_doc, n_jur, n_ctcp)
+    n_elim = sum(len(v["elim"]) for v in por_doc.values())
+    if n_elim:
+        frase = (frase if frase != "sin cambios" else "") + (" · " if frase != "sin cambios" else "") + f"{n_elim} retirados de la compilación"
+
+    def art_li(i):
+        if i not in ARTS:
+            return f"<li>{E(i)}</li>"
+        return (f'<li><a href="{ruta(i)}"><b>{E(etiqueta_art(ARTS[i]))}</b></a> '
+                f'<span>{E(oracion(ARTS[i]["epigrafe"])[:120])}</span></li>')
+
+    segs = []
+    for d, v in por_doc.items():
+        if not any(v.values()):
+            continue
+        partes = []
+        for tipo, tit in (("nuevo", "Nuevos"), ("mod", "Modificados (texto o desplegables)"), ("elim", "Retirados de la compilación")):
+            if v[tipo]:
+                partes.append(f'<h4>{tit} <span class="cuenta">{miles(len(v[tipo]))}</span></h4><ul class="lista-cambios">{"".join(art_li(i) for i in v[tipo])}</ul>')
+        segs.append(f'<section class="seg seg-{d}"><h3><span class="badge badge-{d}">{E(DOCINFO[d]["corto"])}</span> {E(DOCINFO[d]["nombre"])}</h3>{"".join(partes)}</section>')
+    ver = "index.html?ver="
+    if n_doc:
+        ids = [i for i in c.get("doctrina_ids", []) if i in CONC]
+        lis = "".join(f'<li><a href="{ver}{E(i)}"><b>{E(CONC[i].get("rotulo", i))}</b></a> <span class="fecha">{E(CONC[i].get("fecha", ""))}</span> '
+                      f'<span>{E(tema_doctrina(CONC[i].get("tema", "")))}</span></li>' for i in ids)
+        segs.append(f'<section class="seg seg-doc"><h3><span class="badge badge-doc">DIAN</span> Doctrina DIAN</h3>'
+                    f'<p class="seg-n">{miles(n_doc)} {"concepto u oficio nuevo" if n_doc == 1 else "conceptos y oficios nuevos"} incorporados.</p>'
+                    f'{f"<ul class=lista-cambios>{lis}</ul>" if lis else ""}</section>')
+    if n_jur:
+        ids = [i for i in c.get("jurisprudencia_ids", []) if i in JUR]
+        lis = "".join(f'<li><a href="{ver}{E(i)}"><b>Sentencia {E(JUR[i].get("interno") or JUR[i].get("rad") or "")}</b></a> '
+                      f'<span class="fecha">{E(fecha_larga(JUR[i].get("fecha", "")))} · {E(contra(JUR[i]))}</span> <span>{E(tema_sentencia(JUR[i]))}</span></li>' for i in ids)
+        segs.append(f'<section class="seg seg-jur"><h3><span class="badge badge-jur">CE</span> Consejo de Estado · Sección Cuarta</h3>'
+                    f'<p class="seg-n">{miles(n_jur)} {"sentencia nueva incorporada" if n_jur == 1 else "sentencias nuevas incorporadas"}.</p>'
+                    f'{f"<ul class=lista-cambios>{lis}</ul>" if lis else ""}</section>')
+    if n_ctcp:
+        ids = [i for i in c.get("ctcp_ids", []) if i in CTCP]
+        lis = "".join(f'<li><a href="{ver}{E(i)}"><b>Concepto {E(str(CTCP[i].get("num", "")))} de {E(str(CTCP[i].get("anio", "")))}</b></a> '
+                      f'<span>{E((CTCP[i].get("tema") or "")[:150])}</span></li>' for i in ids)
+        segs.append(f'<section class="seg seg-ctcp"><h3><span class="badge badge-ctcp">CTCP</span> Consejo Técnico de la Contaduría Pública</h3>'
+                    f'<p class="seg-n">{miles(n_ctcp)} {"concepto nuevo revisado" if n_ctcp == 1 else "conceptos nuevos revisados"}.</p>'
+                    f'{f"<ul class=lista-cambios>{lis}</ul>" if lis else ""}</section>')
+    return (f'<details class="cambio"{" open" if abierta else ""}><summary>'
+            f'<span class="cambio-txt"><span class="cambio-fecha">{E(fecha_bitacora(c.get("fecha", "")))}</span>'
+            f'<span class="cambio-res">{E(frase[:1].upper() + frase[1:])}</span>'
+            f'<span class="cambio-corte">Corte del normograma: {E(c.get("corte", ""))}</span></span>'
+            f'<span class="cambio-mas" aria-hidden="true"></span></summary>'
+            f'<div class="cambio-det">{"".join(segs) or "<p>Sin detalle registrado.</p>"}</div></details>')
+
+
 def pagina(titulo, desc, cuerpo, prefijo, canonical, clase="", extra_head="", doc="et", meta=None, lateral=None):
     corte = E(meta["corte_normograma"]) if meta else ""
     if lateral:     # índice propio de la página (p. ej. la política de datos): títulos enlazados, sin el árbol ni la búsqueda del Estatuto
@@ -1458,21 +1533,9 @@ def main():
         pag_aux(d, DOCS[d]["preliminar"] + DOCS[d]["final"], notas, "Encabezado, considerandos y notas", DOCINFO[d]["pre"],
                 f"{DOCINFO[d]['nombre']} — encabezado | {MARCA}", f"Encabezado, considerandos y resumen de notas de vigencia de {DOCINFO[d]['con_articulo']}.")
 
-    items = []
-    for c in cambios:
-        def lista(ids, clase):
-            li = "".join(f'<li><a href="{ruta(i)}"><span class="badge badge-{doc_de(i)}">{DOCINFO[doc_de(i)]["corto"]}</span> '
-                         f'{E(etiqueta_art(ARTS[i]))}</a> {E(oracion(ARTS[i]["epigrafe"])[:90])}</li>'
-                         if i in ARTS else f"<li>{E(i)}</li>" for i in ids)
-            return f'<ul class="lista-cambios {clase}">{li}</ul>' if ids else ""
-        items.append(f"""<section class="cambio"><h2>{E(c['fecha'])}</h2><p class="mini">Corte normograma: {E(c.get('corte',''))}</p>
-{'<h3>Nuevos</h3>' + lista(c.get('nuevos', []), 'nuevos') if c.get('nuevos') else ''}
-{'<h3>Modificados (texto o desplegables)</h3>' + lista(c.get('modificados', []), 'mod') if c.get('modificados') else ''}
-{'<h3>Retirados de la compilación</h3>' + lista(c.get('eliminados', []), 'elim') if c.get('eliminados') else ''}
-{f"<p>Doctrina DIAN: {miles(c['doctrina_nuevos'])} conceptos u oficios nuevos incorporados.</p>" if c.get('doctrina_nuevos') else ''}
-{f"<p>Consejo de Estado: {miles(c['jurisprudencia_nuevas'])} sentencias nuevas de la Sección Cuarta incorporadas.</p>" if c.get('jurisprudencia_nuevas') else ''}{f"<p>CTCP: {miles(c['ctcp_nuevos'])} conceptos nuevos del Consejo Técnico de la Contaduría Pública revisados.</p>" if c.get('ctcp_nuevos') else ''}</section>""")
+    items = [bitacora_entrada(c, abierta=(n == 0)) for n, c in enumerate(cambios)]
     nov = f"""<article class="articulo"><header class="art-cab"><p class="art-num">Bitácora</p><h1>Novedades</h1></header>
-<p class="bajada">Cada vez que el normograma DIAN publica una nueva versión del Estatuto, del Decreto 1625 o de la Resolución 227, el sitio se regenera y aquí queda el registro de los artículos que cambiaron.</p>
+<p class="bajada">Cada vez que el normograma DIAN publica una nueva versión del Estatuto, del Decreto 1625 o de la Resolución 227, o llegan conceptos y sentencias nuevos, el sitio se regenera y aquí queda el registro. Pulse <b>+</b> para ver el detalle de cada actualización.</p>
 {''.join(items) or '<p>Aún no se han detectado cambios desde la publicación inicial.</p>'}</article>"""
     (SITE / "novedades.html").write_text(pagina(f"Novedades | {MARCA}", "Registro de artículos del Estatuto Tributario, el DUR 1625 y la Resolución 227 modificados según el normograma DIAN.",
                                                 nov, "", BASE_URL + "novedades.html", meta=meta), encoding="utf-8")

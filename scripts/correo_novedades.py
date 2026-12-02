@@ -53,6 +53,22 @@ def contra(s: dict) -> str:
     return ("contra " + d.title().replace(" De ", " de ").replace(" Del ", " del ")) if d else ""
 
 
+def resumen_frase(n_arts: dict, n_doc: int = 0, n_jur: int = 0, n_ctcp: int = 0) -> str:
+    """'4 artículos del ET, 16 conceptos DIAN y 32 sentencias' (la usan el correo y la bitácora del sitio)."""
+    partes = []
+    for k in ("et", "dur", "r227"):
+        n = n_arts.get(k, 0)
+        if n:
+            partes.append(f"{n} {'artículo' if n == 1 else 'artículos'} {'del ' if k != 'r227' else 'de la '}{CORTO[k]}")
+    for n, uno, varios in ((n_doc, "concepto DIAN", "conceptos DIAN"), (n_jur, "sentencia", "sentencias"),
+                           (n_ctcp, "concepto CTCP", "conceptos CTCP")):
+        if n:
+            partes.append(f"{n} {uno if n == 1 else varios}")
+    if not partes:
+        return "sin cambios"
+    return ", ".join(partes[:-1]) + (" y " if len(partes) > 1 else "") + partes[-1]
+
+
 # ------------------------------------------------------------------ plantilla
 def _seg(clave: str, titulo: str, items_html: str, pie: str = "") -> str:
     c = COLOR[clave]
@@ -82,17 +98,7 @@ def armar(d: dict, nombre: str = "", baja_url: str = "#") -> tuple[str, str, str
     'n_doctrina', 'n_sentencias', 'n_ctcp', 'ctcp': [...]} → (asunto, texto, html)"""
     arts = d.get("articulos", {})
     n_arts = {k: len(v) for k, v in arts.items() if v}
-    partes = []
-    for k in ("et", "dur", "r227"):
-        if n_arts.get(k):
-            partes.append(f"{n_arts[k]} {'artículo' if n_arts[k] == 1 else 'artículos'} {'del ' if k != 'r227' else 'de la '}{CORTO[k]}")
-    if d.get("n_doctrina"):
-        partes.append(f"{d['n_doctrina']} {'concepto' if d['n_doctrina'] == 1 else 'conceptos'} DIAN")
-    if d.get("n_sentencias"):
-        partes.append(f"{d['n_sentencias']} {'sentencia' if d['n_sentencias'] == 1 else 'sentencias'}")
-    if d.get("n_ctcp"):
-        partes.append(f"{d['n_ctcp']} {'concepto' if d['n_ctcp'] == 1 else 'conceptos'} CTCP")
-    resumen = ", ".join(partes[:-1]) + (" y " if len(partes) > 1 else "") + partes[-1] if partes else "sin cambios"
+    resumen = resumen_frase(n_arts, d.get("n_doctrina", 0), d.get("n_sentencias", 0), d.get("n_ctcp", 0))
     asunto = f"Novedades del Estatuto Tributario: {resumen}"
 
     # cifras de cabecera

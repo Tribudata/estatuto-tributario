@@ -354,9 +354,33 @@ details.desp[open]{box-shadow:inset 3px 0 0 var(--c)}
 .paginacion a:hover{background:var(--hover);color:var(--titulo)}
 .paginacion .sig{text-align:right}
 .paginacion small{display:block;font-weight:400;color:var(--suave);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.cambio{background:var(--sup);border:1px solid var(--linea);border-radius:12px;padding:16px 22px;margin:0 0 14px}
-.cambio h2{font-family:var(--serif);margin:0;color:var(--titulo)}
-.cambio h3{font-size:14px;color:var(--acento-tinta);margin:14px 0 4px}
+.cambio{background:var(--sup);border:1px solid var(--linea);border-radius:12px;margin:0 0 12px;overflow:hidden}
+.cambio>summary{display:flex;align-items:center;gap:16px;padding:16px 20px;cursor:pointer;list-style:none}
+.cambio>summary::-webkit-details-marker{display:none}
+.cambio>summary:hover{background:var(--hover)}
+.cambio>summary:focus-visible{outline:2px solid var(--acento);outline-offset:-2px;border-radius:12px}
+.cambio-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.cambio-fecha{font-size:13px;color:var(--suave)}
+.cambio-res{font-family:var(--serif);font-size:19px;font-weight:600;line-height:1.3;color:var(--titulo)}
+.cambio-corte{font-size:12.5px;color:var(--tenue)}
+.cambio-mas{flex:none;position:relative;width:32px;height:32px;border-radius:50%;border:1px solid var(--linea-2);color:var(--acento-tinta)}
+.cambio-mas::before,.cambio-mas::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;margin:-1px 0 0 -6px;background:currentColor;border-radius:1px;transition:transform .18s}
+.cambio-mas::after{transform:rotate(90deg)}
+.cambio[open]>summary .cambio-mas::after{transform:rotate(0)}
+.cambio[open]>summary{border-bottom:1px solid var(--linea)}
+.cambio-det{padding:6px 20px 18px}
+.cambio .seg{border-left:3px solid var(--c-et);padding:2px 0 2px 14px;margin:16px 0 0}
+.cambio .seg-dur{border-color:var(--c-dur)}.cambio .seg-r227{border-color:var(--c-r227)}.cambio .seg-doc{border-color:var(--c-doc)}
+.cambio .seg-jur{border-color:var(--c-jurce)}.cambio .seg-ctcp{border-color:var(--c-ctcp)}
+.cambio .seg h3{font-family:var(--serif);font-size:17px;color:var(--titulo);margin:0 0 6px}
+.cambio .seg h4{font-size:13px;font-weight:600;color:var(--suave);margin:10px 0 4px}
+.cambio .seg h4 .cuenta{color:var(--tenue);font-weight:400}
+.cambio .seg-n{margin:0 0 6px;font-size:14px;color:var(--suave)}
+.cambio .lista-cambios{margin:0;padding-left:0;list-style:none}
+.cambio .lista-cambios li{padding:4px 0;line-height:1.45;font-size:14.5px}
+.cambio .lista-cambios li .fecha{color:var(--tenue);font-size:13px}
+.cambio .lista-cambios li>span:last-child{display:block;color:var(--tinta)}
+@media (max-width:640px){.cambio>summary{padding:14px 14px;gap:10px}.cambio-res{font-size:17px}.cambio-det{padding:4px 14px 16px}}
 .notas-pie{border-top:1px solid var(--linea);margin-top:22px;padding-top:12px;font-size:14px}
 
 /* ================= insignias de fuente ================= */
