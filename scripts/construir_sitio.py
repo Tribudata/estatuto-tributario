@@ -545,6 +545,90 @@ def fecha_bitacora(f: str) -> str:
     return f"{d.day} de {MESES_ES[d.month - 1]} de {d.year} · {h}:{d.minute:02d} {'a. m.' if d.hour < 12 else 'p. m.'}"
 
 
+_IDX_NOTAS = {}
+
+
+def _indices_notas():
+    """Índices para reconocer sentencias (radicado) y conceptos DIAN (número y año) dentro de las notas."""
+    if not _IDX_NOTAS:
+        rad, con = {}, {}
+        for sid, f in JUR.items():
+            r = re.sub(r"\D", "", f.get("rad", ""))
+            if r:
+                rad.setdefault(r, []).append(sid)
+        for cid, c in CONC.items():
+            m = re.match(r"\s*(Concepto|Oficio)\D*?(\d[\d.]*)\s+de\s+(\d{4})", c.get("rotulo", ""), re.I)
+            if m:
+                con.setdefault((int(m[2].replace(".", "")), m[3]), []).append((m[1].lower(), cid))
+        _IDX_NOTAS.update(rad=rad, con=con)
+    return _IDX_NOTAS
+
+
+RE_NOTA_RAD = re.compile(r"(\d{5})\s*-?\s*(\d{2})\s*-?\s*(\d{2})\s*-?\s*(\d{3})\s*-?\s*(\d{4})\s*-?\s*(\d{5})\s*-?\s*(\d{2})(?:\s*\(\s*\d+\s*\))?"
+                         r"(?:[^\n]{0,20}?\bde\s+(\d{1,2})\s+de\s+([a-záéíóú]+)\s+de\s+(\d{4}))?", re.I)
+RE_NOTA_CON = re.compile(r"\b(Concepto|Oficio)(?:\s+(?:General|Unificado))?(?:\s+DIAN)?(?:\s+No\.?)?\s+(\d[\d.]*)\s+de\s+(\d{4})", re.I)
+RE_NOTA_LISTA = re.compile(r"^\s*(\d{4})\s*:\s*(.+)$")
+
+
+def _concepto(num: int, anio: str, tipo: str = ""):
+    c = _indices_notas()["con"].get((num, anio), [])
+    return next((cid for t, cid in c if t == tipo.lower()), c[0][1] if c else None)
+
+
+def enlazar_nota(texto: str):
+    """Parte una nota de los desplegables en fragmentos [texto, id] para abrir la sentencia o el concepto que cita."""
+    idx, marcas = _indices_notas(), []
+    for m in RE_NOTA_RAD.finditer(texto):
+        sids = idx["rad"].get("".join(m.group(i) for i in range(1, 8)), [])
+        if not sids:
+            continue
+        sid = sids[0]
+        if len(sids) > 1 and m.group(10):
+            try:
+                iso = f"{m.group(10)}-{MESES_ES.index(m.group(9).lower()) + 1:02d}-{int(m.group(8)):02d}"
+                sid = next((x for x in sids if JUR[x].get("fecha") == iso), sid)
+            except ValueError:
+                pass
+        marcas.append((m.start(), m.end(), sid))
+    for m in RE_NOTA_CON.finditer(texto):
+        cid = _concepto(int(m[2].replace(".", "")), m[3], m[1])
+        if cid:
+            marcas.append((m.start(), m.end(), cid))
+    ml = RE_NOTA_LISTA.match(texto)
+    if ml and not marcas:                                  # '2026: 18246 ; 14281 ; …' (números de conceptos de ese año)
+        base = ml.start(2)
+        for m in re.finditer(r"\d[\d.]*", ml.group(2)):
+            cid = _concepto(int(m.group().replace(".", "")), ml.group(1))
+            if cid:
+                marcas.append((base + m.start(), base + m.end(), cid))
+    if not marcas:
+        return None
+    marcas.sort()
+    frag, pos = [], 0
+    for a, b, ref in marcas:
+        if a < pos:
+            continue
+        if a > pos:
+            frag.append([texto[pos:a], None])
+        frag.append([texto[a:b], ref])
+        pos = b
+    if pos < len(texto):
+        frag.append([texto[pos:], None])
+    refs = {r for _t, r in frag if r}
+    return [[texto, refs.pop()]] if len(refs) == 1 else frag      # una sola cita: toda la nota es el enlace
+
+
+def detalle_enlazado(det: dict) -> dict:
+    """Copia del detalle de una actualización con las notas enlazadas a sus sentencias y conceptos."""
+    out = {}
+    for aid, d in det.items():
+        d = dict(d)
+        if d.get("notas"):
+            d["notas"] = {k: [x[:2] + ([f] if (f := enlazar_nota(x[1])) else []) for x in v] for k, v in d["notas"].items()}
+        out[aid] = d
+    return out
+
+
 def cambios_visibles(cambios: list) -> list:
     """Quita de la bitácora los artículos cuyo único cambio fue de formato en el normograma (tablas, enlaces o estilos,
     sin cambios en el texto ni en las notas) y las actualizaciones que, sin ellos, no traen ninguna novedad."""
@@ -646,7 +730,7 @@ def bitacora_entrada(c: dict, abierta: bool = False) -> str:
     ver = "index.html?ver="
     if n_doc:
         ids = [i for i in c.get("doctrina_ids", []) if i in CONC]
-        lis = "".join(f'<li><a href="{ver}{E(i)}"><b>{E(CONC[i].get("rotulo", i))}</b></a> <span class="fecha">{E(CONC[i].get("fecha", ""))}</span>'
+        lis = "".join(f'<li><a class="ref" data-ref="{E(i)}" href="{ver}{E(i)}"><b>{E(CONC[i].get("rotulo", i))}</b></a> <span class="fecha">{E(CONC[i].get("fecha", ""))}</span>'
                       f'<span class="tema">{E(tema_doctrina(CONC[i].get("tema", "")))}</span>'
                       + (f'<span class="sintesis">{E(resumen_doctrina(CONC[i]))}</span>' if resumen_doctrina(CONC[i]) else "") + '</li>'
                       for i in ids)
@@ -654,7 +738,7 @@ def bitacora_entrada(c: dict, abierta: bool = False) -> str:
                              f'<ul class="lista-cambios">{lis}</ul>' if lis else '<p class="seg-n">El detalle de esta actualización no quedó registrado.</p>'))
     if n_jur:
         ids = [i for i in c.get("jurisprudencia_ids", []) if i in JUR]
-        lis = "".join(f'<li><a href="{ver}{E(i)}"><b>Sentencia {E(JUR[i].get("interno") or JUR[i].get("rad") or "")}</b></a> '
+        lis = "".join(f'<li><a class="ref" data-ref="{E(i)}" href="{ver}{E(i)}"><b>Sentencia {E(JUR[i].get("interno") or JUR[i].get("rad") or "")}</b></a> '
                       f'<span class="fecha">{E(fecha_larga(JUR[i].get("fecha", "")))} · {E(corto(contra(JUR[i]), 90))}</span>'
                       f'<span class="tema">{E(tema_sentencia(JUR[i]))}</span>'
                       + (f'<span class="sintesis"><i>Problema jurídico:</i> {E(problema_sentencia(JUR[i]))}</span>' if problema_sentencia(JUR[i])
@@ -664,7 +748,7 @@ def bitacora_entrada(c: dict, abierta: bool = False) -> str:
                              f'<ul class="lista-cambios">{lis}</ul>' if lis else '<p class="seg-n">El detalle de esta actualización no quedó registrado.</p>'))
     if n_ctcp:
         ids = [i for i in c.get("ctcp_ids", []) if i in CTCP]
-        lis = "".join(f'<li><a href="{ver}{E(i)}"><b>Concepto {E(str(CTCP[i].get("num", "")))} de {E(str(CTCP[i].get("anio", "")))}</b></a> '
+        lis = "".join(f'<li><a class="ref" data-ref="{E(i)}" href="{ver}{E(i)}"><b>Concepto {E(str(CTCP[i].get("num", "")))} de {E(str(CTCP[i].get("anio", "")))}</b></a> '
                       f'<span class="tema">{E(corto(CTCP[i].get("tema") or "", 150))}</span>'
                       + (f'<span class="sintesis">{E(corto(CTCP[i].get("resumen") or "", 260))}</span>' if CTCP[i].get("resumen") else "") + '</li>'
                       for i in ids)
@@ -680,13 +764,14 @@ def bitacora_entrada(c: dict, abierta: bool = False) -> str:
 
 BITACORA_JS = r"""(function(){var cache={};
 function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function nota(x){if(!x[2])return esc(x[1]);return x[2].map(function(f){return f[1]?'<a class="ref nota-ref" data-ref="'+esc(f[1])+'" href="index.html?ver='+encodeURIComponent(f[1])+'" title="Ver la ficha sin salir de la página">'+esc(f[0])+'</a>':esc(f[0])}).join('')}
 function pinta(d){if(!d)return '<p class="dif-nota">No hay detalle registrado para este artículo.</p>';var h='';
  if(d.derogado!==undefined)h+='<p class="dif-nota">'+(d.derogado?'Quedó marcado como derogado.':'Ya no figura como derogado.')+'</p>';
  if(d.texto){h+='<h5>Cambios en el texto</h5><p class="dif-texto">'+d.texto.map(function(f){return f[0]==='-'?'<del>'+esc(f[1])+'</del>':f[0]==='+'?'<ins>'+esc(f[1])+'</ins>':f[0]==='…'?'<span class="dif-corte">[…]</span> ':esc(f[1])}).join('')+'</p>'+
    '<p class="dif-ley"><del>Texto retirado</del> <ins>Texto agregado</ins></p>'}
  if(d.notas){[['agregadas','Notas agregadas en los desplegables'],['retiradas','Notas retiradas de los desplegables']].forEach(function(p){var L=d.notas[p[0]]||[];if(!L.length)return;var g={},o=[];
-   L.forEach(function(x){var s=x[0]||'Notas';if(!g[s]){g[s]=[];o.push(s)}g[s].push(x[1])});h+='<h5>'+p[1]+'</h5>';
-   o.forEach(function(s){h+='<p class="dif-sec">'+esc(s)+'</p><ul class="dif-'+p[0]+'">'+g[s].map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'})})}
+   L.forEach(function(x){var s=x[0]||'Notas';if(!g[s]){g[s]=[];o.push(s)}g[s].push(nota(x))});h+='<h5>'+p[1]+'</h5>';
+   o.forEach(function(s){h+='<p class="dif-sec">'+esc(s)+'</p><ul class="dif-'+p[0]+'">'+g[s].map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'})})}
  if(!h)h='<p class="dif-nota">El normograma solo cambió el formato (tablas, enlaces o estilos); el texto y las notas del artículo siguen iguales.</p>';
  return h}
 document.addEventListener('toggle',function(e){var d=e.target;if(!d.classList||!d.classList.contains('art-dif')||!d.open||d.getAttribute('data-ok'))return;
@@ -1642,7 +1727,8 @@ def main():
     if DETALLE:
         (SITE / "data" / "cambios").mkdir(parents=True, exist_ok=True)
         for k, v in DETALLE.items():
-            (SITE / "data" / "cambios" / f"{k}.json").write_text(json.dumps(v, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+            (SITE / "data" / "cambios" / f"{k}.json").write_text(json.dumps(detalle_enlazado(v), ensure_ascii=False, separators=(",", ":")),
+                                                               encoding="utf-8")
     nov = f"""<article class="articulo"><header class="art-cab"><p class="art-num">Bitácora</p><h1>Novedades</h1></header>
 <p class="bajada">Cada vez que el normograma DIAN publica una nueva versión del Estatuto, del Decreto 1625 o de la Resolución 227, o llegan conceptos y sentencias nuevos, el sitio se regenera y aquí queda el registro. Pulse <b>+</b> para ver el detalle de cada actualización.{TG_NOV}</p>
 {''.join(items) or '<p>Aún no se han detectado cambios desde la publicación inicial.</p>'}</article>
