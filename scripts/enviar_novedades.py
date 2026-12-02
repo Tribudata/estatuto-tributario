@@ -67,6 +67,29 @@ def fichas(carpeta: str, ids: set[str]) -> dict:
     return out
 
 
+MESES_CORTOS = "ene. feb. mar. abr. may. jun. jul. ago. sep. oct. nov. dic.".split()
+
+
+def etiqueta_cita(t: str) -> str:
+    """Nombre corto de lo que cita una nota del desplegable: 'Sentencia 30945 (15 oct. 2026)', 'Concepto 18691 de 2026'…"""
+    import re
+    t = t or ""
+    m = re.search(r"Expediente[^()]*\((\d{3,6})\)", t) or re.search(r"\d{5}-\d{2}-\d{2}-\d{3}-\d{4}-\d{5}-\d{2}\s*\((\d{3,6})\)", t)
+    if m:
+        f = re.search(r"de\s+(\d{1,2})\s+de\s+([a-záéíóú]+)\s+de\s+(\d{4})", t[m.end():m.end() + 60], re.I)
+        fecha = f" ({f[1]} {MESES_CORTOS[MESES.index(f[2].lower())]} {f[3]})" if f and f[2].lower() in MESES else ""
+        return f"Sentencia {m[1]}{fecha}"
+    m = re.search(r"\b(Concepto|Oficio)(?:\s+(?:General|Unificado))?(?:\s+DIAN)?(?:\s+No\.?)?\s+(\d[\d.]*)\s+de\s+(\d{4})", t, re.I)
+    if m:
+        return f"{m[1].capitalize()} {m[2]} de {m[3]}"
+    m = re.match(r"^\s*(\d{4})\s*:\s*(.+)$", t)
+    if m:
+        nums = re.findall(r"\d[\d.]*", m[2])
+        return f"{'Concepto' if len(nums) == 1 else 'Conceptos'} {', '.join(nums[:4])}{' y otros' if len(nums) > 4 else ''} de {m[1]}"
+    from correo_novedades import corto
+    return corto(t, 70)
+
+
 def datos_correo(entradas: list[dict]) -> dict:
     """Une varias entradas de la bitácora en un solo resumen segmentado por fuente."""
     arts_doc = {}
@@ -75,10 +98,18 @@ def datos_correo(entradas: list[dict]) -> dict:
         arts_doc[doc] = {a["id"]: a for a in j["articulos"]}
     nuevos, modif, elim = [], [], set()
     from diferencias import slug_fecha
+    anclas, citas = {}, {}            # id -> actualización donde aparece en la bitácora; artículo -> sentencias/conceptos citados
     for e in sorted(entradas, key=lambda x: x["fecha"]):
         # los artículos cuyo único cambio fue de formato en el normograma no se anuncian
-        det = leer(DATA / "cambios_detalle" / f"{slug_fecha(e['fecha'])}.json", {})
+        slug = slug_fecha(e["fecha"])
+        det = leer(DATA / "cambios_detalle" / f"{slug}.json", {})
         e = dict(e, modificados=[i for i in e.get("modificados", []) if det.get(i, {"sin_detalle": True})])
+        for i in e.get("nuevos", []) + e.get("modificados", []) + e.get("doctrina_ids", []) + e.get("jurisprudencia_ids", []) + e.get("ctcp_ids", []):
+            anclas[i] = slug
+        for i in e.get("modificados", []):
+            d = det.get(i) or {}
+            et = (["cambio en el texto"] if d.get("texto") else []) + [etiqueta_cita(x[1]) for x in (d.get("notas") or {}).get("agregadas", [])]
+            citas[i] = list(dict.fromkeys(citas.get(i, []) + et))
         for i in e.get("eliminados", []):
             elim.add(i)
         for i in e.get("nuevos", []):
@@ -113,15 +144,16 @@ def datos_correo(entradas: list[dict]) -> dict:
     ctcp_ids, n_ctcp = junta("ctcp_ids", "ctcp_nuevos")
     fd, fj, fc = fichas("doctrina", set(doc_ids)), fichas("jurisprudencia", set(jur_ids)), fichas("ctcp", set(ctcp_ids))
     ver = SITIO + "index.html?ver="
-    doctrina = [dict(rotulo=x.get("rotulo", ""), fecha=x.get("fecha", ""), tema=x.get("tema", ""), archivo=x.get("archivo", ""),
+    doctrina = [dict(id=k, rotulo=x.get("rotulo", ""), fecha=x.get("fecha", ""), tema=x.get("tema", ""), archivo=x.get("archivo", ""),
                      url=ver + k) for k, x in fd.items()]
     doctrina.sort(key=lambda x: _fecha_es(x["fecha"]), reverse=True)
-    sentencias = [dict(x, url=ver + k) for k, x in fj.items()]
+    sentencias = [dict(x, id=k, url=ver + k) for k, x in fj.items()]
     sentencias.sort(key=lambda x: x.get("fecha", ""), reverse=True)
-    ctcp = [dict(rotulo=f"Concepto {x.get('num', '')} de {x.get('anio', '')}", tema=x.get("tema", ""), url=ver + k) for k, x in fc.items()]
+    ctcp = [dict(id=k, rotulo=f"Concepto {x.get('num', '')} de {x.get('anio', '')}", tema=x.get("tema", ""), url=ver + k) for k, x in fc.items()]
     ultima = max(entradas, key=lambda x: x["fecha"])
     f = datetime.strptime(ultima["fecha"], "%Y-%m-%d %H:%M")
     return {"fecha": f"{f.day} de {MESES[f.month - 1]} de {f.year}", "corte": ultima.get("corte", ""),
+            "anclas": anclas, "citas": citas, "ancla": slug_fecha(ultima["fecha"]),
             "articulos": articulos, "n_doctrina": n_doc, "doctrina": doctrina, "n_sentencias": n_jur, "sentencias": sentencias,
             "n_ctcp": n_ctcp, "ctcp": ctcp}
 
@@ -175,31 +207,66 @@ def _h(t) -> str:
     return str(t).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
-def mensaje_telegram(d: dict) -> str:
-    """Resumen corto para el canal (HTML de Telegram, máx. 4096 caracteres)."""
-    from correo_novedades import CORTO, contra, corto, resumen_frase, tema_doctrina, tema_sentencia
+def mensaje_telegram(d: dict, MAX_ART: int = 8, MAX_ITEM: int = 4) -> str:
+    """Resumen para el canal (HTML de Telegram, máx. 4096 caracteres). Todos los enlaces llevan a la bitácora del sitio,
+    abierta en el punto exacto (artículo, concepto o sentencia), para que desde ahí se consulte la ficha completa."""
+    from correo_novedades import CORTO, NOMBRE, contra, corto, resumen_frase, tema_doctrina, tema_sentencia
+    nov = SITIO + "novedades.html"
+    ancla = lambda i: f"{nov}#n-{d['anclas'].get(i, d['ancla'])}-{i}"
+    seg = lambda clave, ej=None: f"{nov}#n-{d['anclas'].get(ej, d['ancla'])}-{clave}"     # segmento en la actualización donde aparece
     n_arts = {k: len(v) for k, v in d["articulos"].items() if v}
     frase = resumen_frase(n_arts, d["n_doctrina"], d["n_sentencias"], d["n_ctcp"])
     L = ["📘 <b>Estatuto Tributario · Novedades</b>", f"{_h(d['fecha'])} · corte del normograma DIAN: {_h(d['corte'])}", "",
          f"<b>{_h(frase[:1].upper() + frase[1:])}</b>"]
     for k in ("et", "dur", "r227"):
         lst = d["articulos"].get(k) or []
-        if lst:
-            arts = ", ".join(f'<a href="{_h(url)}">{_h(etq)}</a>' + (" (nuevo)" if tipo == "nuevo" else "") for _i, etq, _e, url, tipo in lst[:12])
-            L += ["", f"<b>{CORTO[k]}</b>: {arts}" + (f" y {len(lst) - 12} más" if len(lst) > 12 else "")]
+        if not lst:
+            continue
+        L += ["", f'📑 <b><a href="{seg(k, lst[0][0])}">{_h(NOMBRE[k])}</a></b> ({len(lst)})']
+        for i, etq, epi, _url, tipo in lst[:MAX_ART]:
+            L.append(f'• <a href="{ancla(i)}">{_h(etq)}</a>' + (" (nuevo)" if tipo == "nuevo" else "") + (f" · {_h(corto(epi_txt(epi), 90))}" if epi_txt(epi) else ""))
+            cs = d["citas"].get(i, [])
+            if cs:
+                L.append("   ↳ " + ", ".join(f'<a href="{ancla(i)}">{_h(c)}</a>' for c in cs[:3]) + (f" y {len(cs) - 3} más" if len(cs) > 3 else ""))
+        if len(lst) > MAX_ART:
+            L.append(f'• <a href="{seg(k, lst[0][0])}">Ver los {len(lst)} artículos</a>')
     if d["n_doctrina"]:
-        L += ["", f"<b>Doctrina DIAN</b> ({d['n_doctrina']})"]
-        L += [f'• <a href="{_h(x["url"])}">{_h(x["rotulo"])}</a>: {_h(corto(tema_doctrina(x["tema"]), 110))}' for x in d["doctrina"][:3]]
+        L += ["", f'🏛 <b><a href="{seg("doc", (d["doctrina"] or [{}])[0].get("id"))}">Doctrina DIAN</a></b> ({d["n_doctrina"]})']
+        L += [f'• <a href="{ancla(x["id"])}">{_h(x["rotulo"])}</a>: {_h(corto(tema_doctrina(x["tema"]), 110))}' for x in d["doctrina"][:MAX_ITEM]]
+        if d["n_doctrina"] > MAX_ITEM:
+            L.append(f'• <a href="{seg("doc", (d["doctrina"] or [{}])[0].get("id"))}">Ver los {d["n_doctrina"]} conceptos y oficios</a>')
     if d["n_sentencias"]:
-        L += ["", f"<b>Consejo de Estado</b> ({d['n_sentencias']})"]
-        L += [f'• <a href="{_h(x["url"])}">Sentencia {_h(x.get("interno") or x.get("rad") or "")}</a> {_h(corto(contra(x), 60))}: {_h(corto(tema_sentencia(x), 100))}'
-              for x in d["sentencias"][:3]]
+        L += ["", f'⚖️ <b><a href="{seg("jur", (d["sentencias"] or [{}])[0].get("id"))}">Consejo de Estado</a></b> ({d["n_sentencias"]})']
+        L += [f'• <a href="{ancla(x["id"])}">Sentencia {_h(x.get("interno") or x.get("rad") or "")}</a> {_h(corto(contra(x), 60))}: '
+              f'{_h(corto(tema_sentencia(x), 100))}' for x in d["sentencias"][:MAX_ITEM]]
+        if d["n_sentencias"] > MAX_ITEM:
+            L.append(f'• <a href="{seg("jur", (d["sentencias"] or [{}])[0].get("id"))}">Ver las {d["n_sentencias"]} sentencias</a>')
     if d["n_ctcp"]:
-        L += ["", f"<b>CTCP</b> ({d['n_ctcp']})"]
-        L += [f'• <a href="{_h(x["url"])}">{_h(x["rotulo"])}</a>: {_h(corto(x["tema"], 100))}' for x in d["ctcp"][:3]]
-    L += ["", f'🔎 <a href="{SITIO}novedades.html">Ver el detalle en la bitácora</a>']
-    texto = "\n".join(L)
-    return texto if len(texto) <= 4000 else texto[:3900].rsplit("\n", 1)[0] + f'\n…\n\n🔎 <a href="{SITIO}novedades.html">Ver el detalle en la bitácora</a>'
+        L += ["", f'📗 <b><a href="{seg("ctcp", (d["ctcp"] or [{}])[0].get("id"))}">CTCP</a></b> ({d["n_ctcp"]})']
+        L += [f'• <a href="{ancla(x["id"])}">{_h(x["rotulo"])}</a>: {_h(corto(x["tema"], 100))}' for x in d["ctcp"][:MAX_ITEM]]
+    pie = f'\n\n🔎 <a href="{nov}#n-{d["ancla"]}">Ver todas las novedades en la bitácora</a>'
+    return "\n".join(L) + pie
+
+
+def visible(html_: str) -> int:
+    """Largo del texto que cuenta Telegram (sin etiquetas HTML)."""
+    import html as h
+    import re
+    return len(h.unescape(re.sub(r"<[^>]+>", "", html_)))
+
+
+def mensaje_telegram_ajustado(d: dict) -> str:
+    """Reduce los elementos por segmento hasta que el mensaje quepa en el límite de Telegram (4096 caracteres)."""
+    for ma, mi in ((8, 4), (6, 3), (4, 3), (3, 2), (2, 2), (1, 1), (0, 0)):
+        t = mensaje_telegram(d, ma, mi)
+        if visible(t) <= 4000:
+            return t
+    return t
+
+
+def epi_txt(t: str) -> str:
+    t = (t or "").strip().rstrip(".")
+    return (t[:1].upper() + t[1:].lower()) if t.isupper() else t
 
 
 def publicar_telegram(a, cambios: list, estado: dict, hoy: str):
@@ -224,7 +291,7 @@ def publicar_telegram(a, cambios: list, estado: dict, hoy: str):
         return
     datos = datos_correo(entradas)
     if hay_algo(datos):
-        texto = mensaje_telegram(datos)
+        texto = mensaje_telegram_ajustado(datos)
         r = requests.post(f"{os.environ.get('ET_TELEGRAM_URL', 'https://api.telegram.org')}/bot{token}/sendMessage",
                           json={"chat_id": chat, "text": texto, "parse_mode": "HTML", "link_preview_options": {"is_disabled": True}},
                           timeout=60)

@@ -527,6 +527,11 @@ def _tg_nov() -> str:
 
 
 TG_NOV = _tg_nov()
+try:
+    TG_URL = json.loads((RAIZ / "data" / "cuenta.json").read_text(encoding="utf-8")).get("telegram_canal") or ""
+except Exception:  # noqa: BLE001
+    TG_URL = ""
+TG_URL = TG_URL if TG_URL.startswith("https://t.me/") else ""
 IDS_BITACORA = json.loads((RAIZ / "data" / "cambios_ids.json").read_text(encoding="utf-8")) if (RAIZ / "data" / "cambios_ids.json").exists() else {}
 DETALLE = {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in sorted((RAIZ / "data" / "cambios_detalle").glob("*.json"))} \
     if (RAIZ / "data" / "cambios_detalle").exists() else {}
@@ -701,14 +706,14 @@ def bitacora_entrada(c: dict, abierta: bool = False) -> str:
         cab = (f'<a href="{ruta(i)}"><b>{E(etiqueta_art(ARTS[i]))}</b></a>'
                f'<span class="tema">{E(oracion(ARTS[i]["epigrafe"])[:120])}</span>')
         if tipo == "mod" and i in det:
-            return (f'<li class="art-li"><details class="art-dif" data-f="{slug}" data-id="{E(i)}"><summary>'
+            return (f'<li class="art-li" id="n-{slug}-{E(i)}"><details class="art-dif" data-f="{slug}" data-id="{E(i)}"><summary>'
                     f'<span class="art-enc">{cab}</span><span class="dif-tipo">{E(etiqueta_cambio(det[i]))}</span>'
                     f'<span class="mas mas-peq" aria-hidden="true"></span><span class="sr">Ver qué cambió</span></summary>'
                     f'<div class="dif"><p class="dif-nota">Cargando…</p></div></details></li>')
-        return f'<li>{cab}</li>'
+        return f'<li id="n-{slug}-{E(i)}">{cab}</li>'
 
     def segmento(clave, badge, nombre, cuenta, cuerpo):
-        return (f'<details class="seg seg-{clave}"><summary><span class="seg-tit"><span class="badge badge-{clave}">{E(badge)}</span> '
+        return (f'<details class="seg seg-{clave}" id="n-{slug}-{clave}"><summary><span class="seg-tit"><span class="badge badge-{clave}">{E(badge)}</span> '
                 f'{E(nombre)}</span><span class="seg-cuenta">{cuenta}</span><span class="mas" aria-hidden="true"></span></summary>'
                 f'<div class="seg-cuerpo">{cuerpo}</div></details>')
 
@@ -730,7 +735,7 @@ def bitacora_entrada(c: dict, abierta: bool = False) -> str:
     ver = "index.html?ver="
     if n_doc:
         ids = [i for i in c.get("doctrina_ids", []) if i in CONC]
-        lis = "".join(f'<li><a class="ref" data-ref="{E(i)}" href="{ver}{E(i)}"><b>{E(CONC[i].get("rotulo", i))}</b></a> <span class="fecha">{E(CONC[i].get("fecha", ""))}</span>'
+        lis = "".join(f'<li id="n-{slug}-{E(i)}"><a class="ref" data-ref="{E(i)}" href="{ver}{E(i)}"><b>{E(CONC[i].get("rotulo", i))}</b></a> <span class="fecha">{E(CONC[i].get("fecha", ""))}</span>'
                       f'<span class="tema">{E(tema_doctrina(CONC[i].get("tema", "")))}</span>'
                       + (f'<span class="sintesis">{E(resumen_doctrina(CONC[i]))}</span>' if resumen_doctrina(CONC[i]) else "") + '</li>'
                       for i in ids)
@@ -738,7 +743,7 @@ def bitacora_entrada(c: dict, abierta: bool = False) -> str:
                              f'<ul class="lista-cambios">{lis}</ul>' if lis else '<p class="seg-n">El detalle de esta actualización no quedó registrado.</p>'))
     if n_jur:
         ids = [i for i in c.get("jurisprudencia_ids", []) if i in JUR]
-        lis = "".join(f'<li><a class="ref" data-ref="{E(i)}" href="{ver}{E(i)}"><b>Sentencia {E(JUR[i].get("interno") or JUR[i].get("rad") or "")}</b></a> '
+        lis = "".join(f'<li id="n-{slug}-{E(i)}"><a class="ref" data-ref="{E(i)}" href="{ver}{E(i)}"><b>Sentencia {E(JUR[i].get("interno") or JUR[i].get("rad") or "")}</b></a> '
                       f'<span class="fecha">{E(fecha_larga(JUR[i].get("fecha", "")))} · {E(corto(contra(JUR[i]), 90))}</span>'
                       f'<span class="tema">{E(tema_sentencia(JUR[i]))}</span>'
                       + (f'<span class="sintesis"><i>Problema jurídico:</i> {E(problema_sentencia(JUR[i]))}</span>' if problema_sentencia(JUR[i])
@@ -748,13 +753,13 @@ def bitacora_entrada(c: dict, abierta: bool = False) -> str:
                              f'<ul class="lista-cambios">{lis}</ul>' if lis else '<p class="seg-n">El detalle de esta actualización no quedó registrado.</p>'))
     if n_ctcp:
         ids = [i for i in c.get("ctcp_ids", []) if i in CTCP]
-        lis = "".join(f'<li><a class="ref" data-ref="{E(i)}" href="{ver}{E(i)}"><b>Concepto {E(str(CTCP[i].get("num", "")))} de {E(str(CTCP[i].get("anio", "")))}</b></a> '
+        lis = "".join(f'<li id="n-{slug}-{E(i)}"><a class="ref" data-ref="{E(i)}" href="{ver}{E(i)}"><b>Concepto {E(str(CTCP[i].get("num", "")))} de {E(str(CTCP[i].get("anio", "")))}</b></a> '
                       f'<span class="tema">{E(corto(CTCP[i].get("tema") or "", 150))}</span>'
                       + (f'<span class="sintesis">{E(corto(CTCP[i].get("resumen") or "", 260))}</span>' if CTCP[i].get("resumen") else "") + '</li>'
                       for i in ids)
         segs.append(segmento("ctcp", "CTCP", "Consejo Técnico de la Contaduría Pública", f'{miles(n_ctcp)} {"concepto" if n_ctcp == 1 else "conceptos"}',
                              f'<ul class="lista-cambios">{lis}</ul>' if lis else '<p class="seg-n">El detalle de esta actualización no quedó registrado.</p>'))
-    return (f'<details class="cambio"{" open" if abierta else ""}><summary>'
+    return (f'<details class="cambio" id="n-{slug}"{" open" if abierta else ""}><summary>'
             f'<span class="cambio-txt"><span class="cambio-fecha">{E(fecha_bitacora(c.get("fecha", "")))}</span>'
             f'<span class="cambio-res">{E(frase[:1].upper() + frase[1:])}</span>'
             f'<span class="cambio-corte">Corte del normograma: {E(c.get("corte", ""))}</span></span>'
@@ -774,11 +779,16 @@ function pinta(d){if(!d)return '<p class="dif-nota">No hay detalle registrado pa
    o.forEach(function(s){h+='<p class="dif-sec">'+esc(s)+'</p><ul class="dif-'+p[0]+'">'+g[s].map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'})})}
  if(!h)h='<p class="dif-nota">El normograma solo cambió el formato (tablas, enlaces o estilos); el texto y las notas del artículo siguen iguales.</p>';
  return h}
+function irA(){var id=decodeURIComponent(location.hash.slice(1));if(!/^n-/.test(id))return;var el=document.getElementById(id);if(!el)return;
+ for(var p=el;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+ if(el.tagName==='DETAILS')el.open=true;var ad=el.querySelector&&el.querySelector('details.art-dif');if(ad)ad.open=true;
+ setTimeout(function(){el.scrollIntoView({block:'start'});el.classList.add('destacado');setTimeout(function(){el.classList.remove('destacado')},2600)},60)}
 document.addEventListener('toggle',function(e){var d=e.target;if(!d.classList||!d.classList.contains('art-dif')||!d.open||d.getAttribute('data-ok'))return;
  d.setAttribute('data-ok','1');var f=d.getAttribute('data-f'),c=d.querySelector('.dif');
  (cache[f]=cache[f]||fetch('data/cambios/'+f+'.json').then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}))
  .then(function(j){c.innerHTML=pinta(j[d.getAttribute('data-id')])})
  .catch(function(){delete cache[f];d.removeAttribute('data-ok');c.innerHTML='<p class="dif-nota">No se pudo cargar el detalle. Cierre y vuelva a abrir para reintentar.</p>'})},true);
+irA();window.addEventListener('hashchange',irA);
 })();"""
 
 def pagina(titulo, desc, cuerpo, prefijo, canonical, clase="", extra_head="", doc="et", meta=None, lateral=None):
@@ -1632,8 +1642,17 @@ def main():
     n_rel = sum(len(l) for k, v in REL.items() if doc_de(k) == "et" for l in v.values()) + \
         sum(len(l) for k, v in REL.items() if doc_de(k) != "et" for o, l in v.items() if o != "et") // 2
     ult = cambios[0] if cambios else None
-    aviso = (f'<a class="aviso-nov" href="novedades.html"><b>Última actualización:</b> {E(fecha_bitacora(ult["fecha"]).split(" · ")[0])} — '
-             f'{E(frase_bitacora(ult))}</a>') if ult else ""
+    aviso = (f'<a class="aviso-nov" href="novedades.html"><span class="aviso-ico" aria-hidden="true"></span>'
+             f'<span class="aviso-txt"><span class="aviso-eti">Novedades del {E(fecha_bitacora(ult["fecha"]).split(" · ")[0])}</span>'
+             f'<span class="aviso-res">{E(frase_bitacora(ult)[:1].upper() + frase_bitacora(ult)[1:])}</span></span>'
+             f'<span class="aviso-ir">Ver novedades <span aria-hidden="true">›</span></span></a>') if ult else ""
+    tg = TG_URL
+    if tg:
+        aviso += (f'<a class="btn-telegram" href="{E(tg)}" target="_blank" rel="noopener">'
+                  f'<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" '
+                  f'stroke-linecap="round" stroke-linejoin="round" d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>'
+                  f'<span>Únete y Mantente Actualizado</span><small>Canal de Telegram</small></a>')
+    aviso = f'<div class="avisos-portada">{aviso}</div>' if aviso else ""
     radios = "".join(f'<label><input type="radio" name="fuente" value="{d}"> {E(DOCINFO[d]["corto"] if d != "et" else "Estatuto")}</label>' for d in DOCINFO)
     if CONC:
         radios += '<label><input type="radio" name="fuente" value="doc"> Doctrina DIAN</label>'

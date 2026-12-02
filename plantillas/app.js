@@ -279,8 +279,16 @@
     /* devuelve el foco a donde estaba (p. ej. el buscador, que vuelve a mostrar sus sugerencias) */
     if (focoPrevio && document.contains(focoPrevio) && focoPrevio.focus) { try { focoPrevio.focus({ preventScroll: true }); } catch (e) {} }
     focoPrevio = null;
-    if (params.get("ver")) { params.delete("ver"); var qs = params.toString(); history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash); }
+    if (params.get("ver")) {
+      /* si se llegó a la vista rápida desde otra página del sitio (p. ej. la bitácora de novedades), al cerrarla se vuelve allá,
+         al mismo punto donde se hizo clic */
+      if (vieneDelSitio && history.length > 1) { history.back(); return; }
+      params.delete("ver"); var qs = params.toString(); history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
+    }
   }
+  var vieneDelSitio = (function () {
+    try { var r = new URL(document.referrer); return r.origin === location.origin && r.pathname !== location.pathname; } catch (e) { return false; }
+  })();
   function fichaConcepto(id) {
     var anio = anioDe(id);
     var p = anio ? Promise.resolve(anio) : cargarIndice().then(function () {
