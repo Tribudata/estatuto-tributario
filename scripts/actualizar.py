@@ -121,6 +121,19 @@ def sincronizar(doc: str, cfg: dict, corte: str, forzar: bool):
     return True, entrada, htm + js
 
 
+def ids_de(carpeta: str) -> set:
+    """Ids de las fichas guardadas en data/<carpeta>/<año>.json (doctrina, jurisprudencia o ctcp)."""
+    out = set()
+    for f in (RAIZ / "data" / carpeta).glob("*.json"):
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except Exception:  # noqa: BLE001
+            continue
+        out.update(d.keys() if isinstance(d, dict) else (x.get("id") for x in d if isinstance(x, dict)))
+    out.discard(None)
+    return out
+
+
 def main():
     forzar = "--forzar" in sys.argv
     corte = get(SITIO + "data/corte.txt", params={"t": int(time.time())}).content.decode("latin-1").strip()
@@ -134,6 +147,9 @@ def main():
         if entrada:
             for k in resumen:
                 resumen[k] += entrada[k]
+
+    # ids de doctrina, sentencias y conceptos CTCP antes de buscar nuevos (el correo de novedades los lista)
+    antes = {k: ids_de(k) for k in ("doctrina", "jurisprudencia", "ctcp")}
 
     # doctrina DIAN: conceptos y oficios nuevos (descarga incremental y pausada)
     nuevos_doc = 0
@@ -172,6 +188,11 @@ def main():
     hubo = hubo or nuevos_ctcp > 0
     if nuevos_ctcp:
         resumen["ctcp_nuevos"] = nuevos_ctcp
+
+    for k, clave in (("doctrina", "doctrina_ids"), ("jurisprudencia", "jurisprudencia_ids"), ("ctcp", "ctcp_ids")):
+        nuevos_ids = sorted(ids_de(k) - antes[k])
+        if nuevos_ids:
+            resumen[clave] = nuevos_ids[:300]
 
     if any(resumen.values()):
         cambios = json.loads(CAMBIOS.read_text(encoding="utf-8")) if CAMBIOS.exists() else []

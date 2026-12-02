@@ -256,6 +256,23 @@ def _cuenta_cfg() -> dict:
     return cfg
 
 
+BAJA_JS = r"""(function(){
+  var m=document.getElementById("m"),b=document.getElementById("b"),CFG=window.ETC_CUENTA_CFG||{};
+  var t=new URLSearchParams(location.search).get("t")||"";
+  if(!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(t)){
+    m.textContent="Este enlace no es válido. Usa el enlace «Dejar de recibir estos correos» que aparece al final de cada correo de novedades.";b.hidden=true;return}
+  b.addEventListener("click",function(){
+    b.disabled=true;m.textContent="Procesando…";
+    if(CFG.demo){m.textContent="Listo: ya no recibirás el resumen de novedades (modo de prueba).";b.hidden=true;return}
+    fetch(String(CFG.supabase_url).replace(/\/$/,"")+"/rest/v1/rpc/baja_novedades",{method:"POST",
+      headers:{"apikey":CFG.supabase_clave_publica,"Content-Type":"application/json"},body:JSON.stringify({t:t})})
+    .then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})
+    .then(function(ok){b.hidden=true;m.textContent=ok?"Listo: ya no recibirás el resumen de novedades. Tu cuenta sigue activa y el Estatuto sigue siendo gratuito.":"No encontramos una suscripción con este enlace; es posible que ya te hayas dado de baja."})
+    .catch(function(){b.disabled=false;m.textContent="No se pudo completar ahora. Inténtalo de nuevo en unos minutos."});
+  });
+})();"""
+
+
 ACCESO_JS = r"""(function(){
   var m=document.getElementById("m"),CFG=window.ETC_CUENTA_CFG||{};
   var h=new URLSearchParams(location.hash.slice(1)),q=new URLSearchParams(location.search);
@@ -351,7 +368,8 @@ No pedimos datos sensibles (artículo 5 de la Ley 1581 de 2012) ni datos de niñ
 <li>Elaborar estadísticas agregadas y anónimas sobre los perfiles de usuarios, para mejorar los contenidos.</li>
 <li>Atender consultas, reclamos y requerimientos de autoridades, y cumplir las obligaciones legales.</li>
 <li>Solo si el titular lo autoriza aparte, con la casilla opcional: enviarle novedades normativas, contenidos y ofertas de Tribudata.co,
-incluidas las de planes premium. Puede retirar esta autorización en cualquier momento sin afectar su cuenta.</li>
+incluidas las de planes premium, y el resumen por correo de cada actualización de la herramienta (como máximo uno al día).
+Puede retirar esta autorización en cualquier momento, con el enlace que trae cada correo, sin afectar su cuenta.</li>
 </ul>
 <p>Los datos no se usan para finalidades distintas de las aquí descritas sin una nueva autorización del titular.</p>"""))
     S.append(("autorizacion", "Autorización del titular", f"""
@@ -365,7 +383,7 @@ El titular puede revocar la autorización en cualquier momento, salvo cuando exi
 para las finalidades de esta política y con medidas de seguridad:</p>
 <ul>
 <li><b>Supabase</b>: autenticación de usuarios y base de datos de perfiles.</li>
-<li><b>Proveedor de correo electrónico</b>: envío de los códigos de acceso.</li>
+<li><b>Proveedor de correo electrónico</b>: envío de los códigos de acceso y, a quienes lo autorizaron, del resumen de novedades.</li>
 <li><b>GitHub Pages</b>: alojamiento del sitio web.</li>
 </ul>
 <p>Si el titular elige ingresar con su cuenta de Google, Google verifica su identidad conforme a su propia política de privacidad.</p>
@@ -450,7 +468,7 @@ if(P.length){window.addEventListener("scroll",marcar,{passive:true});window.addE
 def paginas_cuenta():
     """privacidad.html (política de tratamiento de datos, con su propio índice lateral) y acceso.html (regreso del ingreso con Google)."""
     if not CUENTA_ACTIVA:
-        for f in ("privacidad.html", "acceso.html"):
+        for f in ("privacidad.html", "acceso.html", "baja.html"):
             (SITE / f).unlink(missing_ok=True)
         return
     c = CUENTA
@@ -474,6 +492,23 @@ def paginas_cuenta():
 [data-tema="oscuro"] body{{background:#191A1A;color:#E6E7E5}}p{{max-width:420px;padding:24px;text-align:center;line-height:1.5}}</style>
 </head><body><p id="m">Completando el ingreso…</p>
 <script>window.ETC_CUENTA_CFG={CUENTA_JS};</script><script>{ACCESO_JS}</script></body></html>""", encoding="utf-8")
+    (SITE / "baja.html").write_text(f"""<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Dejar de recibir novedades — {MARCA}</title>{TEMA_HEAD}<link rel="icon" href="{FAVICON}">
+<style>body{{margin:0;min-height:100vh;display:grid;place-items:center;font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;background:#EEF1F5;color:#14202E}}
+[data-tema="oscuro"] body{{background:#191A1A;color:#E6E7E5}}
+.caja{{max-width:460px;margin:24px;padding:30px 28px;border-radius:14px;background:#fff;border:1px solid #DCE2EA;box-shadow:0 10px 30px rgba(14,26,43,.08)}}
+[data-tema="oscuro"] .caja{{background:#222423;border-color:#343736;box-shadow:none}}
+.marca{{font:700 15px Georgia,serif;color:#1D6FA3;margin:0 0 14px}}[data-tema="oscuro"] .marca{{color:#4DA3F7}}
+h1{{font:600 25px/1.2 Georgia,"Times New Roman",serif;margin:0 0 10px}}p{{margin:0 0 14px}}
+button{{font:600 15px system-ui,sans-serif;background:#1D6FA3;color:#fff;border:0;border-radius:9px;padding:12px 20px;cursor:pointer}}
+button:disabled{{opacity:.6;cursor:progress}}a{{color:#1D6FA3}}[data-tema="oscuro"] a{{color:#4DA3F7}}
+.nota{{font-size:13px;color:#5B6474;margin:16px 0 0}}[data-tema="oscuro"] .nota{{color:#A3A8A6}}</style>
+</head><body><main class="caja"><p class="marca">{MARCA}</p><h1>Dejar de recibir las novedades</h1>
+<p id="m">Confirma que ya no quieres recibir por correo el resumen de novedades del Estatuto Tributario. Tu cuenta y el acceso gratuito siguen igual.</p>
+<button id="b" type="button">Confirmar</button>
+<p class="nota">Puedes volver a activarlas escribiendo a <a href="mailto:{E(CUENTA.get("correo_remitente") or CUENTA.get("contacto") or "")}">{E(CUENTA.get("correo_remitente") or CUENTA.get("contacto") or "")}</a>. <a href="index.html">Ir al Estatuto</a></p></main>
+<script>window.ETC_CUENTA_CFG={CUENTA_JS};</script><script>{BAJA_JS}</script></body></html>""", encoding="utf-8")
 
 
 CUENTA = _cuenta_cfg()

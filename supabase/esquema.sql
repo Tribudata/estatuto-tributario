@@ -20,6 +20,10 @@ create table if not exists public.perfiles (
   actualizado           timestamptz not null default now()
 );
 
+-- token personal para darse de baja de las novedades con un clic (enlace de cada correo)
+alter table public.perfiles add column if not exists token_baja uuid not null default gen_random_uuid();
+create unique index if not exists perfiles_token_baja on public.perfiles (token_baja);
+
 alter table public.perfiles enable row level security;
 
 drop policy if exists "perfil: leer el propio"   on public.perfiles;
@@ -34,6 +38,7 @@ create or replace function public.perfiles_sellos() returns trigger language plp
 begin
   if tg_op = 'UPDATE' then
     new.creado := old.creado;
+    new.token_baja := old.token_baja;
     new.autoriza_fecha := case when new.version_politica is distinct from old.version_politica then now() else old.autoriza_fecha end;
   else
     new.creado := now(); new.autoriza_fecha := now();
@@ -72,3 +77,41 @@ create or replace view public.registrados with (security_invoker = true) as
          p.nombre, p.perfil, p.celular, p.acepta_comunicaciones, p.version_politica, coalesce(pl.plan, 'gratis') as plan
   from auth.users u left join public.perfiles p on p.id = u.id left join public.planes pl on pl.usuario = u.id;
 revoke all on public.registrados from anon, authenticated;
+
+-- =====================================================================================
+-- Correo de novedades (scripts/enviar_novedades.py, en GitHub Actions con la clave secreta)
+-- =====================================================================================
+-- Registro de envíos: evita repetir un correo a la misma persona. Solo lo usa el servidor.
+create table if not exists public.novedades_envios (
+  envio    text not null,
+  usuario  uuid not null references auth.users (id) on delete cascade,
+  enviado  timestamptz not null default now(),
+  primary key (envio, usuario)
+);
+alter table public.novedades_envios enable row level security;     -- sin políticas: el navegador no la ve
+revoke all on public.novedades_envios from anon, authenticated;
+grant all on public.novedades_envios to service_role;
+
+-- Destinatarios de un envío: solo quienes autorizaron comunicaciones, con correo confirmado y que aún no lo recibieron.
+create or replace function public.destinatarios_novedades(p_envio text)
+returns table (usuario uuid, correo text, nombre text, token_baja uuid)
+language sql stable security definer set search_path = '' as $$
+  select p.id, u.email::text, p.nombre, p.token_baja
+  from public.perfiles p join auth.users u on u.id = p.id
+  where p.acepta_comunicaciones and u.email is not null and u.email_confirmed_at is not null
+    and not exists (select 1 from public.novedades_envios e where e.envio = p_envio and e.usuario = p.id)
+  order by p.creado
+$$;
+revoke execute on function public.destinatarios_novedades(text) from public, anon, authenticated;
+grant execute on function public.destinatarios_novedades(text) to service_role;
+
+-- Baja con un clic desde el correo: con el token personal se apaga acepta_comunicaciones. No revela ningún dato.
+create or replace function public.baja_novedades(t uuid)
+returns boolean
+language plpgsql security definer set search_path = '' as $$
+begin
+  update public.perfiles set acepta_comunicaciones = false where token_baja = t and acepta_comunicaciones;
+  return exists (select 1 from public.perfiles where token_baja = t);
+end $$;
+revoke execute on function public.baja_novedades(uuid) from public;
+grant execute on function public.baja_novedades(uuid) to anon, authenticated;

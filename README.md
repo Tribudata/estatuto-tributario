@@ -183,6 +183,28 @@ servirse desde Supabase (tablas protegidas por RLS o funciones), no desde los ar
    (`privacidad.html`, con su propio índice de secciones en el panel izquierdo); los campos vacíos no se muestran.
 8. *Commit* y *Push*: el flujo publica el sitio con el registro activo.
 
+### Correo de novedades
+
+Cuando la bitácora (`data/cambios.json`) registra cambios, el flujo envía **como máximo un correo al día** (corrida de las
+6:23 p. m.) con el resumen segmentado por fuente: artículos del ET, DUR 1625 y Res. 227; conceptos DIAN; sentencias del
+Consejo de Estado y conceptos del CTCP. Lo arma `scripts/correo_novedades.py` y lo envía `scripts/enviar_novedades.py`.
+
+* Solo a quien marcó la casilla opcional de comunicaciones al registrarse (Ley 1581 de 2012) y tiene el correo confirmado.
+* Remitente `tribudata@tribudata.co` (`correo_remitente` en `data/cuenta.json`), por la API de Brevo.
+* Cada correo trae su enlace personal de baja (`baja.html?t=…`) y la cabecera `List-Unsubscribe`.
+* No se repite: cada envío queda anotado por usuario en `public.novedades_envios`. Si se llega al tope diario
+  (`correo_max_diario`, 250 por defecto; el plan gratuito de Brevo permite 300 correos al día en total), el resto sale al
+  día siguiente. `data/correo_novedades.json` guarda hasta qué entrada de la bitácora ya se envió (sin datos personales).
+
+Configuración (una sola vez):
+1. En Supabase, vuelva a ejecutar `supabase/esquema.sql` (agrega el token de baja, la tabla de envíos y dos funciones).
+2. En Brevo, *Senders* → agregue y verifique `tribudata@tribudata.co` (el dominio ya autenticado lo permite) y, en
+   *SMTP & API → API Keys*, genere una clave de API.
+3. En Supabase, *Project Settings → API Keys → Secret keys* → cree una clave secreta (`sb_secret_…`).
+4. En GitHub: *Settings → Secrets and variables → Actions → New repository secret*: `BREVO_API_KEY` y
+   `SUPABASE_SECRET_KEY`. Nunca las ponga en archivos del repositorio.
+5. Prueba: *Actions → Run workflow* con "correo_prueba" = su correo. Envío real a mano: marque "enviar_novedades".
+
 Pagos premium (más adelante): la pasarela (Wompi, Mercado Pago, ePayco…) avisa del pago a una *Edge Function* de
 Supabase que, con la clave secreta guardada solo en Supabase, escribe `plan = 'premium'` y `vence` en `public.planes`.
 El navegador ya lee ese plan (`window.ETC_CUENTA.actual().plan`).
