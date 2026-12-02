@@ -114,6 +114,13 @@ def sincronizar(doc: str, cfg: dict, corte: str, forzar: bool):
         entrada = {"nuevos": [i for i in hn if i not in hv],
                    "modificados": [i for i in hn if i in hv and hn[i] != hv[i]],
                    "eliminados": [i for i in hv if i not in hn]}
+        # qué cambió en cada artículo modificado (texto y notas): lo muestra el (+) de la bitácora
+        try:
+            from diferencias import diferencia_articulo
+            av, an = {a["id"]: a for a in viejo["articulos"]}, {a["id"]: a for a in nuevo["articulos"]}
+            entrada["detalle"] = {i: diferencia_articulo(av[i], an[i]) for i in entrada["modificados"]}
+        except Exception as e:  # noqa: BLE001 - el detalle nunca debe tumbar la actualización
+            print(f"[{doc}] detalle de cambios: error {e}")
     for f in list(urls) + ["corte.txt", "headers.json"]:
         shutil.copy(tmp / f, fuente / f)
     shutil.copy(nuevo_json, cfg["json"])
@@ -140,6 +147,7 @@ def main():
     print(f"Corte normograma: {corte!r}")
     hubo, para_graficas = False, b""
     resumen = {"nuevos": [], "modificados": [], "eliminados": []}
+    detalle = {}
     for doc, cfg in DOCS.items():
         cambio, entrada, contenido = sincronizar(doc, cfg, corte, forzar)
         hubo = hubo or cambio
@@ -147,6 +155,7 @@ def main():
         if entrada:
             for k in resumen:
                 resumen[k] += entrada[k]
+            detalle.update(entrada.get("detalle") or {})
 
     # ids de doctrina, sentencias y conceptos CTCP antes de buscar nuevos (el correo de novedades los lista)
     antes = {k: ids_de(k) for k in ("doctrina", "jurisprudencia", "ctcp")}
@@ -197,7 +206,13 @@ def main():
     if any(resumen.values()):
         cambios = json.loads(CAMBIOS.read_text(encoding="utf-8")) if CAMBIOS.exists() else []
         resumen.setdefault("doctrina_nuevos", 0)
-        cambios.insert(0, {"fecha": datetime.now(BOGOTA).strftime("%Y-%m-%d %H:%M"), "corte": corte, **resumen})
+        fecha = datetime.now(BOGOTA).strftime("%Y-%m-%d %H:%M")
+        cambios.insert(0, {"fecha": fecha, "corte": corte, **resumen})
+        if detalle:
+            from diferencias import slug_fecha
+            carpeta = RAIZ / "data" / "cambios_detalle"
+            carpeta.mkdir(exist_ok=True)
+            (carpeta / f"{slug_fecha(fecha)}.json").write_text(json.dumps(detalle, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         CAMBIOS.write_text(json.dumps(cambios[:200], ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"Cambios: {len(resumen['nuevos'])} nuevos, {len(resumen['modificados'])} modificados, "
               f"{len(resumen['eliminados'])} eliminados, {resumen.get('doctrina_nuevos', 0)} documentos de doctrina")

@@ -528,6 +528,8 @@ def _tg_nov() -> str:
 
 TG_NOV = _tg_nov()
 IDS_BITACORA = json.loads((RAIZ / "data" / "cambios_ids.json").read_text(encoding="utf-8")) if (RAIZ / "data" / "cambios_ids.json").exists() else {}
+DETALLE = {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in sorted((RAIZ / "data" / "cambios_detalle").glob("*.json"))} \
+    if (RAIZ / "data" / "cambios_detalle").exists() else {}
 
 
 MESES_ES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
@@ -559,9 +561,13 @@ def frase_bitacora(c: dict) -> str:
 
 
 def bitacora_entrada(c: dict, abierta: bool = False) -> str:
-    """Una actualización de la bitácora: fecha, resumen y, al desplegar (+), el detalle segmentado por fuente."""
-    from correo_novedades import contra, corto, fecha_larga, problema_sentencia, resumen_doctrina, resumen_frase, tema_doctrina, tema_sentencia
+    """Una actualización de la bitácora: fecha y resumen; con (+) se despliegan los segmentos por fuente, cada uno con su
+    propio (+) y su número de novedades a la vista, y cada artículo modificado con un (+) que muestra qué cambió."""
+    from correo_novedades import contra, corto, fecha_larga, problema_sentencia, resumen_doctrina, tema_doctrina, tema_sentencia
+    from diferencias import slug_fecha
     c = dict(IDS_BITACORA.get(c.get("fecha", ""), {}), **c)   # ids reconstruidos para entradas antiguas
+    slug = slug_fecha(c.get("fecha", "0000-00-00 00:00"))
+    det = DETALLE.get(slug, {})
     por_doc = {d: {"nuevo": [], "mod": [], "elim": []} for d in DOCINFO}
     for tipo, clave in (("nuevo", "nuevos"), ("mod", "modificados"), ("elim", "eliminados")):
         for i in c.get(clave, []):
@@ -572,21 +578,55 @@ def bitacora_entrada(c: dict, abierta: bool = False) -> str:
     n_doc, n_jur, n_ctcp = (int(c.get("doctrina_nuevos") or 0), int(c.get("jurisprudencia_nuevas") or 0), int(c.get("ctcp_nuevos") or 0))
     frase = frase_bitacora(c)
 
-    def art_li(i):
+    def etiqueta_cambio(d: dict) -> str:
+        if d is None:
+            return ""
+        partes = []
+        if "texto" in d:
+            partes.append("texto")
+        n = d.get("notas") or {}
+        if n.get("agregadas"):
+            k = len(n["agregadas"])
+            partes.append(f"+{k} {'nota' if k == 1 else 'notas'}")
+        if n.get("retiradas"):
+            k = len(n["retiradas"])
+            partes.append(f"−{k} {'nota' if k == 1 else 'notas'}")
+        if "derogado" in d:
+            partes.append("vigencia")
+        return " · ".join(partes) or "formato"
+
+    def art_li(i, tipo):
         if i not in ARTS:
             return f"<li>{E(i)}</li>"
-        return (f'<li><a href="{ruta(i)}"><b>{E(etiqueta_art(ARTS[i]))}</b></a> '
-                f'<span class="tema">{E(oracion(ARTS[i]["epigrafe"])[:120])}</span></li>')
+        cab = (f'<a href="{ruta(i)}"><b>{E(etiqueta_art(ARTS[i]))}</b></a>'
+               f'<span class="tema">{E(oracion(ARTS[i]["epigrafe"])[:120])}</span>')
+        if tipo == "mod" and i in det:
+            return (f'<li class="art-li"><details class="art-dif" data-f="{slug}" data-id="{E(i)}"><summary>'
+                    f'<span class="art-enc">{cab}</span><span class="dif-tipo">{E(etiqueta_cambio(det[i]))}</span>'
+                    f'<span class="mas mas-peq" aria-hidden="true"></span><span class="sr">Ver qué cambió</span></summary>'
+                    f'<div class="dif"><p class="dif-nota">Cargando…</p></div></details></li>')
+        return f'<li>{cab}</li>'
+
+    def segmento(clave, badge, nombre, cuenta, cuerpo):
+        return (f'<details class="seg seg-{clave}"><summary><span class="seg-tit"><span class="badge badge-{clave}">{E(badge)}</span> '
+                f'{E(nombre)}</span><span class="seg-cuenta">{cuenta}</span><span class="mas" aria-hidden="true"></span></summary>'
+                f'<div class="seg-cuerpo">{cuerpo}</div></details>')
 
     segs = []
     for d, v in por_doc.items():
         if not any(v.values()):
             continue
-        partes = []
-        for tipo, tit in (("nuevo", "Nuevos"), ("mod", "Modificados (texto o desplegables)"), ("elim", "Retirados de la compilación")):
+        partes, cuenta = [], []
+        for tipo, tit, uno, varios in (("nuevo", "Nuevos", "nuevo", "nuevos"), ("mod", "Modificados (texto o desplegables)", "modificado", "modificados"),
+                                       ("elim", "Retirados de la compilación", "retirado", "retirados")):
             if v[tipo]:
-                partes.append(f'<h4>{tit} <span class="cuenta">{miles(len(v[tipo]))}</span></h4><ul class="lista-cambios">{"".join(art_li(i) for i in v[tipo])}</ul>')
-        segs.append(f'<section class="seg seg-{d}"><h3><span class="badge badge-{d}">{E(DOCINFO[d]["corto"])}</span> {E(DOCINFO[d]["nombre"])}</h3>{"".join(partes)}</section>')
+                n = len(v[tipo])
+                cuenta.append(f"{miles(n)} {uno if n == 1 else varios}")
+                ayuda = ' <span class="seg-ayuda">Pulse + junto a cada artículo para ver qué cambió.</span>' if tipo == "mod" and det else ""
+                partes.append(f'<h4>{tit}{ayuda}</h4><ul class="lista-cambios">{"".join(art_li(i, tipo) for i in v[tipo])}</ul>')
+        total = sum(len(x) for x in v.values())
+        segs.append(segmento(d, DOCINFO[d]["corto"], DOCINFO[d]["nombre"],
+                             f'{miles(total)} {"artículo" if total == 1 else "artículos"} <small>({", ".join(cuenta)})</small>', "".join(partes)))
     ver = "index.html?ver="
     if n_doc:
         ids = [i for i in c.get("doctrina_ids", []) if i in CONC]
@@ -594,9 +634,8 @@ def bitacora_entrada(c: dict, abierta: bool = False) -> str:
                       f'<span class="tema">{E(tema_doctrina(CONC[i].get("tema", "")))}</span>'
                       + (f'<span class="sintesis">{E(resumen_doctrina(CONC[i]))}</span>' if resumen_doctrina(CONC[i]) else "") + '</li>'
                       for i in ids)
-        segs.append(f'<section class="seg seg-doc"><h3><span class="badge badge-doc">DIAN</span> Doctrina DIAN</h3>'
-                    f'<p class="seg-n">{miles(n_doc)} {"concepto u oficio nuevo" if n_doc == 1 else "conceptos y oficios nuevos"} incorporados.</p>'
-                    f'{f"<ul class=lista-cambios>{lis}</ul>" if lis else ""}</section>')
+        segs.append(segmento("doc", "DIAN", "Doctrina DIAN", f'{miles(n_doc)} {"concepto u oficio" if n_doc == 1 else "conceptos y oficios"}',
+                             f'<ul class="lista-cambios">{lis}</ul>' if lis else '<p class="seg-n">El detalle de esta actualización no quedó registrado.</p>'))
     if n_jur:
         ids = [i for i in c.get("jurisprudencia_ids", []) if i in JUR]
         lis = "".join(f'<li><a href="{ver}{E(i)}"><b>Sentencia {E(JUR[i].get("interno") or JUR[i].get("rad") or "")}</b></a> '
@@ -605,18 +644,16 @@ def bitacora_entrada(c: dict, abierta: bool = False) -> str:
                       + (f'<span class="sintesis"><i>Problema jurídico:</i> {E(problema_sentencia(JUR[i]))}</span>' if problema_sentencia(JUR[i])
                          else (f'<span class="sintesis">{E(corto(JUR[i].get("extracto") or "", 240))}</span>' if JUR[i].get("extracto") else "")) + '</li>'
                       for i in ids)
-        segs.append(f'<section class="seg seg-jur"><h3><span class="badge badge-jur">CE</span> Consejo de Estado · Sección Cuarta</h3>'
-                    f'<p class="seg-n">{miles(n_jur)} {"sentencia nueva incorporada" if n_jur == 1 else "sentencias nuevas incorporadas"}.</p>'
-                    f'{f"<ul class=lista-cambios>{lis}</ul>" if lis else ""}</section>')
+        segs.append(segmento("jur", "CE", "Consejo de Estado · Sección Cuarta", f'{miles(n_jur)} {"sentencia" if n_jur == 1 else "sentencias"}',
+                             f'<ul class="lista-cambios">{lis}</ul>' if lis else '<p class="seg-n">El detalle de esta actualización no quedó registrado.</p>'))
     if n_ctcp:
         ids = [i for i in c.get("ctcp_ids", []) if i in CTCP]
         lis = "".join(f'<li><a href="{ver}{E(i)}"><b>Concepto {E(str(CTCP[i].get("num", "")))} de {E(str(CTCP[i].get("anio", "")))}</b></a> '
                       f'<span class="tema">{E(corto(CTCP[i].get("tema") or "", 150))}</span>'
                       + (f'<span class="sintesis">{E(corto(CTCP[i].get("resumen") or "", 260))}</span>' if CTCP[i].get("resumen") else "") + '</li>'
                       for i in ids)
-        segs.append(f'<section class="seg seg-ctcp"><h3><span class="badge badge-ctcp">CTCP</span> Consejo Técnico de la Contaduría Pública</h3>'
-                    f'<p class="seg-n">{miles(n_ctcp)} {"concepto nuevo revisado" if n_ctcp == 1 else "conceptos nuevos revisados"}.</p>'
-                    f'{f"<ul class=lista-cambios>{lis}</ul>" if lis else ""}</section>')
+        segs.append(segmento("ctcp", "CTCP", "Consejo Técnico de la Contaduría Pública", f'{miles(n_ctcp)} {"concepto" if n_ctcp == 1 else "conceptos"}',
+                             f'<ul class="lista-cambios">{lis}</ul>' if lis else '<p class="seg-n">El detalle de esta actualización no quedó registrado.</p>'))
     return (f'<details class="cambio"{" open" if abierta else ""}><summary>'
             f'<span class="cambio-txt"><span class="cambio-fecha">{E(fecha_bitacora(c.get("fecha", "")))}</span>'
             f'<span class="cambio-res">{E(frase[:1].upper() + frase[1:])}</span>'
@@ -624,6 +661,24 @@ def bitacora_entrada(c: dict, abierta: bool = False) -> str:
             f'<span class="cambio-mas" aria-hidden="true"></span></summary>'
             f'<div class="cambio-det">{"".join(segs) or "<p>Sin detalle registrado.</p>"}</div></details>')
 
+
+BITACORA_JS = r"""(function(){var cache={};
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function pinta(d){if(!d)return '<p class="dif-nota">No hay detalle registrado para este artículo.</p>';var h='';
+ if(d.derogado!==undefined)h+='<p class="dif-nota">'+(d.derogado?'Quedó marcado como derogado.':'Ya no figura como derogado.')+'</p>';
+ if(d.texto){h+='<h5>Cambios en el texto</h5><p class="dif-texto">'+d.texto.map(function(f){return f[0]==='-'?'<del>'+esc(f[1])+'</del>':f[0]==='+'?'<ins>'+esc(f[1])+'</ins>':f[0]==='…'?'<span class="dif-corte">[…]</span> ':esc(f[1])}).join('')+'</p>'+
+   '<p class="dif-ley"><del>Texto retirado</del> <ins>Texto agregado</ins></p>'}
+ if(d.notas){[['agregadas','Notas agregadas en los desplegables'],['retiradas','Notas retiradas de los desplegables']].forEach(function(p){var L=d.notas[p[0]]||[];if(!L.length)return;var g={},o=[];
+   L.forEach(function(x){var s=x[0]||'Notas';if(!g[s]){g[s]=[];o.push(s)}g[s].push(x[1])});h+='<h5>'+p[1]+'</h5>';
+   o.forEach(function(s){h+='<p class="dif-sec">'+esc(s)+'</p><ul class="dif-'+p[0]+'">'+g[s].map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'})})}
+ if(!h)h='<p class="dif-nota">El normograma solo cambió el formato (tablas, enlaces o estilos); el texto y las notas del artículo siguen iguales.</p>';
+ return h}
+document.addEventListener('toggle',function(e){var d=e.target;if(!d.classList||!d.classList.contains('art-dif')||!d.open||d.getAttribute('data-ok'))return;
+ d.setAttribute('data-ok','1');var f=d.getAttribute('data-f'),c=d.querySelector('.dif');
+ (cache[f]=cache[f]||fetch('data/cambios/'+f+'.json').then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}))
+ .then(function(j){c.innerHTML=pinta(j[d.getAttribute('data-id')])})
+ .catch(function(){delete cache[f];d.removeAttribute('data-ok');c.innerHTML='<p class="dif-nota">No se pudo cargar el detalle. Cierre y vuelva a abrir para reintentar.</p>'})},true);
+})();"""
 
 def pagina(titulo, desc, cuerpo, prefijo, canonical, clase="", extra_head="", doc="et", meta=None, lateral=None):
     corte = E(meta["corte_normograma"]) if meta else ""
@@ -1568,9 +1623,14 @@ def main():
                 f"{DOCINFO[d]['nombre']} — encabezado | {MARCA}", f"Encabezado, considerandos y resumen de notas de vigencia de {DOCINFO[d]['con_articulo']}.")
 
     items = [bitacora_entrada(c, abierta=(n == 0)) for n, c in enumerate(cambios)]
+    if DETALLE:
+        (SITE / "data" / "cambios").mkdir(parents=True, exist_ok=True)
+        for k, v in DETALLE.items():
+            (SITE / "data" / "cambios" / f"{k}.json").write_text(json.dumps(v, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     nov = f"""<article class="articulo"><header class="art-cab"><p class="art-num">Bitácora</p><h1>Novedades</h1></header>
 <p class="bajada">Cada vez que el normograma DIAN publica una nueva versión del Estatuto, del Decreto 1625 o de la Resolución 227, o llegan conceptos y sentencias nuevos, el sitio se regenera y aquí queda el registro. Pulse <b>+</b> para ver el detalle de cada actualización.{TG_NOV}</p>
-{''.join(items) or '<p>Aún no se han detectado cambios desde la publicación inicial.</p>'}</article>"""
+{''.join(items) or '<p>Aún no se han detectado cambios desde la publicación inicial.</p>'}</article>
+<script>{BITACORA_JS}</script>"""
     (SITE / "novedades.html").write_text(pagina(f"Novedades | {MARCA}", "Registro de artículos del Estatuto Tributario, el DUR 1625 y la Resolución 227 modificados según el normograma DIAN.",
                                                 nov, "", BASE_URL + "novedades.html", meta=meta), encoding="utf-8")
 

@@ -369,12 +369,43 @@ details.desp[open]{box-shadow:inset 3px 0 0 var(--c)}
 .cambio[open]>summary .cambio-mas::after{transform:rotate(0)}
 .cambio[open]>summary{border-bottom:1px solid var(--linea)}
 .cambio-det{padding:6px 20px 18px}
-.cambio .seg{border-left:3px solid var(--c-et);padding:2px 0 2px 14px;margin:16px 0 0}
+.cambio .seg{border-left:3px solid var(--c-et);margin:12px 0 0;border-radius:0 10px 10px 0;background:color-mix(in srgb,var(--sup) 60%,transparent)}
 .cambio .seg-dur{border-color:var(--c-dur)}.cambio .seg-r227{border-color:var(--c-r227)}.cambio .seg-doc{border-color:var(--c-doc)}
 .cambio .seg-jur{border-color:var(--c-jurce)}.cambio .seg-ctcp{border-color:var(--c-ctcp)}
-.cambio .seg h3{font-family:var(--serif);font-size:17px;color:var(--titulo);margin:0 0 6px}
+.cambio .seg>summary{display:flex;align-items:center;gap:12px;padding:10px 12px 10px 14px;cursor:pointer;list-style:none;border-radius:0 10px 10px 0}
+.cambio .seg>summary::-webkit-details-marker,.art-dif>summary::-webkit-details-marker{display:none}
+.cambio .seg>summary:hover{background:var(--hover)}
+.cambio .seg>summary:focus-visible,.art-dif>summary:focus-visible{outline:2px solid var(--acento);outline-offset:-2px}
+.seg-tit{flex:1;min-width:0;font-family:var(--serif);font-size:17px;font-weight:600;color:var(--titulo)}
+.seg-cuenta{flex:none;font-size:13.5px;font-weight:600;color:var(--tinta);text-align:right}
+.seg-cuenta small{font-weight:400;color:var(--suave);font-size:12.5px}
+.mas{flex:none;position:relative;width:26px;height:26px;border-radius:50%;border:1px solid var(--linea-2);color:var(--acento-tinta)}
+.mas::before,.mas::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:2px;margin:-1px 0 0 -5px;background:currentColor;border-radius:1px;transition:transform .18s}
+.mas::after{transform:rotate(90deg)}
+details[open]>summary>.mas::after{transform:rotate(0)}
+.mas-peq{width:22px;height:22px}.mas-peq::before,.mas-peq::after{width:8px;margin-left:-4px}
+.cambio .seg-cuerpo{padding:0 14px 12px}
 .cambio .seg h4{font-size:13px;font-weight:600;color:var(--suave);margin:10px 0 4px}
-.cambio .seg h4 .cuenta{color:var(--tenue);font-weight:400}
+.cambio .seg-ayuda{font-weight:400;color:var(--tenue)}
+.art-dif>summary{display:flex;align-items:flex-start;gap:10px;list-style:none;cursor:pointer;border-radius:8px;margin:0 -6px;padding:2px 6px}
+.art-dif>summary:hover{background:var(--hover)}
+.art-dif .art-enc{flex:1;min-width:0}
+.art-dif .mas-peq{margin-top:2px}
+.dif-tipo{flex:none;margin-top:3px;font-size:11.5px;color:var(--suave);border:1px solid var(--linea-2);border-radius:999px;padding:1px 8px;white-space:nowrap}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.art-dif .dif{margin:8px 0 4px;padding:10px 14px;border:1px solid var(--linea);border-radius:10px;background:var(--fondo,transparent);font-size:14px;line-height:1.6}
+.dif h5{margin:6px 0 4px;font-size:13px;color:var(--titulo)}
+.dif .dif-nota{margin:0;color:var(--suave)}
+.dif .dif-texto{margin:0 0 6px;color:var(--tinta)}
+.dif del{background:rgba(200,60,60,.16);color:inherit;text-decoration:line-through;text-decoration-color:rgba(200,60,60,.8);border-radius:3px;padding:0 2px}
+.dif ins{background:rgba(40,150,80,.18);color:inherit;text-decoration:none;border-radius:3px;padding:0 2px}
+.dif .dif-corte{color:var(--tenue)}
+.dif .dif-ley{margin:0 0 8px;font-size:12px;color:var(--suave)}
+.dif .dif-sec{margin:8px 0 2px;font-size:12.5px;font-weight:600;color:var(--suave)}
+.dif ul{margin:0 0 4px;padding-left:18px}
+.dif ul li{border:0!important;padding:2px 0!important;font-size:13.5px}
+.dif .dif-agregadas li::marker{content:"+ ";color:#3C9A5F;font-weight:700}
+.dif .dif-retiradas li::marker{content:"− ";color:#C24A4A;font-weight:700}
 .cambio .seg-n{margin:0 0 6px;font-size:14px;color:var(--suave)}
 .cambio .lista-cambios{margin:0;padding-left:0;list-style:none}
 .cambio .lista-cambios li{padding:4px 0;line-height:1.45;font-size:14.5px}
@@ -384,7 +415,9 @@ details.desp[open]{box-shadow:inset 3px 0 0 var(--c)}
 .cambio .lista-cambios .tema{display:block;color:var(--tinta)}
 .cambio .lista-cambios .sintesis{display:block;margin-top:3px;font-size:13.5px;line-height:1.5;color:var(--suave)}
 .cambio .lista-cambios .sintesis i{font-style:normal;font-weight:600;color:var(--tinta)}
-@media (max-width:640px){.cambio>summary{padding:14px 14px;gap:10px}.cambio-res{font-size:17px}.cambio-det{padding:4px 14px 16px}}
+@media (max-width:640px){.cambio>summary{padding:14px 14px;gap:10px}.cambio-res{font-size:17px}.cambio-det{padding:4px 10px 14px}
+  .cambio .seg>summary{flex-wrap:wrap;gap:6px 10px}.seg-tit{flex-basis:calc(100% - 40px)}.seg-cuenta{text-align:left;order:3;flex-basis:100%}
+  .cambio .seg>summary .mas{order:2}.dif-tipo{display:none}}
 .notas-pie{border-top:1px solid var(--linea);margin-top:22px;padding-top:12px;font-size:14px}
 
 /* ================= insignias de fuente ================= */
