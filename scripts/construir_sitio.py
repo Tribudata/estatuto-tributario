@@ -22,7 +22,7 @@ import re
 import shutil
 import sys
 import unicodedata
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -175,17 +175,10 @@ def resolver(fr: str, prefijo: str, graf: set, doc_actual: str) -> str:
 
 
 # ------------------------------------------------------------------ plantilla
-FUENTES = (
-    '<link rel="preconnect" href="https://fonts.googleapis.com">'
-    '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-    '<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600'
-    '&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">'
-)
-LOGO = ('<svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="18" width="7" height="11" rx="1"/>'
-        '<rect x="12.5" y="11" width="7" height="18" rx="1"/><rect x="22" y="3" width="7" height="26" rx="1"/></svg>')
-FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' "
-           "fill='%230B1F3A'/%3E%3Crect x='5' y='18' width='6' height='9' fill='%23C9A227'/%3E%3Crect x='13' y='12' width='6' "
-           "height='15' fill='%23C9A227'/%3E%3Crect x='21' y='6' width='6' height='21' fill='%23C9A227'/%3E%3C/svg%3E")
+import diseno  # noqa: E402  (piezas visuales del diseño 2026)
+FUENTES = diseno.FUENTES
+LOGO = diseno.LOGO
+FAVICON = diseno.FAVICON
 # la presentación se muestra al entrar desde fuera del sitio; no al volver al inicio desde un artículo ni al llegar con ?q=
 # La presentación solo sale al entrar al sitio (pestaña nueva, desde otro sitio o un enlace externo) o al recargar;
 # nunca al navegar dentro del sitio, al volver con «Atrás» ni al abrir un enlace con búsqueda (?q=) o vista (?ver=).
@@ -196,26 +189,10 @@ INTRO_HEAD = ("<script>(function(){var d=document.documentElement,interno=false,
               "var ver=!/[?&](q|ver)=/.test(location.search)&&(tipo==='reload'||(tipo==='navigate'&&!interno)||(!visto&&tipo!=='back_forward'&&!interno));"
               "try{ss&&ss.setItem('etc_intro','1')}catch(e){}"
               "d.className+=ver?' con-intro':' sin-intro'})();</script>")
-INTRO = """<div id="intro" class="intro" role="dialog" aria-label="Presentación de Tribudata.co">
-  <div class="intro-in">
-    <svg class="intro-logo" viewBox="0 0 32 32" aria-hidden="true"><rect class="b1" x="3" y="18" width="7" height="11" rx="1"/><rect class="b2" x="12.5" y="11" width="7" height="18" rx="1"/><rect class="b3" x="22" y="3" width="7" height="26" rx="1"/></svg>
-    <p class="intro-marca">Tribudata.co</p>
-    <span class="intro-filete" aria-hidden="true"></span>
-    <p class="intro-lema">Analytics and Taxes</p>
-    <p class="intro-claim">Tecnología Tributaria a Tu Alcance</p>
-  </div>
-  <button type="button" class="intro-omitir">Omitir</button>
-</div>
-<script>(function(){var i=document.getElementById("intro");if(!i)return;
-if(document.documentElement.classList.contains("sin-intro")){i.remove();return}
-var hecho=false;function fin(){if(hecho)return;hecho=true;i.classList.add("intro-fin");setTimeout(function(){i.remove()},420)}
-i.addEventListener("click",fin);document.addEventListener("keydown",function(e){if(e.key==="Escape")fin()});
-setTimeout(function(){hecho=true;i.remove()},4050)})();</script>"""
 # tema claro/oscuro: se fija antes de pintar (sin parpadeo); por omisión sigue la preferencia del sistema
-TEMA_HEAD = ('<meta name="color-scheme" content="light dark">'
-             '<script>(function(){var t;try{t=JSON.parse(localStorage.getItem("etc_tema"))}catch(e){}'
-             'if(t!=="oscuro"&&t!=="claro")t="oscuro";'
-             'document.documentElement.setAttribute("data-tema",t)})();</script>')
+TEMA_HEAD = diseno.TEMA_HEAD
+INTRO = ""            # se arma en main() con las cifras de la corrida
+NOV = {}              # última actualización de la bitácora (fecha y número de novedades) para el menú
 BTN_TEMA = ('<button type="button" class="btn-tema" aria-label="Cambiar entre modo claro y oscuro" title="Modo claro / oscuro">'
             '<svg class="i-luna" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>'
             '<svg class="i-sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>'
@@ -797,6 +774,12 @@ MTC_PIE = ("<p><b>Marco Técnico Contable:</b> Ley 1314 de 2009 y Decreto 2420 d
            "del Consejo Técnico de la Contaduría Pública (ctcp.gov.co). Vigencias revisadas contra la normatividad vigente de MinCIT.</p>\n    ")
 
 
+FUENTE_PIE = ("<p><b>Fuente:</b> Compilación Jurídica de la DIAN — Normograma: "
+              + " · ".join(f'<a href="{BASE_DOCS}{v["archivo"]}.htm" target="_blank" rel="noopener">{E(v["nombre"])}</a>' for v in DOCINFO.values())
+              + " (texto, notas de vigencia, concordancias, doctrina y jurisprudencia). Jurisprudencia: relatorías del Consejo de Estado "
+              "(SAMAI · Mi Relatoría y relatoría tradicional), Sección Cuarta.</p>")
+
+
 def pagina(titulo, desc, cuerpo, prefijo, canonical, clase="", extra_head="", doc="et", meta=None, lateral=None):
     corte = E(meta["corte_normograma"]) if meta else ""
     if lateral:     # índice propio de la página (p. ej. la política de datos): títulos enlazados, sin el árbol ni la búsqueda del Estatuto
@@ -827,7 +810,7 @@ def pagina(titulo, desc, cuerpo, prefijo, canonical, clase="", extra_head="", do
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{E(canonical)}">
-{FUENTES}
+{FUENTES.format(p=prefijo)}
 <link rel="icon" href="{FAVICON}">
 {TEMA_HEAD}
 <link rel="stylesheet" href="{prefijo}assets/estilos.css">
@@ -840,12 +823,13 @@ def pagina(titulo, desc, cuerpo, prefijo, canonical, clase="", extra_head="", do
 <header class="barra">
   <div class="barra-in">
     <button class="btn-menu" aria-label="Abrir índice" aria-controls="lateral" aria-expanded="false"><span></span><span></span><span></span></button>
-    <a class="marca" href="{prefijo}index.html">{LOGO}<span class="marca-txt"><b>{MARCA}</b><small class="lema">Analytics and Taxes</small><small class="claim">Tecnología Tributaria a Tu Alcance</small></span></a>
+    <a class="marca" href="{prefijo}index.html">{LOGO}<span class="marca-txt"><b>{MARCA}</b><small class="lema">Analytics and Taxes</small></span></a>
+    {diseno.menu(prefijo, NOV)}
     <form class="buscador-barra" action="{prefijo}index.html" method="get" role="search" autocomplete="off">
-      <input type="search" name="q" placeholder="Buscar en ET, DUR, Res. 227, doctrina DIAN, Consejo de Estado y CTCP…" aria-label="Buscar en el Estatuto Tributario, el Decreto 1625 y la Resolución 227" aria-autocomplete="list">
+      <input type="search" name="q" placeholder="Buscar artículo, concepto o tema" aria-label="Buscar en el Estatuto Tributario, el Decreto 1625, la Resolución 227, la doctrina DIAN, el Consejo de Estado y el CTCP" aria-autocomplete="list">
     </form>
-    {BTN_TEMA}{'<span class="cuenta-barra"></span>' if CUENTA_ACTIVA else ''}
-    <a class="btn-inicio" href="{prefijo}index.html" title="Volver al inicio">{CASA}<span>Inicio</span></a>
+    <div class="barra-acc">{BTN_TEMA}{'<span class="cuenta-barra"></span>' if CUENTA_ACTIVA else ''}
+    <a class="btn-inicio" href="{prefijo}index.html" title="Volver al inicio">{CASA}<span>Inicio</span></a></div>
   </div>
 </header>
 <div class="marco">
@@ -854,16 +838,8 @@ def pagina(titulo, desc, cuerpo, prefijo, canonical, clase="", extra_head="", do
 {cuerpo}
   </main>
 </div>
-<footer class="pie">
-  <div class="pie-in">
-    {MTC_PIE if clase == "pag-mtc" else ""}<p><b>Fuente:</b> Compilación Jurídica de la DIAN — Normograma:
-    {" · ".join(f'<a href="{BASE_DOCS}{v["archivo"]}.htm" target="_blank" rel="noopener">{E(v["nombre"])}</a>' for v in DOCINFO.values())}
-    (texto, notas de vigencia, concordancias, doctrina y jurisprudencia).
-    Última actualización de la fuente: {corte}. Jurisprudencia: relatorías del Consejo de Estado (SAMAI · Mi Relatoría y relatoría tradicional), Sección Cuarta.</p>
-    <p>Herramienta de consulta. No sustituye las ediciones oficiales publicadas en el Diario Oficial. · <a href="{prefijo}novedades.html">Novedades</a> · <a href="{prefijo}preliminar.html">Advertencias</a>{f' · <a href="{prefijo}privacidad.html">Tratamiento de datos personales</a>' if CUENTA_ACTIVA else ''}</p>
-    <p class="pie-marca">{MARCA} · Asesoría Tributaria y Analítica de Datos</p>
-  </div>
-</footer>
+{diseno.pie(prefijo, meta["corte_normograma"] if meta else "", TG_URL, CUENTA_ACTIVA, (MTC_PIE if clase == "pag-mtc" else "") + FUENTE_PIE)}
+{diseno.NOV_JS}
 <script>window.ETC_DOCS={DOCS_JS};</script>
 <script src="{prefijo}assets/app.js" defer></script>{f'<script>window.ETC_CUENTA_CFG={CUENTA_JS};</script><script src="{prefijo}assets/cuenta.js" defer></script>' if CUENTA_ACTIVA else ''}
 </body>
@@ -1370,6 +1346,49 @@ def modificaciones(a):
     return len(normas), (max(normas.values()) if normas else 0)
 
 
+def ultima_reforma(a) -> str:
+    """Norma más reciente que modificó el artículo según sus notas de vigencia: 'Ley 2277 de 2022'."""
+    cab = a["texto"][:400]
+    m0 = re.search(r"<Art[íi]culo adicionado por[^>]*?(\d+[A-Z]?) de (\d{4})", cab)
+    origen = (m0.group(1), m0.group(2)) if m0 else None
+    mejor = None
+    for b in a["bloques"]:
+        if b["tipo"] == "seccion" and b["etiqueta"].lower().startswith("notas de vigencia"):
+            t = re.sub(r"<[^>]+>", " ", H.unescape(b["html"]))
+            for m in RE_MOD.finditer(t):
+                if origen and (m.group(3), m.group(4)) == origen:
+                    continue
+                k = (int(m.group(4)), int(re.sub(r"\D", "", m.group(3)) or 0))
+                if mejor is None or k > mejor[0]:
+                    tipo = re.sub(r"\s+", " ", m.group(2)).strip()
+                    tipo = tipo[:1].upper() + tipo[1:].lower()
+                    mejor = (k, f"{tipo} {m.group(3)} de {m.group(4)}")
+    return mejor[1] if mejor else ""
+
+
+# sellos curados (hechos históricos que el normograma registra en notas, no en la estructura del artículo)
+SELLOS_EXTRA = {"240": [("der", "D. Leg. 1474/2025 · inexequible C-079-26",
+                         "Decreto Legislativo 1474 de 2025, art. 6 (15 puntos adicionales al sector financiero en 2026): "
+                         "suspendido por el Auto A-084-26 y declarado inexequible por la Sentencia C-079-26")]}
+
+
+def sellos(a, doc) -> str:
+    """Sellos de vigencia del artículo: vigente o derogado y la última norma que lo modificó."""
+    if a.get("anexo"):
+        return ""
+    if a["derogado"]:
+        h = '<span class="sello sello-der">Derogado</span>'
+    else:
+        h = '<span class="sello sello-vig">Vigente</span>'
+        ult = ultima_reforma(a)
+        if ult:
+            h += f'<span class="sello sello-mod">Modificado · {E(ult)}</span>'
+    if doc == "et":
+        for c, t, tit in SELLOS_EXTRA.get(a["numero"], []):
+            h += f'<span class="sello sello-{c}" title="{E(tit)}">{E(t)}</span>'
+    return f'<p class="sellos">{h}</p>'
+
+
 def estado_norma(a, nmod, anio) -> str:
     if a["derogado"]:
         return "Derogado"
@@ -1445,6 +1464,13 @@ def main():
     cargar_ctcp()
     meta = DOCS["et"]["meta"]
     cambios = cambios_visibles(json.loads(CAMBIOS.read_text(encoding="utf-8")) if CAMBIOS.exists() else [])
+    global INTRO
+    if cambios:     # número de novedades de la última actualización (el menú lo muestra si fue hoy)
+        x = dict(IDS_BITACORA.get(cambios[0].get("fecha", ""), {}), **cambios[0])
+        NOV.update(fecha=x.get("fecha", ""), n=len(x.get("nuevos", [])) + len(x.get("modificados", [])) + len(x.get("eliminados", []))
+                   + sum(int(x.get(k) or 0) for k in ("doctrina_nuevos", "jurisprudencia_nuevas", "ctcp_nuevos")))
+    INTRO = diseno.intro(f"{miles(len(DOCS['et']['articulos']))} artículos · {miles(len(CONC))} conceptos DIAN · "
+                         f"{miles(len(JUR))} sentencias · {miles(len(CTCP))} conceptos del CTCP")
 
     if SITE.exists():
         for hijo in SITE.iterdir():
@@ -1465,6 +1491,9 @@ def main():
     for f in ("estilos.css", "app.js", "cuenta.js", "supabase.js", "mtc.js"):
         if (PLANTILLAS / f).exists():
             shutil.copy(PLANTILLAS / f, SITE / "assets" / f)
+    for sub in ("fonts", "fuentes"):     # tipografías propias y logos de las fuentes oficiales
+        if (PLANTILLAS / sub).exists():
+            shutil.copytree(PLANTILLAS / sub, SITE / "assets" / sub, dirs_exist_ok=True)
     paginas_cuenta()
 
     # ---- páginas de artículos (todas las normas)
@@ -1504,7 +1533,9 @@ def main():
   <header class="art-cab">
     <p class="art-num"><span class="badge badge-{doc}">{E(info['corto'])}</span> {E(a['numero'] if a.get('anexo') else 'Artículo ' + a['numero'])} {estado}</p>
     <h1{' class="h1-largo"' if len(a['epigrafe']) > 95 else ''}>{titulo_bonito(oracion(a['epigrafe']).rstrip('.'))}</h1>
+    {sellos(a, doc)}
   </header>
+  {diseno.panel_recorrido_240() if doc == "et" and a["numero"] == "240" else ""}
   {panel_cifras(a, "../")}
   {barra_herramientas(tipos, url_dian)}
   {conc}
@@ -1648,18 +1679,6 @@ def main():
     # ---- portada
     n_rel = sum(len(l) for k, v in REL.items() if doc_de(k) == "et" for l in v.values()) + \
         sum(len(l) for k, v in REL.items() if doc_de(k) != "et" for o, l in v.items() if o != "et") // 2
-    ult = cambios[0] if cambios else None
-    aviso = (f'<a class="aviso-nov" href="novedades.html"><span class="aviso-ico" aria-hidden="true"></span>'
-             f'<span class="aviso-txt"><span class="aviso-eti">Novedades del {E(fecha_bitacora(ult["fecha"]).split(" · ")[0])}</span>'
-             f'<span class="aviso-res">{E(frase_bitacora(ult)[:1].upper() + frase_bitacora(ult)[1:])}</span></span>'
-             f'<span class="aviso-ir">Ver novedades <span aria-hidden="true">›</span></span></a>') if ult else ""
-    tg = TG_URL
-    if tg:
-        aviso += (f'<a class="btn-telegram" href="{E(tg)}" target="_blank" rel="noopener">'
-                  f'<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" '
-                  f'stroke-linecap="round" stroke-linejoin="round" d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>'
-                  f'<span>Únete y Mantente Actualizado</span><small>Canal de Telegram</small></a>')
-    aviso = f'<div class="avisos-portada">{aviso}</div>' if aviso else ""
     radios = "".join(f'<label><input type="radio" name="fuente" value="{d}"> {E(DOCINFO[d]["corto"] if d != "et" else "Estatuto")}</label>' for d in DOCINFO)
     if CONC:
         radios += '<label><input type="radio" name="fuente" value="doc"> Doctrina DIAN</label>'
@@ -1707,13 +1726,9 @@ def main():
         except Exception as e:  # noqa: BLE001 - el marco técnico nunca debe impedir publicar el Estatuto
             print(f"MTC: no se pudo preparar ({e})")
     seccion_mtc = MTC.seccion_portada() if MTC else ""
-    portada = f"""<script>window.ETC_DESTACADOS={json.dumps(destacados, ensure_ascii=False)};</script>
-<section class="heroe">
-  <h1>Estatuto Tributario</h1>
-  <p class="bajada">El Estatuto Tributario, el Decreto Único Reglamentario 1625 de 2016 y la Resolución DIAN 227 de 2025, enlazados artículo por artículo y con la doctrina DIAN que los interpreta, las sentencias de la Sección Cuarta del Consejo de Estado que los aplican{" y los conceptos del Consejo Técnico de la Contaduría Pública que los citan" if CTCP else ""}. Cada artículo trae sus notas de vigencia, concordancias y jurisprudencia.</p>
-  <form id="form-busqueda" class="busqueda-grande" role="search" onsubmit="return false" autocomplete="off">
+    buscador = f"""<form id="form-busqueda" class="busqueda-grande" role="search" onsubmit="return false" autocomplete="off">
     <div class="caja-busqueda">
-      <input id="q" type="search" placeholder="Artículo, concepto o tema… ej. 240 · 1.2.1.5.3.4 · formato 1001 · concepto 18702 · beneficio de auditoría" autocomplete="off" aria-label="Buscar en el Estatuto Tributario, el Decreto 1625 y la Resolución 227" aria-autocomplete="list" aria-controls="sugerencias-q">
+      <input id="q" type="search" placeholder="Artículo, concepto o tema: 240, beneficio de auditoría, concepto 18702…" autocomplete="off" aria-label="Buscar en el Estatuto Tributario, el Decreto 1625 y la Resolución 227" aria-autocomplete="list" aria-controls="sugerencias-q">
     </div>
     <nav class="atajos" aria-label="Accesos rápidos">{atajos}</nav>
     <div class="opciones-busqueda">
@@ -1723,17 +1738,64 @@ def main():
       <label class="chk"><input type="checkbox" id="en-anotaciones"> Incluir notas, concordancias, doctrina y jurisprudencia</label>
       <label class="chk"><input type="checkbox" id="sin-derogados"> Excluir derogados</label>
     </div>
-  </form>
-  <ul class="cifras">{cifras}<li><b>{miles(n_rel)}</b><span>concordancias entre normas</span></li>{f'<li><b>{miles(len(CONC))}</b><span>conceptos y oficios DIAN</span></li>' if CONC else ''}{f'<li><b>{miles(len(JUR))}</b><span>sentencias del Consejo de Estado</span></li>' if JUR else ''}{f'<li><b>{miles(len(CTCP))}</b><span>conceptos del CTCP</span></li>' if CTCP else ''}</ul>
-  <p class="corte">Texto sincronizado con el normograma de la DIAN · corte del {E(meta['corte_normograma'].split(' (')[0])}</p>
-  {aviso}
-</section>
-<section id="resultados" class="resultados" hidden aria-live="polite"></section>
-<section id="indice-portada" class="indice-portada">
-  <div class="pestanas" role="tablist">{pestanas}</div>
-  {indices}
-</section>
-{seccion_mtc}"""
+  </form>"""
+    # ---- cifras de la portada: se recalculan en cada corrida con los datos sincronizados
+    r227 = diseno.res227_partes(DOCS["r227"]["articulos"])
+    dur_arts = sum(1 for a in DOCS["dur"]["articulos"] if not a.get("anexo"))
+    dur_anx = len(DOCS["dur"]["articulos"]) - dur_arts
+    n_mtc = 0
+    for f in (RAIZ / "data" / "mtc" / "conceptos").glob("*.json") if (RAIZ / "data" / "mtc" / "conceptos").exists() else []:
+        try:
+            n_mtc += len(json.loads(f.read_text(encoding="utf-8")))
+        except Exception:  # noqa: BLE001
+            pass
+    def plural(n, uno, varios):
+        return f"{miles(n)} {uno if n == 1 else varios}"
+    cifras_p = [
+        (len(DOCS["et"]["articulos"]), "artículos del Estatuto Tributario", ""),
+        (dur_arts, "artículos del DUR 1625 de 2016", f"y {plural(dur_anx, 'anexo', 'anexos')}" if dur_anx else ""),
+        (r227["articulos"], "artículos de la Resolución 227 de 2025",
+         " · ".join(x for x in ((f"{miles(r227['original'])} del texto original y {miles(r227['adicionados'])} adicionados" if r227["adicionados"] else ""),
+                                plural(r227["anexos"], "anexo", "anexos") if r227["anexos"] else "") if x)),
+        (n_rel, "concordancias entre normas", ""),
+        (len(CONC), "conceptos y oficios de la DIAN", ""),
+        (len(JUR), "sentencias del Consejo de Estado", ""),
+        (len(CTCP), "conceptos del CTCP concordados con el Estatuto", ""),
+        (n_mtc, "conceptos y orientaciones del CTCP en el Marco Técnico Contable", ""),
+    ]
+    # ---- artículo de muestra (240): hoja del códice y vista de la aplicación con sus datos reales
+    a240 = por_num.get("240") or DOCS["et"]["articulos"][0]
+    aid = a240["id"]
+    lista_et = DOCS["et"]["articulos"]
+    k240 = next(i for i, x in enumerate(lista_et) if x["id"] == aid)
+    vecinos = [(x["numero"], oracion(sin_notas(x["epigrafe"])).rstrip(".")[:34], ruta(x["id"])) for x in lista_et[max(0, k240 - 1):k240 + 6]]
+    texto240 = sin_notas(re.sub(r"^ART[ÍI]CULO\s+[\w-]+\.\s*[^.]*\.\s*", "", a240["texto"].split("\n")[0]))
+    def top_doc(ids, n):
+        ids = sorted(ids, key=lambda c: (CONC[c].get("anio", 0), c), reverse=True)[:n]
+        return [(CONC[c].get("rotulo", c), tema_limpio(CONC[c].get("tema", ""))[:90]) for c in ids]
+    def top_ctcp(ids, n):
+        ids = sorted(ids, key=lambda t: CTCP[t].get("fecha", ""), reverse=True)[:n]
+        return [(rotulo_ctcp(CTCP[t]), oracion(CTCP[t].get("tema", ""))[:90]) for t in ids]
+    nmod240, _anio240 = modificaciones(a240)
+    ctx = {
+        "destacados": json.dumps(destacados, ensure_ascii=False), "buscador": buscador,
+        "actualizado": re.sub(r" de \d{4} · ", ", ", fecha_bitacora(datetime.now(timezone.utc).astimezone(timezone(timedelta(hours=-5))).strftime("%Y-%m-%d %H:%M"))),
+        "corte": meta["corte_normograma"].split(" (")[0],
+        "art": {"numero": a240["numero"], "epigrafe": oracion(sin_notas(a240["epigrafe"])).rstrip("."), "inciso": texto240,
+                "sellos": sellos(a240, "et"), "ruta": ruta(aid), "ubic": "Libro I · Tarifas", "capitulo": "Cap. IX · Tarifas", "nmod": nmod240},
+        "cuentas": [(len(REL.get(aid, {}).get("dur", [])), "artículos del DUR 1625", ""), (len(DOCT.get(aid, [])), "conceptos y oficios DIAN", ""),
+                    (len(JURA.get(aid, [])), "sentencias del Consejo de Estado", ""), (len(CTCPA.get(aid, [])), "conceptos del CTCP", "")],
+        "vecinos": vecinos,
+        "rail": [("Doctrina DIAN", len(DOCT.get(aid, [])), top_doc(DOCT.get(aid, []), 2)),
+                 ("DUR 1625 de 2016", len(REL.get(aid, {}).get("dur", [])), []),
+                 ("Consejo de Estado", len(JURA.get(aid, [])), []),
+                 ("Conceptos del CTCP", len(CTCPA.get(aid, [])), top_ctcp(CTCPA.get(aid, []), 1))],
+        "cifras": cifras_p, "n_doc": len(CONC), "n_jur": len(JUR),
+        "bitacora": [(fecha_bitacora(c.get("fecha", "")), (lambda f: f[:1].upper() + f[1:])(frase_bitacora(c)),
+                      __import__("diferencias").slug_fecha(c.get("fecha", "0000-00-00 00:00"))) for c in cambios[:3]],
+        "cuenta": CUENTA_ACTIVA, "tg": TG_URL, "pestanas": pestanas, "indices": indices, "mtc": seccion_mtc,
+    }
+    portada = diseno.portada(ctx)
     (SITE / "index.html").write_text(pagina(
         f"Estatuto Tributario concordado con el DUR 1625 y la Resolución DIAN 227 | {MARCA}",
         "Estatuto Tributario de Colombia, Decreto 1625 de 2016 y Resolución Única DIAN 227 de 2025 concordados: texto vigente, notas de vigencia, concordancias, doctrina DIAN y jurisprudencia, con búsqueda en vivo y actualización automática desde el normograma DIAN.",
@@ -1776,8 +1838,15 @@ def main():
         for k, v in DETALLE.items():
             (SITE / "data" / "cambios" / f"{k}.json").write_text(json.dumps(detalle_enlazado(v), ensure_ascii=False, separators=(",", ":")),
                                                                encoding="utf-8")
-    nov = f"""<article class="articulo"><header class="art-cab"><p class="art-num">Bitácora</p><h1>Novedades</h1></header>
-<p class="bajada">Cada vez que el normograma DIAN publica una nueva versión del Estatuto, del Decreto 1625 o de la Resolución 227, o llegan conceptos y sentencias nuevos, el sitio se regenera y aquí queda el registro. Pulse <b>+</b> para ver el detalle de cada actualización.{TG_NOV}</p>
+    suscr = ""
+    if CUENTA_ACTIVA or TG_URL:
+        suscr = ('<aside class="suscr"><p class="suscr-t">Sabrá qué cambió antes que nadie</p><p>Un correo al día como máximo, solo cuando hay cambios.</p>'
+                 + ('<button type="button" class="btn btn-prim" data-abrir-cuenta>Recibir las novedades por correo</button>' if CUENTA_ACTIVA else '')
+                 + (f'<a class="btn btn-tg" href="{E(TG_URL)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>Unirme al canal de Telegram</a>' if TG_URL else '')
+                 + '</aside>')
+    nov = f"""<article class="articulo bitacora"><div class="bit-cab"><header class="art-cab"><p class="art-num">Al día, todos los días</p><h1>Bitácora de novedades</h1>
+<p class="bajada">Cada vez que el normograma DIAN publica una nueva versión del Estatuto, del Decreto 1625 o de la Resolución 227, o llegan conceptos y sentencias nuevos, el sitio se regenera y aquí queda el registro, con enlace a cada fuente. Pulse <b>+</b> para ver el detalle de cada actualización.{TG_NOV}</p>
+<p class="fecha-act"><span class="punto" aria-hidden="true"></span>Sincronización dos veces al día: 6:23 a. m. y 6:23 p. m.</p></header>{suscr}</div>
 {''.join(items) or '<p>Aún no se han detectado cambios desde la publicación inicial.</p>'}</article>
 <script>{BITACORA_JS}</script>"""
     (SITE / "novedades.html").write_text(pagina(f"Novedades | {MARCA}", "Registro de artículos del Estatuto Tributario, el DUR 1625 y la Resolución 227 modificados según el normograma DIAN.",
