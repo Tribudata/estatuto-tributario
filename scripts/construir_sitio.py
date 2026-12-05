@@ -32,7 +32,7 @@ from documentos import DOCUMENTOS, doc_de_id  # noqa: E402
 
 CAMBIOS = RAIZ / "data" / "cambios.json"
 PLANTILLAS = RAIZ / "plantillas"
-BASE_GRAF = "https://normograma.dian.gov.co/dian/compilacion/graficas/"
+BASE_GRAF = "https://normograma.dian.gov.co/dian/compilacion/docs/graficas/"  # las gráficas están junto a los documentos (docs/)
 BASE_DOCS = "https://normograma.dian.gov.co/dian/compilacion/docs/"
 MARCA = "Tribudata.co"
 

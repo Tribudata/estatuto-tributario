@@ -1339,5 +1339,18 @@
 
   var inicial = params.get("q");
   if (inicial) { q.value = inicial; mostrarTodos(inicial); }
-  else if ("requestIdleCallback" in window) requestIdleCallback(function () { cargarIndice(); });
+  else {
+    // precarga del índice de búsqueda (≈18 MB): espera a que termine la presentación para que la animación vaya fluida
+    var precargar = function () {
+      if ("requestIdleCallback" in window) requestIdleCallback(function () { cargarIndice(); }, { timeout: 4000 });
+      else setTimeout(cargarIndice, 1500);
+    };
+    var intro = document.getElementById("intro");
+    if (intro && intro.parentNode && window.MutationObserver) {
+      var mo = new MutationObserver(function () {
+        if (!document.getElementById("intro")) { mo.disconnect(); setTimeout(precargar, 300); }
+      });
+      mo.observe(intro.parentNode, { childList: true });
+    } else precargar();
+  }
 })();

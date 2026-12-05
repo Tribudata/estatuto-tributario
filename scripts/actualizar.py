@@ -252,7 +252,7 @@ def main():
             destino = GRAFICAS / nombre
             if not destino.exists():
                 try:
-                    destino.write_bytes(get(SITIO + "graficas/" + nombre, intentos=2).content)
+                    destino.write_bytes(get(SITIO + "docs/graficas/" + nombre, intentos=2).content)
                 except SystemExit as e:
                     print(f"  aviso: {e}")
     salida_gh("cambios", "true" if hubo else "false")
