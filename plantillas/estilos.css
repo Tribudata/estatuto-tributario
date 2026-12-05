@@ -1343,3 +1343,8 @@ body{overflow-x:clip}
   .cifras-portada .cifras li{padding-right:14px}
 }
 @media (max-width:720px){.panel-recorrido-graf{overflow-x:auto;padding-left:14px;padding-right:14px}.panel-recorrido-graf svg{min-width:620px}}
+/* regreso al sitio principal tribudata.co */
+.volver-td{display:inline-flex;align-items:center;gap:4px;height:38px;padding:0 10px 0 6px;border-radius:9px;font-size:13.5px;color:var(--suave);text-decoration:none;white-space:nowrap}
+.volver-td:hover{background:var(--hover);color:var(--titulo)}
+.volver-td svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:720px){.volver-td{display:none}}

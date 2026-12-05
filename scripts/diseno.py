@@ -119,6 +119,12 @@ NOV_JS = ("<script>(function(){var a=document.querySelector('.nav-nov[data-fecha
           "e.preventDefault();if(window.ETC_CUENTA)window.ETC_CUENTA.abrir()});</script>")
 
 
+SITIO_PRINCIPAL = "https://www.tribudata.co/"
+# enlace de regreso al sitio principal (misma pestaña; _top por si la página quedara dentro de un marco)
+VOLVER = (f'<a class="volver-td" href="{SITIO_PRINCIPAL}" target="_top" title="Volver al sitio principal de Tribudata.co">'
+          '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>tribudata.co</a>')
+
+
 def pie(prefijo: str, corte: str, tg_url: str, cuenta: bool, extra: str = "") -> str:
     tg = f'<a href="{E(tg_url)}" target="_blank" rel="noopener">Canal de Telegram</a>' if tg_url else ""
     return f"""<footer class="pie">
@@ -130,7 +136,7 @@ def pie(prefijo: str, corte: str, tg_url: str, cuenta: bool, extra: str = "") ->
     </div>
     <nav class="pie-col" aria-label="Normas"><b>Normas</b><a href="{prefijo}index.html#et">Estatuto Tributario</a><a href="{prefijo}index.html#dur">DUR 1625 de 2016</a><a href="{prefijo}index.html#r227">Resolución 227 de 2025</a><a href="{prefijo}mtc/index.html">Marco Técnico Contable</a></nav>
     <nav class="pie-col" aria-label="Novedades"><b>Novedades</b><a href="{prefijo}novedades.html">Bitácora de novedades</a>{'<a href="#" data-abrir-cuenta>Boletín por correo</a>' if cuenta else ''}{tg}</nav>
-    <nav class="pie-col" aria-label="Tribudata.co"><b>Tribudata.co</b><a href="{prefijo}preliminar.html">Advertencias</a>{f'<a href="{prefijo}privacidad.html">Tratamiento de datos personales</a>' if cuenta else ''}<span>Asesoría Tributaria y Analítica de Datos</span></nav>
+    <nav class="pie-col" aria-label="Tribudata.co"><b>Tribudata.co</b><a href="{SITIO_PRINCIPAL}" target="_top">Sitio principal · tribudata.co</a><a href="{prefijo}preliminar.html">Advertencias</a>{f'<a href="{prefijo}privacidad.html">Tratamiento de datos personales</a>' if cuenta else ''}<span>Asesoría Tributaria y Analítica de Datos</span></nav>
   </div>
   <div class="pie-fuentes">{extra}</div>
 </footer>"""

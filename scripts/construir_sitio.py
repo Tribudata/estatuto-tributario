@@ -828,7 +828,7 @@ def pagina(titulo, desc, cuerpo, prefijo, canonical, clase="", extra_head="", do
     <form class="buscador-barra" action="{prefijo}index.html" method="get" role="search" autocomplete="off">
       <input type="search" name="q" placeholder="Buscar artículo, concepto o tema" aria-label="Buscar en el Estatuto Tributario, el Decreto 1625, la Resolución 227, la doctrina DIAN, el Consejo de Estado y el CTCP" aria-autocomplete="list">
     </form>
-    <div class="barra-acc">{BTN_TEMA}{'<span class="cuenta-barra"></span>' if CUENTA_ACTIVA else ''}
+    <div class="barra-acc">{diseno.VOLVER}{BTN_TEMA}{'<span class="cuenta-barra"></span>' if CUENTA_ACTIVA else ''}
     <a class="btn-inicio" href="{prefijo}index.html" title="Volver al inicio">{CASA}<span>Inicio</span></a></div>
   </div>
 </header>
