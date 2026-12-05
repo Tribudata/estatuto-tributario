@@ -17,13 +17,13 @@
   --oro:#B08A45; --oro-2:#C9A45C; --oro-claro:#F4ECDD; --oro-tinta:#8A6A2E; --cima:#C9A45C;
   --acento:#1D57A0; --acento-tinta:#1D57A0; --acento-fondo:#E6EDF6; --anillo:rgba(29,87,160,.18);
   --logo:#1D57A0; --claim:#8A6A2E; --sobre-acento:#FFFFFF;
-  --fondo:#F4F5F1; --papel:#F4F5F1;
-  --sup:#FFFFFF; --sup-2:#FAFAF8; --hover:#EEF0EA; --activo:#E6EDF6;
+  --fondo:#FFFFFF; --papel:#FFFFFF;
+  --sup:#FFFFFF; --sup-2:#F7F8FA; --hover:#F1F3F6; --activo:#E6EDF6;
   --tinta:#0F1B2C; --suave:#475266; --tenue:#7C8596;
-  --linea:#DCDFD8; --linea-2:#C9CEC6;
+  --linea:#E3E7EC; --linea-2:#D0D6DE;
   --titulo:#0F1B2C; --enlace:#1D57A0; --enlace-hover:#14406F;
-  --barra-fondo:rgba(244,245,241,.92); --barra-tinta:#0F1B2C; --barra-linea:#DCDFD8;
-  --barra-campo:#FFFFFF; --barra-campo-borde:#C9CEC6; --barra-campo-foco:#FFFFFF;
+  --barra-fondo:rgba(255,255,255,.94); --barra-tinta:#0F1B2C; --barra-linea:#E3E7EC;
+  --barra-campo:#FFFFFF; --barra-campo-borde:#D0D6DE; --barra-campo-foco:#FFFFFF;
   --btn:#0F1B2C; --btn-hover:#16294A; --btn-tinta:#FFFFFF;
   --c-et:#0F1B2C; --c-dur:#1D6FA3; --c-r227:#6B3FA0; --c-doc:#9A5B13; --c-jurce:#8E2C3C; --c-ctcp:#2E7D32;
   --badge-tinta:#FFFFFF;
@@ -1156,7 +1156,7 @@ svg.graf .val-d{fill:var(--der)}
 .fuentes-of a:hover .lg,.fuentes-of a:focus-visible .lg{filter:none;opacity:1;transform:translateY(-2px)}
 .fuentes-of a:hover .cap{color:var(--titulo)}
 [data-tema="oscuro"] .fuentes-of .lg{filter:grayscale(1) invert(1) contrast(.85);opacity:.6}
-[data-tema="oscuro"] .fuentes-of a:hover .lg,[data-tema="oscuro"] .fuentes-of a:focus-visible .lg{filter:none;opacity:1;background:#F4F5F1}
+[data-tema="oscuro"] .fuentes-of a:hover .lg,[data-tema="oscuro"] .fuentes-of a:focus-visible .lg{filter:none;opacity:1;background:#FFFFFF}
 @media (prefers-reduced-motion:reduce){.fuentes-of .lg{transition:none}.fuentes-of a:hover .lg{transform:none}}
 
 /* secciones de la portada */
