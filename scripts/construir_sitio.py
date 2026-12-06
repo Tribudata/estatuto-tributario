@@ -421,7 +421,7 @@ Los datos guardados en el navegador del titular se eliminan al cerrar sesión o 
     S.append(("naturaleza", "Naturaleza del servicio", f"""
 <p>El Estatuto Tributario de {MARCA} es una herramienta de consulta. Sus textos, concordancias y enlaces a doctrina y jurisprudencia tienen
 carácter informativo: no sustituyen las ediciones oficiales publicadas en el Diario Oficial ni constituyen asesoría tributaria, contable o
-jurídica. Vea las <a href="preliminar.html">advertencias</a> de la herramienta.</p>"""))
+jurídica. Vea la <a href="preliminar.html">advertencia</a> de la herramienta.</p>"""))
     S.append(("rnbd", "Registro Nacional de Bases de Datos", f"""
 <p>{resp} inscribirá esta base de datos en el Registro Nacional de Bases de Datos de la Superintendencia de Industria y Comercio cuando la ley
 le imponga esa obligación, y la mantendrá actualizada.</p>"""))
@@ -510,6 +510,50 @@ def pagina_terminos():
         pagina(f"Términos de uso — {MARCA}", f"Términos de uso y derechos de autor del Estatuto Tributario concordado de {MARCA}",
                cuerpo, "", BASE_URL + "terminos.html", clase="pag-politica", meta=DOCS["et"]["meta"],
                lateral=("Términos de uso", indice)), encoding="utf-8")
+
+
+def advertencia_secciones() -> list:
+    """Secciones de la advertencia de la herramienta (preliminar.html): lista de (ancla, título, html)."""
+    return [
+        ("consulta", "Es una herramienta de consulta",
+         f"<p>El Estatuto Tributario concordado de {MARCA} reúne el Estatuto Tributario, el Decreto Único Reglamentario 1625 de 2016, "
+         "la Resolución DIAN 227 de 2025 y el Marco Técnico Contable, y los relaciona con la doctrina de la DIAN, la jurisprudencia del "
+         "Consejo de Estado y los conceptos del Consejo Técnico de la Contaduría Pública. Su propósito es informativo: facilitar la lectura "
+         "y la búsqueda de las normas y de lo que se ha dicho sobre ellas.</p>"),
+        ("oficial", "No sustituye las ediciones oficiales",
+         "<p>El texto con validez jurídica es el publicado en el <b>Diario Oficial</b>. Los textos de este sitio se toman de compilaciones "
+         "oficiales y se actualizan de forma automática, pero pueden presentar diferencias de forma, errores de transcripción u omisiones, "
+         "o no reflejar todavía una modificación reciente.</p>"
+         "<p>Antes de citar una norma o de tomar una decisión con base en ella, verifique su texto y su vigencia en la edición oficial. "
+         "Si hay diferencias, prevalece siempre la edición oficial.</p>"),
+        ("asesoria", "No constituye asesoría tributaria",
+         "<p>Las concordancias, resúmenes, tesis, cifras y líneas de tiempo son ayudas de lectura. No son una opinión profesional sobre "
+         "un caso concreto ni constituyen asesoría tributaria, contable o jurídica.</p>"
+         "<p>Para resolver una situación particular, consulte a un contador público o a un abogado que conozca los hechos y analice las "
+         "normas, la doctrina y la jurisprudencia aplicables.</p>"),
+        ("doctrina", "Doctrina y jurisprudencia",
+         "<p>Los conceptos y oficios de la DIAN, las sentencias del Consejo de Estado y de la Corte Constitucional y los conceptos del CTCP "
+         "se muestran como referencia. Un concepto puede haber sido revocado, modificado o superado por normas o fallos posteriores, y "
+         "una sentencia resuelve un caso concreto: revise su vigencia y su alcance antes de aplicarlos.</p>"),
+        ("responsabilidad", "Responsabilidad",
+         f"<p>{MARCA} no responde por las decisiones que se tomen con base en la consulta de este sitio. Las condiciones de uso del "
+         'contenido están en los <a href="terminos.html">términos de uso</a>.</p>'),
+    ]
+
+
+def pagina_advertencia(meta):
+    secciones = advertencia_secciones()
+    cuerpo = (f"""<article class="articulo politica-datos">
+<header class="art-cab"><p class="art-num">{MARCA}</p><h1>Advertencia</h1></header>
+<p class="bajada">Esta es una herramienta de consulta. No sustituye las ediciones oficiales publicadas en el Diario Oficial ni constituye asesoría tributaria.</p>
+"""
+              + "\n".join(f'<section class="pol-sec"><h2 id="{a}"><span class="pol-num">{i}.</span> {E(t)}</h2>{h}\n</section>'
+                          for i, (a, t, h) in enumerate(secciones, 1))
+              + f"\n</article>\n<script>{POLITICA_JS}</script>")
+    indice = "<ul>" + "".join(f'<li><a href="#{a}"><b>{i}.</b> {E(t)}</a></li>' for i, (a, t, _h) in enumerate(secciones, 1)) + "</ul>"
+    (SITE / "preliminar.html").write_text(
+        pagina(f"Advertencia — {MARCA}", "Herramienta de consulta: no sustituye las ediciones oficiales publicadas en el Diario Oficial ni constituye asesoría tributaria.",
+               cuerpo, "", BASE_URL + "preliminar.html", clase="pag-politica", meta=meta, lateral=("Advertencia", indice)), encoding="utf-8")
 
 def paginas_cuenta():
     """privacidad.html (política de tratamiento de datos, con su propio índice lateral) y acceso.html (regreso del ingreso con Google)."""
@@ -1779,7 +1823,7 @@ def main():
     pestanas = "".join(
         f'<button type="button" role="tab" class="pestana{" activa" if d == "et" else ""}" data-tab="{d}" aria-selected="{"true" if d == "et" else "false"}">'
         f'{E(DOCINFO[d]["nombre"])} <span class="cuenta">{miles(len(DOCS[d]["articulos"]))}</span></button>' for d in DOCINFO)
-    extras = {"et": '<a class="btn btn-sec" href="preliminar.html">Advertencias y encabezado</a><a class="btn btn-sec" href="disposiciones-finales.html">Disposiciones finales</a>'}
+    extras = {"et": '<a class="btn btn-sec" href="preliminar.html">Advertencia</a><a class="btn btn-sec" href="disposiciones-finales.html">Disposiciones finales</a>'}
     indices = "".join(
         f'<div class="indice-doc" data-doc="{d}"{"" if d == "et" else " hidden"}><div class="indice-cab"><h2>Índice {"del " + E(DOCINFO[d]["nombre"]) if d != "r227" else "de la " + E(DOCINFO[d]["nombre"])}</h2>'
         f'<div class="acciones"><button type="button" class="btn btn-sec" data-accion="expandir-indice">Expandir todo</button>'
@@ -1909,8 +1953,7 @@ def main():
 <div class="cuerpo-norma">{render_bloques(bloques, '', graf, doc)}{extra_html}</div></article>"""
         (SITE / archivo).write_text(pagina(titulo, desc, cuerpo, "", BASE_URL + archivo, doc=doc, meta=meta), encoding="utf-8")
 
-    pag_aux("et", DOCS["et"]["preliminar"], "", "Advertencias y encabezado", "preliminar.html",
-            f"Estatuto Tributario — advertencias y encabezado | {MARCA}", "Encabezado del Decreto 624 de 1989 y resumen de notas de vigencia.")
+    pagina_advertencia(meta)
     notas_et = f'<div class="texto-norma notas-pie">{resolver(DOCS["et"]["notas_pie"], "", graf, "et")}</div>'
     pag_aux("et", DOCS["et"]["final"], notas_et, "Disposiciones finales y notas", "disposiciones-finales.html",
             f"Estatuto Tributario — disposiciones finales | {MARCA}", "Artículos segundo a cuarto del Decreto 624 de 1989 y notas de pie de página.")

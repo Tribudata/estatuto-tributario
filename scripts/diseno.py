@@ -150,7 +150,7 @@ def pie(prefijo: str, corte: str, tg_url: str, cuenta: bool, extra: str = "") ->
     </div>
     <nav class="pie-col" aria-label="Normas"><b>Normas</b><a href="{prefijo}index.html#et">Estatuto Tributario</a><a href="{prefijo}index.html#dur">DUR 1625 de 2016</a><a href="{prefijo}index.html#r227">Resolución 227 de 2025</a><a href="{prefijo}mtc/index.html">Marco Técnico Contable</a></nav>
     <nav class="pie-col" aria-label="Novedades"><b>Novedades</b><a href="{prefijo}novedades.html">Bitácora de novedades</a>{'<a href="#" data-abrir-cuenta data-boletin>Boletín por correo</a>' if cuenta else ''}{tg}</nav>
-    <nav class="pie-col" aria-label="Tribudata.co"><b>Tribudata.co</b><a href="{SITIO_PRINCIPAL}" target="_top">Sitio principal · tribudata.co</a><a href="{prefijo}preliminar.html">Advertencias</a><a href="{prefijo}terminos.html">Términos de uso</a>{f'<a href="{prefijo}privacidad.html">Tratamiento de datos personales</a>' if cuenta else ''}<span>Asesoría Tributaria y Analítica de Datos</span></nav>
+    <nav class="pie-col" aria-label="Tribudata.co"><b>Tribudata.co</b><a href="{SITIO_PRINCIPAL}" target="_top">Sitio principal · tribudata.co</a><a href="{prefijo}preliminar.html">Advertencia</a><a href="{prefijo}terminos.html">Términos de uso</a>{f'<a href="{prefijo}privacidad.html">Tratamiento de datos personales</a>' if cuenta else ''}<span>Asesoría Tributaria y Analítica de Datos</span></nav>
   </div>
   {f'<div class="pie-fuentes">{extra}</div>' if extra else ''}
   <div class="pie-legal"><p>© {ANIO} Tribudata.co. Todos los derechos reservados.</p></div>
