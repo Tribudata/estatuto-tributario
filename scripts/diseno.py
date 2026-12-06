@@ -9,6 +9,7 @@ from __future__ import annotations
 import html as H
 import json
 import re
+from datetime import datetime, timedelta, timezone
 
 E = H.escape
 
@@ -66,7 +67,8 @@ var cv=i.querySelector("canvas"),cx=cv.getContext&&cv.getContext("2d");
 if(quieto||!cx){i.classList.add("intro-ya");setTimeout(fin,1800);return}
 var W,Hh,dpr=Math.min(window.devicePixelRatio||1,1.5);function tam(){W=innerWidth;Hh=innerHeight;cv.width=Math.round(W*dpr);cv.height=Math.round(Hh*dpr);cx.setTransform(dpr,0,0,dpr,0,0)}tam();addEventListener("resize",tam);
 var ET=__ETIQUETAS__,N=Math.min(520,Math.round(W*Hh/1800)),P=[],s=7;function rnd(){s=(s*16807)%2147483647;return(s-1)/2147483646}
-for(var k=0;k<N;k++)P.push({x:rnd(),y:rnd(),r:.6+rnd()*1.4,a:.2+rnd()*.55,o:rnd()<.07});
+/* cada punto deriva desde el primer cuadro (fase,amplitud): la escena nunca arranca quieta */
+for(var k=0;k<N;k++)P.push({x:rnd(),y:rnd(),r:.6+rnd()*1.4,a:.2+rnd()*.55,o:rnd()<.07,f:rnd()*6.283,m:8+rnd()*22,v:.6+rnd()*.9});
 var NOD=[[.5,.5,"Art. 240"],[.27,.27,"Ley 2277 de 2022"],[.74,.25,"Concepto DIAN"],[.79,.66,"CTCP"],[.24,.72,"DUR 1625"],[.52,.84,"Consejo de Estado"],[.57,.16,"Res. 227"]];
 /* destino de cada punto en las barras del logo (fase 3) */
 var B=[[3,18,7,11],[12.5,11,7,18],[22,3,7,26]],D=[],esc=Math.min(W,Hh)/105;
@@ -78,23 +80,23 @@ function cuadro(now){
  /* reloj propio: si el navegador se demora en un cuadro, la animación no salta */
  var dt=ult?Math.min(now-ult,34):16;ult=now;vt+=dt;var t=vt;
  var CY=Math.min(Hh*.36,380),SP=Math.min(Hh*.62,540),Y=function(v){return CY+(v-.5)*SP};cx.clearRect(0,0,W,Hh);
- var f2=Math.max(0,Math.min(1,(t-1200)/1300)),f3=Math.max(0,Math.min(1,(t-2500)/1300)),f4=Math.max(0,Math.min(1,(t-3800)/600)),e3=ease(f3);
+ var f2=Math.max(0,Math.min(1,(t-700)/1100)),f3=Math.max(0,Math.min(1,(t-1700)/1300)),f4=Math.max(0,Math.min(1,(t-3000)/600)),e3=ease(f3),ft=t/1000;
  var ox=W/2-16*esc,oy=CY-16*esc;
  for(var q=0;q<22;q++)LOT[q].length=0;
- for(var k=0;k<P.length;k++){var p=P[k],x=p.x*W,y=p.y*Hh,a=p.a*(1-.55*f2),r=p.r,oro=p.o;
+ for(var k=0;k<P.length;k++){var p=P[k],x=p.x*W+Math.sin(ft*p.v+p.f)*p.m,y=p.y*Hh+Math.cos(ft*p.v*.8+p.f)*p.m*.7,a=p.a*(1-.55*f2),r=p.r,oro=p.o;
   if(k<D.length&&f3>0){var d=D[k];x+=(ox+d[0]*esc-x)*e3;y+=(oy+d[1]*esc-y)*e3;a+=(1-a)*e3;r+=(esc*.55-r)*e3;oro=d[2]||p.o}else if(f3>0){a*=1-f3}
   a*=1-f4;if(a<.02)continue;LOT[(oro?11:0)+Math.min(10,Math.round(a*10))].push(x,y,r)}
  for(var q=0;q<22;q++){var L=LOT[q];if(!L.length)continue;cx.globalAlpha=(q%11)/10;cx.fillStyle=COL[q<11?0:1];cx.beginPath();
   for(var m=0;m<L.length;m+=3){cx.moveTo(L[m]+L[m+2],L[m+1]);cx.arc(L[m],L[m+1],L[m+2],0,6.283)}cx.fill()}
  cx.globalAlpha=1;
- if(t<1500){cx.font="500 12px 'IBM Plex Sans',sans-serif";cx.fillStyle="rgba(107,191,208,"+(.75*Math.min(1,t/400)*(1-Math.max(0,(t-1100)/400)))+")";
-  for(var k=0;k<ET.length;k++){var p=P[k*11%P.length];cx.fillText(ET[k],p.x*W+6,p.y*Hh+4)}}
+ if(t<1300){cx.font="500 12px 'IBM Plex Sans',sans-serif";cx.fillStyle="rgba(107,191,208,"+(.75*Math.min(1,t/250)*(1-Math.max(0,(t-900)/400)))+")";
+  for(var k=0;k<ET.length;k++){var p=P[k*11%P.length];cx.fillText(ET[k],p.x*W+Math.sin(ft*p.v+p.f)*p.m+6,p.y*Hh+Math.cos(ft*p.v*.8+p.f)*p.m*.7+4)}}
  var vis=f2*(1-f3);if(vis>0){var c0=NOD[0],e=ease(f2);cx.strokeStyle="rgba(107,191,208,"+(.55*vis)+")";cx.lineWidth=1;cx.beginPath();
   for(var k=1;k<NOD.length;k++){var n=NOD[k];cx.moveTo(c0[0]*W,Y(c0[1]));cx.lineTo((c0[0]+(n[0]-c0[0])*e)*W,Y(c0[1]+(n[1]-c0[1])*e))}cx.stroke();
   for(var k=0;k<NOD.length;k++){var n=NOD[k];cx.globalAlpha=vis;cx.fillStyle=k?"#6BBFD0":"#C9A45C";cx.beginPath();cx.arc(n[0]*W,Y(n[1]),k?4.5:7,0,6.283);cx.fill();
    cx.font=k?"500 13px 'IBM Plex Sans',sans-serif":"500 24px Newsreader,Georgia,serif";cx.fillStyle=k?"#CFE9F0":"#F2EBDD";cx.textAlign=k?"left":"center";cx.fillText(n[2],n[0]*W+(k?10:0),Y(n[1])+(k?-8:40))}
   cx.textAlign="left";cx.globalAlpha=1}
- if(t>3800)i.classList.add("intro-ya");
+ if(t>3000)i.classList.add("intro-ya");
  if(t<DUR)raf=requestAnimationFrame(cuadro);else fin()}
 /* arranca cuando la página ya pintó, para no competir con la carga inicial */
 raf=requestAnimationFrame(function(){raf=requestAnimationFrame(cuadro)})})();</script>"""
@@ -125,13 +127,16 @@ NOV_JS = ("<script>(function(){var a=document.querySelector('.nav-nov[data-fecha
           "if(a.getAttribute('data-fecha')===h){var i=a.querySelector('.nov-hoy');i.textContent=a.getAttribute('data-n')+' hoy';i.hidden=false;"
           "a.setAttribute('aria-label','Novedades: '+a.getAttribute('data-n')+' hoy')}})();"
           "document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-abrir-cuenta]');if(!b)return;"
-          "e.preventDefault();if(window.ETC_CUENTA)window.ETC_CUENTA.abrir()});</script>")
+          "e.preventDefault();var C=window.ETC_CUENTA;if(!C)return;if(b.hasAttribute('data-boletin')&&C.boletin)C.boletin();else C.abrir()});</script>")
 
 
 SITIO_PRINCIPAL = "https://www.tribudata.co/"
 # enlace de regreso al sitio principal (misma pestaña; _top por si la página quedara dentro de un marco)
 VOLVER = (f'<a class="volver-td" href="{SITIO_PRINCIPAL}" target="_top" title="Volver al sitio principal de Tribudata.co">'
           '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>tribudata.co</a>')
+
+
+ANIO = datetime.now(timezone(timedelta(hours=-5))).year     # año de Bogotá, para el © del pie
 
 
 def pie(prefijo: str, corte: str, tg_url: str, cuenta: bool, extra: str = "") -> str:
@@ -144,10 +149,11 @@ def pie(prefijo: str, corte: str, tg_url: str, cuenta: bool, extra: str = "") ->
       <p class="pie-corte">Corte del normograma DIAN: {E(corte)}</p>
     </div>
     <nav class="pie-col" aria-label="Normas"><b>Normas</b><a href="{prefijo}index.html#et">Estatuto Tributario</a><a href="{prefijo}index.html#dur">DUR 1625 de 2016</a><a href="{prefijo}index.html#r227">Resolución 227 de 2025</a><a href="{prefijo}mtc/index.html">Marco Técnico Contable</a></nav>
-    <nav class="pie-col" aria-label="Novedades"><b>Novedades</b><a href="{prefijo}novedades.html">Bitácora de novedades</a>{'<a href="#" data-abrir-cuenta>Boletín por correo</a>' if cuenta else ''}{tg}</nav>
-    <nav class="pie-col" aria-label="Tribudata.co"><b>Tribudata.co</b><a href="{SITIO_PRINCIPAL}" target="_top">Sitio principal · tribudata.co</a><a href="{prefijo}preliminar.html">Advertencias</a>{f'<a href="{prefijo}privacidad.html">Tratamiento de datos personales</a>' if cuenta else ''}<span>Asesoría Tributaria y Analítica de Datos</span></nav>
+    <nav class="pie-col" aria-label="Novedades"><b>Novedades</b><a href="{prefijo}novedades.html">Bitácora de novedades</a>{'<a href="#" data-abrir-cuenta data-boletin>Boletín por correo</a>' if cuenta else ''}{tg}</nav>
+    <nav class="pie-col" aria-label="Tribudata.co"><b>Tribudata.co</b><a href="{SITIO_PRINCIPAL}" target="_top">Sitio principal · tribudata.co</a><a href="{prefijo}preliminar.html">Advertencias</a><a href="{prefijo}terminos.html">Términos de uso</a>{f'<a href="{prefijo}privacidad.html">Tratamiento de datos personales</a>' if cuenta else ''}<span>Asesoría Tributaria y Analítica de Datos</span></nav>
   </div>
-  <div class="pie-fuentes">{extra}</div>
+  {f'<div class="pie-fuentes">{extra}</div>' if extra else ''}
+  <div class="pie-legal"><p>© {ANIO} Tribudata.co. Todos los derechos reservados.</p></div>
 </footer>"""
 
 
@@ -221,15 +227,20 @@ def panel_recorrido_240() -> str:
 
 # ------------------------------------------------------------------ fuentes oficiales
 FUENTES_OF = [("dian", "DIAN", "Normograma y doctrina tributaria", "https://normograma.dian.gov.co/dian/compilacion/"),
+              ("cc", "Corte Constitucional", "Sentencias de constitucionalidad", "https://www.corteconstitucional.gov.co/"),
               ("ce", "Consejo de Estado", "Jurisprudencia · Sección Cuarta", "https://www.consejodeestado.gov.co/"),
               ("ctcp", "Consejo Técnico de la Contaduría Pública", "Conceptos y orientaciones contables", "https://www.ctcp.gov.co/"),
               ("mincit", "Ministerio de Comercio, Industria y Turismo", "Marcos técnicos contables", "https://www.mincit.gov.co/"),
               ("imprenta", "Imprenta Nacional de Colombia", "Diario Oficial", "https://www.imprenta.gov.co/")]
 
 
+# el logo de la Corte Constitucional es el escudo con el nombre al lado (en su sitio va en blanco sobre fondo oscuro)
+LG_TXT = {"cc": '<span class="lg-txt" aria-hidden="true"><b>Corte Constitucional</b><small>República de Colombia</small></span>'}
+
+
 def fuentes_oficiales(prefijo: str = "") -> str:
     li = "".join(f'<li><a href="{url}" target="_blank" rel="noopener" title="{E(nombre)}"><span class="lg lg-{k}">'
-                 f'<img src="{prefijo}assets/fuentes/{k}.webp" alt="{E(nombre)}" loading="lazy" decoding="async"></span>'
+                 f'<img src="{prefijo}assets/fuentes/{k}.webp" alt="{E(nombre)}" loading="lazy" decoding="async">{LG_TXT.get(k, "")}</span>'
                  f'<span class="cap">{E(cap)}</span></a></li>' for k, nombre, cap, url in FUENTES_OF)
     return (f'<section class="fuentes-of portada-extra" aria-labelledby="fo-t"><p id="fo-t" class="fo-t">Concordado con las fuentes oficiales del Estado colombiano</p>'
             f'<ul>{li}</ul></section>')
@@ -298,7 +309,7 @@ def portada(c: dict) -> str:
     al_dia = "".join(f'<li><a href="novedades.html#n-{E(sl)}"><time>{E(f)}</time><span class="ad-res">{E(r)}</span></a></li>' for f, r, sl in c["bitacora"][:3])
     canales = '<a class="btn btn-prim" href="novedades.html">Ver la bitácora de novedades</a>'
     if c["cuenta"]:
-        canales += ('<button type="button" class="btn" data-abrir-cuenta><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/>'
+        canales += ('<button type="button" class="btn btn-correo" data-abrir-cuenta data-boletin><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/>'
                     '<path d="M3 7l9 6 9-6"/></svg>Recibir por correo</button>')
     if c["tg"]:
         canales += (f'<a class="btn btn-tg" href="{E(c["tg"])}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true">'
@@ -334,8 +345,6 @@ def portada(c: dict) -> str:
 </section>
 <section class="al-dia portada-extra" aria-labelledby="ad-t">
   <div class="ad-txt"><p class="eti">Al día, todos los días</p><h2 id="ad-t" class="sec-t">Sabrá qué cambió <em>antes que nadie.</em></h2>
-    <p class="sec-b">Dos veces al día comparamos el normograma oficial de la DIAN, la doctrina, el Consejo de Estado y el CTCP. Cada cambio queda en la bitácora de novedades y le llega a su correo y al canal de Telegram.</p>
-    <div class="reloj"><div><b>6:23 a. m.</b><span>primera sincronización</span></div><div><b>6:23 p. m.</b><span>segunda sincronización</span></div><div><b>1 correo</b><span>al día como máximo</span></div></div>
     <div class="canales">{canales}</div></div>
   <div class="ad-lista"><ul>{al_dia or '<li><span class="ad-res">Aún no hay novedades registradas.</span></li>'}</ul>
     <a class="ad-pie" href="novedades.html">Abrir la bitácora completa <span aria-hidden="true">›</span></a></div>

@@ -158,7 +158,12 @@ def main():
             detalle.update(entrada.get("detalle") or {})
 
     # ids de doctrina, sentencias y conceptos CTCP antes de buscar nuevos (el correo de novedades los lista)
-    antes = {k: ids_de(k) for k in ("doctrina", "jurisprudencia", "ctcp")}
+    # los conceptos del CTCP que no tratan asuntos tributarios solo quedan en el Marco Técnico Contable (data/mtc/conceptos):
+    # también son novedades del CTCP y la bitácora debe poder listarlos
+    def ids_ctcp() -> set:
+        return ids_de("ctcp") | ids_de("mtc/conceptos")
+
+    antes = {k: (ids_ctcp() if k == "ctcp" else ids_de(k)) for k in ("doctrina", "jurisprudencia", "ctcp")}
 
     # doctrina DIAN: conceptos y oficios nuevos (descarga incremental y pausada)
     nuevos_doc = 0
@@ -224,7 +229,7 @@ def main():
             print(f"MTC: error {e}")
 
     for k, clave in (("doctrina", "doctrina_ids"), ("jurisprudencia", "jurisprudencia_ids"), ("ctcp", "ctcp_ids")):
-        nuevos_ids = sorted(ids_de(k) - antes[k])
+        nuevos_ids = sorted((ids_ctcp() if k == "ctcp" else ids_de(k)) - antes[k])
         if k == "ctcp":   # los conceptos antiguos completados por OCR no son novedades
             anio = datetime.now(BOGOTA).year
             nuevos_ids = [i for i in nuevos_ids if re.match(r"t-(\d{4})-", i) and int(i[2:6]) >= anio - 1]

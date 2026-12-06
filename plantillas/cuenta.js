@@ -62,6 +62,7 @@
       usuario: function () { return Promise.resolve(sesion()); },
       perfil: function (u) { return Promise.resolve(perfiles()[u.id] || null); },
       guardarPerfil: function (u, p) { var t = perfiles(); t[u.id] = p; ls("etc_demo_perfiles", JSON.stringify(t)); return pausa(null); },
+      boletin: function (u) { var t = perfiles(); t[u.id] = Object.assign({}, t[u.id], { acepta_comunicaciones: true }); ls("etc_demo_perfiles", JSON.stringify(t)); return pausa(null); },
       plan: function () { return Promise.resolve("gratis"); },
       salir: function () { ls("etc_demo_sesion", null); return Promise.resolve(); },
     };
@@ -129,6 +130,9 @@
         return listo().then(function (c) { return c.from("perfiles").select("nombre,perfil,celular,acepta_comunicaciones").eq("id", u.id).maybeSingle(); })
           .then(falla);
       },
+      boletin: function (u) {   // activa el boletín de novedades por correo (casilla opcional de comunicaciones)
+        return listo().then(function (c) { return c.from("perfiles").update({ acepta_comunicaciones: true }).eq("id", u.id); }).then(falla);
+      },
       guardarPerfil: function (u, p) {
         return listo().then(function (c) {
           return c.from("perfiles").upsert({
@@ -152,6 +156,8 @@
     if (/expired|invalid|not found/i.test(m) && /token|otp|code/i.test(m)) return "El código no es válido o ya venció. Pide uno nuevo.";
     if (/invalid.*email|email.*invalid/i.test(m)) return "Ese correo no parece válido.";
     if (/signups not allowed/i.test(m)) return "El registro está cerrado por el momento.";
+    if (/sending .*email|confirmation email|magic link email/i.test(m))
+      return "No pudimos enviarte el código en este momento. Inténtalo en unos minutos o entra con Google.";
     if (/fetch|network/i.test(m)) return "No hay conexión con el servicio de registro. Revisa tu internet.";
     return m || "Algo salió mal. Inténtalo de nuevo.";
   }
@@ -163,7 +169,39 @@
     pintarBarra();
     try { document.dispatchEvent(new CustomEvent("etc-cuenta", { detail: c })); } catch (e) {}
   }
-  window.ETC_CUENTA = { actual: function () { return cuenta; }, abrir: function () { mostrar(false, true); } };
+  window.ETC_CUENTA = { actual: function () { return cuenta; }, abrir: function () { mostrar(false, true); },
+    boletin: function () { if (cuenta) pasoBoletin(); else { quiereBoletin = true; mostrar(false, true); } } };
+  var quiereBoletin = false;   // llegó desde «Recibir por correo»: la casilla de novedades viene marcada
+
+  /* «Recibir por correo» con la cuenta ya creada: muestra si el boletín está activo y permite activarlo */
+  function pasoBoletin() {
+    if (!REAL && !DEMO) return;
+    var caja = marco('<div class="cta-cab"><span class="cta-sello">Boletín</span><h2 id="cta-tit">Novedades por correo</h2>' +
+      '<p class="cta-lead cta-bol-txt">Revisando tu suscripción…</p></div><p class="cta-err" role="alert" hidden></p>');
+    var txt = caja.querySelector(".cta-bol-txt"), err = caja.querySelector(".cta-err"), usuario = null;
+    var fallo = function (e) { err.textContent = traducir(e && e.message || e); err.hidden = false; ocupado(caja, false); };
+    var listoBol = function (u) {
+      txt.innerHTML = "Tu boletín está activo: las novedades del día te llegan a <b>" + esc(u.email || (cuenta && cuenta.correo) || "") +
+        "</b>, como máximo un correo al día. Puedes darte de baja desde el enlace de cada correo.";
+      var b = document.createElement("button"); b.type = "button"; b.className = "btn cta-prim cta-ancho"; b.textContent = "Listo";
+      b.addEventListener("click", cerrar); caja.appendChild(b); setTimeout(function () { b.focus(); }, 30);
+    };
+    api.usuario().then(function (u) {
+      if (!u) { fijarCuenta(null); quiereBoletin = true; mostrar(false, true); return; }
+      usuario = u;
+      return api.perfil(u).then(function (p) {
+        if (p && p.acepta_comunicaciones) return listoBol(u);
+        txt.innerHTML = "Recibe en <b>" + esc(u.email || "") + "</b> los cambios del Estatuto, la doctrina, la jurisprudencia y el CTCP, " +
+          "como máximo un correo al día.";
+        var b = document.createElement("button"); b.type = "button"; b.className = "btn cta-prim cta-ancho"; b.textContent = "Activar el boletín";
+        b.addEventListener("click", function () {
+          err.hidden = true; ocupado(caja, true);
+          api.boletin(usuario).then(function () { ocupado(caja, false); b.remove(); listoBol(usuario); }, fallo);
+        });
+        caja.appendChild(b); setTimeout(function () { b.focus(); }, 30);
+      });
+    }).catch(fallo);
+  }
 
   function completar(u) {
     // tras iniciar sesión: si ya tiene perfil queda registrado; si no, se le pide
@@ -331,7 +369,7 @@
       '<label class="cta-lbl" for="cta-cel">Celular' + (oblCel ? "" : ' <span class="cta-opc">(opcional)</span>') + '</label><input id="cta-cel" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="300 123 4567"' + (oblCel ? " required" : "") + ">" +
       '<label class="cta-chk"><input type="checkbox" id="cta-autoriza" required> <span>Autorizo a ' + esc(CFG.responsable || "Tribudata.co") +
       " el tratamiento de mis datos personales para gestionar mi cuenta y el servicio, según la " + POLITICA + " (Ley 1581 de 2012).</span></label>" +
-      '<label class="cta-chk"><input type="checkbox" id="cta-comunic"> <span>Quiero recibir novedades y ofertas, incluidas las de los futuros planes premium. <span class="cta-opc">(Opcional)</span></span></label>' +
+      '<label class="cta-chk"><input type="checkbox" id="cta-comunic"' + (quiereBoletin ? " checked" : "") + '> <span>Quiero recibir novedades y ofertas, incluidas las de los futuros planes premium. <span class="cta-opc">(Opcional)</span></span></label>' +
       '<p class="cta-err" role="alert" hidden></p><button type="submit" class="btn cta-prim cta-ancho">Guardar y continuar gratis</button></form>');
     var err = caja.querySelector(".cta-err");
     var fallo = function (e) { err.textContent = e.message || String(e); err.hidden = false; ocupado(caja, false); };

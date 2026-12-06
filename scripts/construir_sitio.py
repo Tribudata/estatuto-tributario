@@ -10,7 +10,8 @@ Salida (carpeta site/):
   preliminar.html, disposiciones-finales.html, dur-preliminar.html, novedades.html
   assets/                       css + js
   data/                         árboles, índices de búsqueda (JSON)
-  api/                          un JSON por artículo con texto, desplegables y concordancias (base para IA / MCP)
+  api/                          (solo con --con-api o ET_API=1) un JSON por artículo con texto, desplegables y concordancias
+                                (base para IA / MCP); por defecto no se publica para no entregar la compilación en bloque
 
 Uso: python scripts/construir_sitio.py [--base-url https://estatuto.tribudata.co/] [--salida carpeta]
 """
@@ -442,6 +443,74 @@ P.forEach(function(p){var on=p===act;p[1].classList.toggle("actual",on);if(on)p[
 if(P.length){window.addEventListener("scroll",marcar,{passive:true});window.addEventListener("resize",marcar);marcar();}})();"""
 
 
+
+TERMINOS_VERSION = "1.0 del 5 de diciembre de 2026"
+
+
+def terminos_secciones() -> list:
+    """Secciones de los términos de uso: lista de (ancla, título, html)."""
+    c = CUENTA or {}
+    contacto = c.get("contacto") or ""
+    correo = f'<a href="mailto:{E(contacto)}">{E(contacto)}</a>' if contacto else "los canales de contacto de Tribudata.co"
+    fuentes = " · ".join(f'<a href="{BASE_DOCS}{v["archivo"]}.htm" target="_blank" rel="noopener">{E(v["nombre"])}</a>' for v in DOCINFO.values())
+    return [
+        ("objeto", "Qué es este servicio",
+         f"<p>El Estatuto Tributario concordado de {MARCA} es una herramienta de consulta gratuita. Reúne el Estatuto Tributario, el "
+         "Decreto Único Reglamentario 1625 de 2016, la Resolución DIAN 227 de 2025 y el Marco Técnico Contable, concordados con la doctrina "
+         "de la DIAN, la jurisprudencia del Consejo de Estado y los conceptos del Consejo Técnico de la Contaduría Pública.</p>"
+         "<p>No sustituye las ediciones oficiales publicadas en el Diario Oficial ni constituye asesoría tributaria, contable o jurídica. "
+         "Antes de tomar una decisión, verifique el texto en la fuente oficial.</p>"),
+        ("derechos", "Derechos de autor",
+         "<p>Los textos de las normas y de las decisiones judiciales son de libre reproducción, conforme al artículo 41 de la Ley 23 de 1982, "
+         "con la obligación de ajustarse a la edición oficial.</p>"
+         f"<p>Son de {MARCA} y están protegidos por la Ley 23 de 1982 y la Decisión Andina 351 de 1993: la selección y organización "
+         "de la compilación, las concordancias, índices, fichas, cifras, líneas de tiempo y resúmenes elaborados para el sitio, su diseño, "
+         f"su código fuente y la marca {MARCA}. <b>Todos los derechos reservados.</b></p>"
+         "<p>Las notas de vigencia y las concordancias tomadas del normograma oficial pertenecen a sus editores y se muestran con mención de la fuente.</p>"),
+        ("permitido", "Qué puede hacer",
+         "<ul><li>Consultar el contenido para su trabajo, su estudio o su ejercicio profesional.</li>"
+         f"<li>Citar artículos, notas o fichas en sus documentos, con mención de {MARCA} y enlace a la página consultada.</li>"
+         "<li>Compartir los enlaces de las páginas.</li></ul>"),
+        ("prohibido", "Qué requiere autorización escrita",
+         "<ul><li>Copiar, descargar o extraer la compilación de forma masiva o automatizada (robots, <i>scraping</i> o programas similares).</li>"
+         "<li>Republicar el contenido en otro sitio, aplicación, base de datos o servicio, gratuito o de pago.</li>"
+         "<li>Usar el contenido para entrenar o alimentar sistemas de inteligencia artificial.</li>"
+         "<li>Copiar o reutilizar el código fuente, el diseño o la marca, aunque el repositorio sea visible en GitHub.</li>"
+         "<li>Eludir el registro o usar el servicio de forma que afecte su funcionamiento para los demás usuarios.</li></ul>"
+         f"<p>Para solicitar una autorización escriba a {correo}.</p>"),
+        ("fuentes", "Fuentes",
+         f"<p>Compilación Jurídica de la DIAN — Normograma: {fuentes} (texto, notas de vigencia, concordancias, doctrina y jurisprudencia). "
+         "Jurisprudencia: relatorías del Consejo de Estado (SAMAI, Mi Relatoría y relatoría tradicional), Sección Cuarta, y decisiones de la "
+         "Corte Constitucional. Conceptos y orientaciones técnicas del Consejo Técnico de la Contaduría Pública. Marcos técnicos contables "
+         "del Ministerio de Comercio, Industria y Turismo. Diario Oficial de la Imprenta Nacional de Colombia.</p>"),
+        ("responsabilidad", "Exactitud y responsabilidad",
+         "<p>El contenido se actualiza automáticamente contra las fuentes oficiales y puede contener errores u omisiones, o no reflejar todavía "
+         f"un cambio reciente. {MARCA} no responde por decisiones tomadas con base en la consulta del sitio.</p>"),
+        ("cuenta", "Cuenta y datos personales",
+         "<p>El registro es gratuito. El tratamiento de sus datos se rige por la "
+         '<a href="privacidad.html">política de tratamiento de datos personales</a>.</p>' if CUENTA_ACTIVA else
+         "<p>El sitio no exige registro.</p>"),
+        ("cambios", "Cambios y ley aplicable",
+         f"<p>Estos términos pueden cambiar; la versión vigente es la publicada en esta página (versión {E(TERMINOS_VERSION)}). "
+         "Se rigen por la ley colombiana.</p>"),
+    ]
+
+
+def pagina_terminos():
+    secciones = terminos_secciones()
+    cuerpo = (f"""<article class="articulo politica-datos">
+<header class="art-cab"><p class="art-num">{MARCA}</p><h1>Términos de uso</h1></header>
+<p class="bajada">Versión {E(TERMINOS_VERSION)}.</p>
+"""
+              + "\n".join(f'<section class="pol-sec"><h2 id="{a}"><span class="pol-num">{i}.</span> {E(t)}</h2>{h}\n</section>'
+                          for i, (a, t, h) in enumerate(secciones, 1))
+              + f"\n</article>\n<script>{POLITICA_JS}</script>")
+    indice = "<ul>" + "".join(f'<li><a href="#{a}"><b>{i}.</b> {E(t)}</a></li>' for i, (a, t, _h) in enumerate(secciones, 1)) + "</ul>"
+    (SITE / "terminos.html").write_text(
+        pagina(f"Términos de uso — {MARCA}", f"Términos de uso y derechos de autor del Estatuto Tributario concordado de {MARCA}",
+               cuerpo, "", BASE_URL + "terminos.html", clase="pag-politica", meta=DOCS["et"]["meta"],
+               lateral=("Términos de uso", indice)), encoding="utf-8")
+
 def paginas_cuenta():
     """privacidad.html (política de tratamiento de datos, con su propio índice lateral) y acceso.html (regreso del ingreso con Google)."""
     if not CUENTA_ACTIVA:
@@ -509,6 +578,7 @@ try:
 except Exception:  # noqa: BLE001
     TG_URL = ""
 TG_URL = TG_URL if TG_URL.startswith("https://t.me/") else ""
+CON_API = "--con-api" in sys.argv or os.environ.get("ET_API") == "1"   # api/ solo bajo pedido (futura IA)
 IDS_BITACORA = json.loads((RAIZ / "data" / "cambios_ids.json").read_text(encoding="utf-8")) if (RAIZ / "data" / "cambios_ids.json").exists() else {}
 DETALLE = {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in sorted((RAIZ / "data" / "cambios_detalle").glob("*.json"))} \
     if (RAIZ / "data" / "cambios_detalle").exists() else {}
@@ -642,6 +712,20 @@ def frase_bitacora(c: dict) -> str:
     return frase
 
 
+_MTC_CONC: dict = {}
+
+
+def conceptos_mtc() -> dict:
+    """Fichas de todos los conceptos del CTCP del Marco Técnico Contable (incluye los que no tratan asuntos tributarios)."""
+    if not _MTC_CONC:
+        for f in sorted((RAIZ / "data" / "mtc" / "conceptos").glob("*.json")):
+            try:
+                _MTC_CONC.update(json.loads(f.read_text(encoding="utf-8")))
+            except Exception:  # noqa: BLE001
+                pass
+    return _MTC_CONC
+
+
 def bitacora_entrada(c: dict, abierta: bool = False) -> str:
     """Una actualización de la bitácora: fecha y resumen; con (+) se despliegan los segmentos por fuente, cada uno con su
     propio (+) y su número de novedades a la vista, y cada artículo modificado con un (+) que muestra qué cambió."""
@@ -729,10 +813,18 @@ def bitacora_entrada(c: dict, abierta: bool = False) -> str:
         segs.append(segmento("jur", "CE", "Consejo de Estado · Sección Cuarta", f'{miles(n_jur)} {"sentencia" if n_jur == 1 else "sentencias"}',
                              f'<ul class="lista-cambios">{lis}</ul>' if lis else '<p class="seg-n">El detalle de esta actualización no quedó registrado.</p>'))
     if n_ctcp:
-        ids = [i for i in c.get("ctcp_ids", []) if i in CTCP]
-        lis = "".join(f'<li id="n-{slug}-{E(i)}"><a class="ref" data-ref="{E(i)}" href="{ver}{E(i)}"><b>Concepto {E(str(CTCP[i].get("num", "")))} de {E(str(CTCP[i].get("anio", "")))}</b></a> '
+        mtcc = conceptos_mtc()
+        ids = [i for i in c.get("ctcp_ids", []) if i in CTCP or i in mtcc]
+
+        def li_mtc(i):   # concepto que no trata asuntos tributarios: solo está en el Marco Técnico Contable
+            f = mtcc[i]
+            return (f'<li id="n-{slug}-{E(i)}"><a class="ref" data-ref="{E(i)}" href="{ver}{E(i)}"><b>{E(f.get("r") or i)}</b></a> '
+                    f'<span class="fecha">{E(f.get("f", ""))} · Marco Técnico Contable</span>'
+                    f'<span class="tema">{E(corto(f.get("t") or "", 150))}</span>'
+                    + (f'<span class="sintesis">{E(corto(f.get("rs") or "", 260))}</span>' if f.get("rs") else "") + '</li>')
+        lis = "".join(li_mtc(i) if i not in CTCP else (f'<li id="n-{slug}-{E(i)}"><a class="ref" data-ref="{E(i)}" href="{ver}{E(i)}"><b>Concepto {E(str(CTCP[i].get("num", "")))} de {E(str(CTCP[i].get("anio", "")))}</b></a> '
                       f'<span class="tema">{E(corto(CTCP[i].get("tema") or "", 150))}</span>'
-                      + (f'<span class="sintesis">{E(corto(CTCP[i].get("resumen") or "", 260))}</span>' if CTCP[i].get("resumen") else "") + '</li>'
+                      + (f'<span class="sintesis">{E(corto(CTCP[i].get("resumen") or "", 260))}</span>' if CTCP[i].get("resumen") else "") + '</li>')
                       for i in ids)
         segs.append(segmento("ctcp", "CTCP", "Consejo Técnico de la Contaduría Pública", f'{miles(n_ctcp)} {"concepto" if n_ctcp == 1 else "conceptos"}',
                              f'<ul class="lista-cambios">{lis}</ul>' if lis else '<p class="seg-n">El detalle de esta actualización no quedó registrado.</p>'))
@@ -772,12 +864,6 @@ MTC_PIE = ("<p><b>Marco Técnico Contable:</b> Ley 1314 de 2009 y Decreto 2420 d
            "índices de las NIIF, la NIIF para las Pymes y las NIA construidos sobre las compilaciones normativas oficiales del CTCP "
            "(los textos internacionales son de la Fundación IFRS y de IFAC y se consultan en esos PDF); conceptos y orientaciones técnicas "
            "del Consejo Técnico de la Contaduría Pública (ctcp.gov.co). Vigencias revisadas contra la normatividad vigente de MinCIT.</p>\n    ")
-
-
-FUENTE_PIE = ("<p><b>Fuente:</b> Compilación Jurídica de la DIAN — Normograma: "
-              + " · ".join(f'<a href="{BASE_DOCS}{v["archivo"]}.htm" target="_blank" rel="noopener">{E(v["nombre"])}</a>' for v in DOCINFO.values())
-              + " (texto, notas de vigencia, concordancias, doctrina y jurisprudencia). Jurisprudencia: relatorías del Consejo de Estado "
-              "(SAMAI · Mi Relatoría y relatoría tradicional), Sección Cuarta.</p>")
 
 
 def pagina(titulo, desc, cuerpo, prefijo, canonical, clase="", extra_head="", doc="et", meta=None, lateral=None):
@@ -838,7 +924,7 @@ def pagina(titulo, desc, cuerpo, prefijo, canonical, clase="", extra_head="", do
 {cuerpo}
   </main>
 </div>
-{diseno.pie(prefijo, meta["corte_normograma"] if meta else "", TG_URL, CUENTA_ACTIVA, (MTC_PIE if clase == "pag-mtc" else "") + FUENTE_PIE)}
+{diseno.pie(prefijo, meta["corte_normograma"] if meta else "", TG_URL, CUENTA_ACTIVA, MTC_PIE if clase == "pag-mtc" else "")}
 {diseno.NOV_JS}
 <script>window.ETC_DOCS={DOCS_JS};</script>
 <script src="{prefijo}assets/app.js" defer></script>{f'<script>window.ETC_CUENTA_CFG={CUENTA_JS};</script><script src="{prefijo}assets/cuenta.js" defer></script>' if CUENTA_ACTIVA else ''}
@@ -1477,7 +1563,7 @@ def main():
             if hijo.name in ("CNAME",):
                 continue
             shutil.rmtree(hijo) if hijo.is_dir() else hijo.unlink()
-    for sub in ["assets", "data"] + [DOCINFO[d]["dir"] for d in DOCINFO] + [f"api/{d}" for d in DOCINFO]:
+    for sub in ["assets", "data"] + [DOCINFO[d]["dir"] for d in DOCINFO] + ([f"api/{d}" for d in DOCINFO] if CON_API else []):
         (SITE / sub).mkdir(parents=True, exist_ok=True)
     (SITE / ".nojekyll").write_text("")
     host = re.sub(r"^https?://", "", BASE_URL).split("/")[0]
@@ -1495,6 +1581,7 @@ def main():
         if (PLANTILLAS / sub).exists():
             shutil.copytree(PLANTILLAS / sub, SITE / "assets" / sub, dirs_exist_ok=True)
     paginas_cuenta()
+    pagina_terminos()
 
     # ---- páginas de artículos (todas las normas)
     for doc, info in DOCINFO.items():
@@ -1572,7 +1659,8 @@ def main():
                                   "texto": re.sub(r"\s+\n", "\n", re.sub(r"<[^>]+>", "", H.unescape(b["html"].replace("</p>", "\n"))).strip())}
                                  for b in a["bloques"] if b["tipo"] == "seccion"],
             }
-            (SITE / "api" / doc / f"{archivo(a['id'])}.json").write_text(json.dumps(api, ensure_ascii=False), encoding="utf-8")
+            if CON_API:
+                (SITE / "api" / doc / f"{archivo(a['id'])}.json").write_text(json.dumps(api, ensure_ascii=False), encoding="utf-8")
 
         # índices JSON por documento
         (SITE / "data" / f"arbol-{doc}.json").write_text(
@@ -1668,13 +1756,14 @@ def main():
         for anio, dd in por_anio.items():
             (SITE / "data" / "ctcp" / f"{anio}.json").write_text(json.dumps(dd, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
-    (SITE / "api" / "indice.json").write_text(json.dumps({
-        "meta": {"corte_normograma": meta["corte_normograma"], "documentos": {d: DOCINFO[d]["largo"] for d in DOCINFO}},
-        "articulos": [{"id": a["id"], "documento": doc_de(a["id"]), "numero": a["numero"], "epigrafe": a["epigrafe"],
-                       "derogado": a["derogado"], "ruta": [r["titulo"] for r in a["ruta"]], "api": f"api/{doc_de(a['id'])}/{archivo(a['id'])}.json"}
-                      for d in DOCINFO for a in DOCS[d]["articulos"]],
-        "concordancias": REL,
-    }, ensure_ascii=False), encoding="utf-8")
+    if CON_API:
+        (SITE / "api" / "indice.json").write_text(json.dumps({
+            "meta": {"corte_normograma": meta["corte_normograma"], "documentos": {d: DOCINFO[d]["largo"] for d in DOCINFO}},
+            "articulos": [{"id": a["id"], "documento": doc_de(a["id"]), "numero": a["numero"], "epigrafe": a["epigrafe"],
+                           "derogado": a["derogado"], "ruta": [r["titulo"] for r in a["ruta"]], "api": f"api/{doc_de(a['id'])}/{archivo(a['id'])}.json"}
+                          for d in DOCINFO for a in DOCS[d]["articulos"]],
+            "concordancias": REL,
+        }, ensure_ascii=False), encoding="utf-8")
 
     # ---- portada
     n_rel = sum(len(l) for k, v in REL.items() if doc_de(k) == "et" for l in v.values()) + \
@@ -1841,7 +1930,7 @@ def main():
     suscr = ""
     if CUENTA_ACTIVA or TG_URL:
         suscr = ('<aside class="suscr"><p class="suscr-t">Sabrá qué cambió antes que nadie</p><p>Un correo al día como máximo, solo cuando hay cambios.</p>'
-                 + ('<button type="button" class="btn btn-prim" data-abrir-cuenta>Recibir las novedades por correo</button>' if CUENTA_ACTIVA else '')
+                 + ('<button type="button" class="btn btn-prim btn-correo" data-abrir-cuenta data-boletin>Recibir las novedades por correo</button>' if CUENTA_ACTIVA else '')
                  + (f'<a class="btn btn-tg" href="{E(TG_URL)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>Unirme al canal de Telegram</a>' if TG_URL else '')
                  + '</aside>')
     nov = f"""<article class="articulo bitacora"><div class="bit-cab"><header class="art-cab"><p class="art-num">Al día, todos los días</p><h1>Bitácora de novedades</h1>
@@ -1864,7 +1953,7 @@ def main():
 
     # ---- sitemap / robots
     hoy = datetime.now(timezone.utc).date().isoformat()
-    urls = [BASE_URL] + [f"{BASE_URL}{ruta(i)}" for i in ARTS] + [BASE_URL + x for x in paginas_s] + [BASE_URL + x for x in paginas_mtc]
+    urls = [BASE_URL, BASE_URL + "terminos.html"] + [f"{BASE_URL}{ruta(i)}" for i in ARTS] + [BASE_URL + x for x in paginas_s] + [BASE_URL + x for x in paginas_mtc]
     (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                       + "".join(f"<url><loc>{u}</loc><lastmod>{hoy}</lastmod></url>" for u in urls) + "</urlset>", encoding="utf-8")
     (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE_URL}sitemap.xml\n")

@@ -103,8 +103,9 @@ muchos menos artículos, no se publica nada.
 | `.github/workflows/actualizar.yml` | Programación y publicación automática. |
 | `actualizar_local.bat` | Plan B: actualizar desde un PC Windows si GitHub no alcanza el normograma. |
 
-El sitio incluye `api/et/<n>.json`, `api/dur/<n>.json`, `api/r227/<n>.json` (texto, desplegables y concordancias de cada artículo)
-y `api/indice.json`: es la base para la fase de IA (RAG, chat o servidor MCP).
+La carpeta `api/` (`api/et/<n>.json`, `api/dur/<n>.json`, `api/r227/<n>.json` e `api/indice.json`: texto, desplegables y
+concordancias de cada artículo) ya no se publica por defecto, para no entregar la compilación en bloque. Para generarla
+(base de la fase de IA: RAG, chat o servidor MCP) ejecute `python scripts/construir_sitio.py --con-api` o defina `ET_API=1`.
 
 ## Puesta en marcha (una sola vez)
 

@@ -398,7 +398,7 @@ class Sitio:
         tarjetas = "".join(f'<li><a href="mtc/{ARCH_MARCO[m]}.html"><b>{E(self.MARCOS[m]["corto"])}</b><span>{E(self.MARCOS[m]["n"].split(" — ")[-1])}</span></a></li>'
                            for m in ORDEN_MARCOS)
         return f"""<section id="marco-tecnico-contable" class="mtc-portada">
-  <div class="mtc-portada-cab"><p class="eti mtc-eti">Marco Técnico Contable</p><h2>Concordado norma por norma.</h2>
+  <div class="mtc-portada-cab"><h2 class="mtc-tit">Marco Técnico Contable</h2>
   <p>Ley 1314, DUR 2420 y sus anexos — NIIF plenas, Pymes, microempresas y aseguramiento — con vigencias y {self.miles(len(self.fichas))} conceptos y orientaciones del CTCP concordados norma por norma.</p></div>
   {self.caja_busqueda(p)}
   <ul class="mtc-marcos mtc-marcos-mini">{tarjetas}<li><a href="mtc/ley-1314.html"><b>Ley 1314</b><span>de 2009</span></a></li><li><a href="mtc/dur-2420.html"><b>DUR 2420</b><span>de 2015</span></a></li></ul>

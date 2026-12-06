@@ -67,6 +67,16 @@ def fichas(carpeta: str, ids: set[str]) -> dict:
     return out
 
 
+def fichas_ctcp(ids: set[str]) -> dict:
+    """Conceptos del CTCP: los tributarios están en data/ctcp; los demás solo en el Marco Técnico Contable (data/mtc/conceptos)."""
+    out = fichas("ctcp", ids)
+    falta = ids - set(out)
+    for k, v in fichas("mtc/conceptos", falta).items():
+        anio, num = (k.split("-") + ["", "", ""])[1:3]
+        out[k] = {"num": num, "anio": anio, "tema": v.get("t", ""), "resumen": v.get("rs", "")}
+    return out
+
+
 MESES_CORTOS = "ene. feb. mar. abr. may. jun. jul. ago. sep. oct. nov. dic.".split()
 
 
@@ -145,7 +155,7 @@ def datos_correo(entradas: list[dict]) -> dict:
     doc_ids, n_doc = junta("doctrina_ids", "doctrina_nuevos")
     jur_ids, n_jur = junta("jurisprudencia_ids", "jurisprudencia_nuevas")
     ctcp_ids, n_ctcp = junta("ctcp_ids", "ctcp_nuevos")
-    fd, fj, fc = fichas("doctrina", set(doc_ids)), fichas("jurisprudencia", set(jur_ids)), fichas("ctcp", set(ctcp_ids))
+    fd, fj, fc = fichas("doctrina", set(doc_ids)), fichas("jurisprudencia", set(jur_ids)), fichas_ctcp(set(ctcp_ids))
     ver = SITIO + "index.html?ver="
     doctrina = [dict(id=k, rotulo=x.get("rotulo", ""), fecha=x.get("fecha", ""), tema=x.get("tema", ""), archivo=x.get("archivo", ""),
                      url=ver + k) for k, x in fd.items()]
