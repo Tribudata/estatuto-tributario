@@ -530,6 +530,26 @@
 "trib": 9,
 "con_texto": true
 },
+"t-2014-154": {
+"id": "t-2014-154",
+"anio": 2014,
+"num": "154",
+"fecha": "2014-09-15",
+"tema": "VINCULADOS ECONÓMICOS",
+"resumen": "",
+"consulta": "",
+"respuesta": "Damos respuesta a su pregunta No 2 en los siguientes términos: en el marco jurídico colombiano no existe la definición del término \"vinculado económico\". En efecto, ni en la Ley 222 de 1.995, ni en la Ley 550 de 1.999, ni en sus decretos reglamentarios, se encuentra la definición de tal término. Sin embargo, hay referencia al término \"vínculo ”, \"vinculado\" o “vinculación”, por ejemplo, en los articulos 28, 30 y 31 de la Ley 222 de 1.995, el parágrafo tercero del artículo 6”, el artículo 20 y el artículo 44 de la Ley 550 de 1.999, y el artículo 15 del Decreto 2650 de 1993. A una pregunta en el mismo sentido, la Superintedencia de Sociedades se ha pronunciado en varias oportunidades, por lo que a continuación transcribimos algunos apartados del concepto 220-034869 del 25 de mayo de 2012: “Así respecto de concepto de “Vinculado económico” se tiene que el término como tal no se encuentra actualmente definido por la legislación colombiana. Sin embargo, es usual dentro del ámbito comercial y jurídico colombiano que por \"vinculado económico\" se identifique a los sujetos que forman parte de situaciones de control o de grupo empresarial, en los términos de los artículos 26, 27 y 28 de la Ley 222 de 1.995, los cuales tienen unos eféctos especialmente regulados en la mencionada Ley. En tal sentido, un accionista no sería un vinculado económico si no reúne ninguno de los requisitos exigidos en el mencionado artículo 28 para la configuración del grupo empresarial,” Por otra parte, habría una definición más amplia del término \"vinculado económico”, si para el efecto se acude al significado común de la expresión. De lo dispuesto por el Diccionario de la Lengua Española de la Real Academia Española, Vigésima Segunda Edición, se encuentra que la definición del término \"vínculo\" es …",
+"ponente": "Gustavo Serrano Amaya",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=ff8b92b4-6b9f-4153-9e01-0c774e5e8858",
+"menciones": [],
+"otras": [
+"Decreto 2650 de 1993 (PUC)",
+"Ley 43 de 1990"
+],
+"traslado": false,
+"trib": 7,
+"con_texto": true
+},
 "t-2014-329": {
 "id": "t-2014-329",
 "anio": 2014,
@@ -550,6 +570,48 @@
 ],
 "traslado": false,
 "trib": 21,
+"con_texto": true
+},
+"t-2014-237": {
+"id": "t-2014-237",
+"anio": 2014,
+"num": "237",
+"fecha": "2014-08-27",
+"tema": "ÁMBITO DE APLICACIÓN DEL DECRETO 2706 DE 2012",
+"resumen": "",
+"consulta": "“Al Instituto Distrital de la Participación y Acción Comunal le surgen los siguientes interrogantes: 1. ¿Es de obligatorio cumplimiento la implementación de las NIF para las Juntas de Acción Comunal teniendo en cuenta la naturaleza de las mismas, el cual es normado por la ley 743 de 2002, Artículo 57, el Decreto 2350 de 2003 capitulo 11, articulo 27? 2. ¿Se pueden enmarcar dentro del rango del grupo 3 Micro Empresas, dado que cumplen con la condición de tener contabilidad simplificada y se ajustan al Artículo 499 del Estatuto Tributario? 3. ¿El IDPAC deberá capacitar a las JAC en la aplicación de las NIIF y seguir el cronograma de adopción e implementación de las mismas? 4. ¿De ser así la contaduría (sic), General de la Nación capacita nuestros contadores en el manejo e implementación de las NIF?”",
+"respuesta": "correspondan a un caso particular, según lo dispuesto en el artículo 33 de la Ley 43 de 1990, el cual dispone que es función del Consejo Técnico de la Contaduria Pública pronunciarse sobre la legislación relativa a la aplicación de los principios de contabilidad y el ejercicio de la profesión. 1.- El artículo 2 de la Ley 1314 de 2009, por la cual se regulan los principios y normas de contabilidad e información financiera y de aseguramiento de información aceptados en Colombia, señala los obligados a adoptar el nuevo marco regulatorio así: “ARTÍCULO 20, AMBITO DE APLICACIÓN. La presente ley aplica a todas las personas naturales y jurídicas que, de acuerdo con la normatividad vigente, estén obligadas a llevar contabilidad, así como a los contadores públicos, funcionarios y demás personas encargadas de la preparación de estados financieros y otra información financiera, de su promulgación y aseguramiento.(....) En desarrollo de programas de formalización empresarial o por razones de política de desarrollo empresarial, el Gobierno establecerá normas de contabilidad y de información financiera para las microempresas, sean personas jurídicas o naturales, que cumplan los requisitos establecidos en los numerales del artículo 499 del Estatuto Tributario. PARÁGRAFO. Deberán sujetarse a esta ley y a las normas que se expidan con base en ella, quienes sin estar obligados a observarla pretendan hacer valer su información como prueba.” (El resaltado es nuestro) Como se puede observar, la adopción de los nuevos marcos técnicos de contabilidad e información financiera son de obligatoria observancia para todos los obligados a llevar contabilidad y para todos aquellos que sin estar obligados pretendan hacer valer su información como prueba. 2.- Las caracteristicas para determinar si una …",
+"ponente": "GSC",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=bb170cf6-1b75-47b4-ac0f-9551fb999649",
+"menciones": [
+"et:499"
+],
+"otras": [
+"Ley 1314 de 2009",
+"Ley 43 de 1990"
+],
+"traslado": false,
+"trib": 2,
+"con_texto": true
+},
+"t-2014-152": {
+"id": "t-2014-152",
+"anio": 2014,
+"num": "152",
+"fecha": "2014-08-27",
+"tema": "REGISTRO CONTABLE EN UNA VENTA",
+"resumen": "",
+"consulta": "“Muy buenos días, solicito el favor de colaborarme con un concepto sobre el manejo de las agencias de viaje, pues tengo la siguiente inquietud: Empresa XXX es el mandante, Empresa YYY es el mandatario, empresa ZZZ es una entidad del estado; la empresa YYY realiza un Avance o anticipo sobre contrato a la empresa XXX por valor de $ 10.000.000; la empresa XXX vende a la empresa YYY los ticketes a un precio $ 700.000, mas costo administrativo, más IVA; la empresa YYY realiza un contrato con la empresa ZZZ y esos mismos ticketes los ofrecen en $ 1.000.000, mas costos administrativos y más IVA; ahora mis preguntas son las siguientes: 1 La empresa ZZZ me pide que le realice la factura, por el valor de $ 1.000.000 más costos administrativos, más IVA; realmente mi ingreso es por $ 300.000, ¿entonces como realizo esa factura? 2 Los ticketes los realiza la empresa XXX a nombre de la empresa ZZZ, la consignación del $ 1.000.000 más costos administrativo, (sic), más IVA la realizan en Bancos de la empresa YYY, entonces si los tickets salen a nombre de empresa ZZZ y la consignación la realizan a la empresa YY Y, como realizaría el registro contable y como realizaría la factura la empresa YY Y.",
+"respuesta": "que es función del Consejo Técnico de la Contaduria Pública pronunciarse sobre la legislación relativa a la aplicación de los principios de contabilidad y el ejercicio de la profesión. 1 En relación con la primera consulta debemos indicar que no está claro a que se refiere el consultante con el término “realizar la factura”. Si se trata de cómo se elabora la factura, debemos indicar que ésta no es función del Consejo Técnico de la Contaduría Pública, según lo establecido en el precitado artículo 33 de la Ley 43 de 1990. 2 Aunque la información suministrada por el peticionario no es lo suficientemente explicita, entendemos que la consignación que realiza la empresa ZZZ, del millón de pesos más los costos administrativos más el IVA, se realiza en una cuenta de la empresa YYY, puesto que es esta última la que realiza la venta a la empresa ZZZ. Interpretando que la empresa YYY no está actuando como agencia de la empresa XXX, sugerimos que el tratamiento contable de la empresa YYY sería el siguiente: Ingreso por venta XXX IVA por Pagar XXX Cuentas por cobrar XXX No hacemos mención a ningún tipo de retención por cuanto no se conoce el régimen fiscal al que pertenece cada una de las figurativas empresas referidas por el peticionario. De otra parte, cabe anotar que con la entrada de! nuevo marco técnico normativo de información financiera en virtud de la Ley 1314 de 2009 y sus decretos reglamentarios, la entidad objeto de la consulta, debe ser clasificada en uno de los tres grupos definidos para la convergencia a estándares internacionales y, en este sentido, deberá aplicar el cronograma y los criterios definidos en los mismos decretos, según corresponda Cordialmente, $. La Yi di Nu WILMAR Psico Lay O",
+"ponente": "GSC",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=45eb0b33-e7a1-4bc0-a0d4-cb8fdac5d31b",
+"menciones": [],
+"otras": [
+"Ley 1314 de 2009",
+"Ley 43 de 1990"
+],
+"traslado": false,
+"trib": 6,
 "con_texto": true
 },
 "t-2014-216": {
@@ -583,6 +645,49 @@
 "ponente": "GSC",
 "url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=7844ff89-021d-4f17-bb67-1a467479477f",
 "menciones": [],
+"otras": [
+"Ley 43 de 1990"
+],
+"traslado": false,
+"trib": 4,
+"con_texto": true
+},
+"t-2014-166": {
+"id": "t-2014-166",
+"anio": 2014,
+"num": "166",
+"fecha": "2014-08-21",
+"tema": "OBLIGADOS A IMPLEMENTAR POLÍTICAS CONTABLES PARA MICROEMPRESAS Y/O PYMES",
+"resumen": "",
+"consulta": "“Una persona que en la actualidad tiene 79 años, presentó renta del ejercicio 2012 en el formulario 210 para personas naturales, no está obligada a llevar contabilidad y su patrimonio líquido en la actualidad es de $ 872.170.000 y sus ingresos son de $ 161.260.000, ¿esta persona tiene la obligación de implementar políticas contables?, donde los ingresos solo provienen de arriendos de vivienda y locales”",
+"respuesta": "Una persona natural, que no ejerza actividades de comercio o actividades mercantiles, así pertenezca al régimen simplificado, no está obligada a implementar el nuevo marco técnico normativo de contabilidad para las microempresas. No obstante lo anterior, una persona natural podría voluntariamente llevar contabilidad, para que esta sirva como medio de prueba. La Ley 1314 de 2009, por la cual se regulan los principios y normas de contabilidad e información financiera y de aseguramiento de información aceptados en Colombia, al referirse al ámbito de aplicación estableció lo siguiente: “ARTÍCULO 20. AMBITO DE APLICACIÓN. La presente ley aplica a todas las personas naturales y jurídicas que, de acuerdo con la normatividad vigente, estén obligadas a llevar contabilidad, así como a los contadores públicos, funcionarios y demás personas encargadas de la preparación de estados financieros y otra información financiera, de su promulgación y aseguramiento.(...) En desarrollo de programas de formalización empresarial o por razones de política de desarrollo empresarial, el Gobierno establecerá normas de contabilidad y de información financiera para las microempresas, sean personas jurídicas o naturales, que cumplan los requisitos establecidos en los numerales del artículo 499 del Estatuto Tributario. PARÁGRAFO. Deberán sujetarse a esta ley y a las normas que se expidan con base en ella, quienes sín estar obligados a observarla pretendan hacer valer su información como prueba.” (El resaltado es nuestro) Por lo anterior, se entenderá que si el consultante no ejerce ninguna actividad de comercio, no estaria obligado a aplicar el nuevo marco técnico de contabilidad para microempresarios, a menos que en el futuro la quiera hacer valer como prueba.",
+"ponente": "GSC",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=fe4d2180-55ce-4359-b2d8-85df2ccfe404",
+"menciones": [
+"et:499"
+],
+"otras": [
+"Ley 1314 de 2009",
+"Ley 43 de 1990"
+],
+"traslado": false,
+"trib": 2,
+"con_texto": true
+},
+"t-2014-222": {
+"id": "t-2014-222",
+"anio": 2014,
+"num": "222",
+"fecha": "2014-08-21",
+"tema": "DEFINICIÓN DE LO QUE COMPRENDE UN TERCERO EN EL ÁMBITO DEL DESARROLLO E INFORMACIÓN CONTABLE",
+"resumen": "",
+"consulta": "“Muy respetuosamente me dirijo a esa entidad a efectos de que emita un concepto o una opinión, vinculante o no, de la definición de lo que comprende un tercero en el ámbito del desarrollo e información contable. A tal finalidad, es pertinente que haga las siguientes consideraciones: Un concepto o una definición, en este particular es de señalada importancia hoy cuando la DIAN ha expedido la Resolución número 000228 de 31 de octubre de 201 3, la cual implica un cambio enorme en la llamada “Información Exógena\" del año 2014. En efecto, hasta el 2013 la información fue establecida para los saldos de cuentas determinadas con énfasis en las de carácter acumulativo en un solo sentido de la partida doble; pero ahora nos ha involucrado en un trabajo más complejo por el deber de informar los movimientos y saldos de todas las cuentas, por terceros. Contiene la disposición citada muchos vacíos, incongruencias y falta de visión sobre las particularidades de los diferentes contribuyentes. Sin profundizar respecto a la legalidad de la Resolución citada es pertinente anotar que el artículo 631 del Estatuto Tributario, faculta para exigir la información de conceptos taxativamente enumerados en …",
+"respuesta": "En la actualidad no existe, desde el punto de vista contable, ninguna norma o doctrina que defina o conceptúe sobre el significado de lo que comprende en término “tercero”. Usualmente, el término “tercero” se ha utilizado desde la perspectiva fiscal y por los desarrolladores de software contable, para identificar una persona, natural o jurídica, que participa de manera indirecta en una transacción comercial. De otra parte, el diccionario de la Real Academia Española (RAE), dentro de las varias acepciones del término, define un tercero como: 4(...) 7. m. Persona que no es ninguna de dos o más de quienes se trata o que intervienen en un negocio de cualquier género.” Desde un punto de vista jurídico, la palabra tercero designa, en general, a una persona absolutamente extraña a las partes que celebran el contrato. Pero también designa a las personas que estando ligadas con las partes contratantes, no deben sufrir las consecuencias de los contratos que ellas celebren. Lo anterior significa que terceros son quienes no son parte en el contrato, quienes no estipulan el acuerdo, o bien cuando no hay contrato, quienes no son titulares de un derecho. La categoría de tercero compete también a quien, sin estar obligado, interviene en una relación ajena o ejercita un derecho ajeno, ya sea espontáneamente o en ejecución de una orden impartida (gestión de negocios o intervención subrogatoria) o cuando el tercero sustituye a otro, no en la titularidad de un derecho, sino en el ejercicio de una actividad. En conclusión, aunque no existe contablemente una definición oficial sobre el término “tercero”, si se encuentra en la literatura jurídica interpretaciones que en resumen establecen que corresponde considerar como terceros a aquellas personas que no posean vínculos jurídicos con los …",
+"ponente": "GSC",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=7e7b0166-a956-4b1c-ab35-bc300647b62e",
+"menciones": [
+"et:631"
+],
 "otras": [
 "Ley 43 de 1990"
 ],
@@ -648,6 +753,29 @@
 "trib": 21,
 "con_texto": true
 },
+"t-2014-118": {
+"id": "t-2014-118",
+"anio": 2014,
+"num": "118",
+"fecha": "2014-06-25",
+"tema": "OBLIGADOS A UTILIZAR EL MARCO TÉCNICO DE CONTABILIDAD PARA MICROEMPRESAS",
+"resumen": "",
+"consulta": "“En el marco de la modificación realizada al decreto 2706 del 2012, el Decreto 3019 del 2013 modificó el numeral 1.3 del capítulo 1 del marco técnico normativo para microempresas, el cual quedó como a continuación se transcribe. \"1.3 También deben aplicar el presente matco (sic), técnico normativo las personas naturales y . entidades formalizadas o: en proceso de formalización que cumplan con la totalidad de los requisitos establecidos en el artículo 499 del Estatuto Tributario y las normas que lo modifiquen o adicionen”. En este sentido, mi pregunta es la siguiente y se divide en dos partes. La primera parte es: La persona natural, que pertenece al régimen simplificado, según el Artículo 499 del E.T. deberá aplicar el marco técnico normativo del Decreto 2706 del 2012 incluso si se dedica a una actividad que, según el código de comercio no obligaría a la persona que la desarrolle a llevar contabilidad?, por ejemplo aquella persona natural que preste servicios relacionados con una profesión liberal, actividad que no se considera mercantil. Segunda parte: De la misma manera, que pasará con la persona natural que prestando servicios que si son actividad mercantil según el código de …",
+"respuesta": "Una persona natural, que no ejerza actividades de comercio o actividades mercantiles, así pertenezca al régimen simplificado, no está obligada a llevar contabilidad ni a implementar las NIF, según el marco de principios de contabilidad generalmente aceptados en Colombia. No obstante lo anterior, una persona natural - podría voluntariamente llevar contabilidad, para que esta sirva como medio de prueba. De acuerdo con el artículo 19 del Código de Comercio, son los comerciantes los que están obligados a llevar contabilidad; además, en el artículo 20 del Código de Comercio se especifican los actos mercantiles. La Ley 1314 de 2009, por la cual se regulan los principios y normas de contabilidad e información financiera y de aseguramiento de información aceptados en Colombia, señala los obligados a implementar los nuevos marcos técnicos normativos de contabilidad asi: “ARTÍCULO 20. AMBITO DE APLICACIÓN. La presente ley aplica a todas las personas naturales y jurídicas que, de acuerdo con la normatividad vigente, estén obligadas a llevar contabilidad, así como a los contadores públicos, funcionarios y demás personas encargadas de la preparación de estados financieros y otra información financiera, de su promulgación y aseguramiento.(...) En desarrollo de programas de formalización empresarial o por razones de política de desarrollo empresarial, el Gobierno establecerá normas de contabilidad y de información financiera para las microempresas, sean personas jurídicas o naturales, que cumplan los requisitos establecidos en los numerales del artículo 499 del Estatuto Tributario. PARÁGRAFO. Deberán sujetarse a esta ley y a las normas que se expidan con base en ella, quienes sín estar obligados a observarla pretendan hacer valer su información como prueba.” (El resaltado es nuestro) …",
+"ponente": "GSC",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=3ec67011-fdb0-4616-b8ae-ae1e227013c4",
+"menciones": [
+"et:499"
+],
+"otras": [
+"Ley 1314 de 2009",
+"Ley 43 de 1990",
+"Código de Comercio"
+],
+"traslado": false,
+"trib": 3,
+"con_texto": true
+},
 "t-2014-181": {
 "id": "t-2014-181",
 "anio": 2014,
@@ -690,6 +818,26 @@
 ],
 "traslado": false,
 "trib": 11,
+"con_texto": true
+},
+"t-2014-184": {
+"id": "t-2014-184",
+"anio": 2014,
+"num": "184",
+"fecha": "2014-05-21",
+"tema": "DESCUENTOS",
+"resumen": "",
+"consulta": "“Con el fin de tener precisión sobre algunos aspectos de tipo fiscal respetuosamente me permito presentar a Ustedes, algunos interrogantes: sobre los cuales en algunos momentos en mi calidad de asesor de empresas de turismo, he encontrado controversia en su aplicación; sobre los cuales espero me puedan brindar sus razonados conceptos: 1. ¿Qué sucede cuando una empresa tiene por política otorgar descuentos y no comisiones a sus clientes? Que criterio tiene la administración sobre el descuento? 2. ¿Qué implicaciones fiscales tiene para una Mayorista otorgar descuentos y no comisiones? 3. ¿Qué implicaciones fiscales tiene para la minorista aceptar descuentos y que tratamiento contable ha de darle? 4. La Comisión se grava con IVA, salvo en algunas excepciones tacitas. ¿Para cumplir con la norma “tributaria en materia de ingresos, en ambos casos se debe facturar la comisión? ¿En caso de comisión exenta de IVA, obliga registra retención en la fuente sobre el Ingreso? 6. Una Agencia Mayorista tiene registrado el asiento de sus negocios en Bogotá, vende servicios turísticos en San Andrés y/o Leticia que son exentos de IVA. Sobre la venta pagan comisión al minorista. ¿Esta comisión sobre …",
+"respuesta": "En relación con las preguntas del consultante, se procede a responder parcialmente la pregunta No. 3 puesto que es de la competencia del Consejo Técnico de la Contaduría Pública (CTCP). En primera instancia, vale la pena aclarar que existen dos clases de descuentos el comercial y el condicionado, el descuento comercial no se reconoce contablemente puesto que figura en la factura y el valor que se contabiliza es el valor neto de la factura. El descuento condicionado, es un descuento que depende de las políticas de la empresa hacia los clientes y se hará efectivo en el momento en que se cumplan las condiciones exigidas para su otorgamiento; en ese momento, se llevará a la contabilidad como un menor valor del servicio turístico adquirido. Cabe anotar que con la entrada del nuevo marco técnico normativo de información Financiera en virtud de la Ley 1314 de 2009 y sus decretos reglamentarios, la entidad objeto de la consulta, debe ser clasificada en uno de los tres grupos definidos para la convergencia a estándares internacionales y en este sentido, deberá aplicar el cronograma y los criterios definidos en los mismos decretos, según corresponda.",
+"ponente": "Daniel Sarmiento P",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=a9270be6-5c54-4b6b-b8bf-cec2dcbd02a2",
+"menciones": [],
+"otras": [
+"Ley 1314 de 2009",
+"Ley 43 de 1990"
+],
+"traslado": false,
+"trib": 7,
 "con_texto": true
 },
 "t-2014-33": {
@@ -782,6 +930,27 @@
 "trib": 13,
 "con_texto": true
 },
+"t-2014-133": {
+"id": "t-2014-133",
+"anio": 2014,
+"num": "133",
+"fecha": "2014-04-23",
+"tema": "UNIONES TEMPORALES Y CONSORCIOS NIIF",
+"resumen": "",
+"consulta": "“Por medio del presente documento y con el ánimo de aclarar dudas con relación a la referencia solicito me puedan orientar en el manejo e indicar si estas entidades deberán aplicar el proceso de convergencia a estándares internacionales de información financiera y llevar su contabilidad de acuerdo a la normatividad vigente, lo anterior ya que se genera la duda por cuanto estas entidades no se consideran personas jurídicas como lo indica el Consejo de Estado mediante fallo de fecha 23 de julio de 1987 en el cual se indica: “El consorcio no genera una nueva sociedad mercantil, porque al no estar constituida con todos los requisitos legales, no forma una persona jurídica distinta de los socios individualmente considerados (C. Co. artículo 98). Por similares razones tampoco es una sociedad irregular (C. Co. artículo. 500). Tampoco es una sociedad de hecho en definición legal, y por esta misma razón, carece de personería jurídica (C. Co. artículos. 98 y 499). Ni la ley lo considera cuenta en participación, que además, carece de personería jurídica (C. Co. artículo. 509)”. La conformación de los consorcios y las uniones temporales, normalmente se establece por el mismo término de …",
+"respuesta": "Al no existir una disposición legal que obligue a las uniones temporales y consorcios a llevar contabilidad, no están obligadas a aplicar los nuevos marcos técnicos normativos, sin embargo, si pretenden hacer valer su información como medio de prueba deberán sujetarse a la Ley 1314 de 2009. Adicionalmente, se aclara que en el caso de no aplicar el marco técnico normativo, los consorciados o miembros de la unión temporal obligados a llevar contabilidad deberán incluir los valores que reciben por su participación según el marco técnico normativo que les corresponda. Por lo anterior, si las uniones temporales o consorcios deciden acogerse a lo establecido en la Ley 1314 de 2009, al clasificarse en alguno de los 3 grupos definidos para la convergencia a estándares internacionales de información financiera, deberán validar la situación de la entidad considerando los requisitos de clasificación contemplados en los decretos reglamentarios de la Ley 1314 de 2009. Cabe recordar que para conocer si la entidad pertenece al Grupo 1 se debe evaluar si cumple con los literales a) Ó b) del artículo 1 del Decreto 2784 de 2012, modificado por el Decreto 3024 de 2013; si no los cumple, debe llegar a cumplir con alguno de los requisitos contenidos en el literal c), en términos de empleados o de activos. Si cumple alguno de estos requisitos, de manera necesaria debe cumplir alguna de las condiciones relativas a las relaciones de inversión y operaciones de comercio exterior citadas en este literal. . Por consiguiente, la entidad pertenecerá al Grupo 1 si cumple con los requisitos establecidos en el artículo 1 del Decreto 2784 de 2012 modificado por el Decreto 3024 de 2013; de no ser así, se clasificaría dentro del Grupo 2 Ó 3 según los decretos 3022 de 2013 ó 2706 de 2012 modificado por el …",
+"ponente": "Daniel Sarmiento P",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=e82344a1-13e8-487a-83ca-4e551949f015",
+"menciones": [
+"et:774"
+],
+"otras": [
+"Ley 1314 de 2009"
+],
+"traslado": false,
+"trib": 6,
+"con_texto": true
+},
 "t-2014-123": {
 "id": "t-2014-123",
 "anio": 2014,
@@ -818,6 +987,25 @@
 ],
 "traslado": false,
 "trib": 6,
+"con_texto": true
+},
+"t-2014-103": {
+"id": "t-2014-103",
+"anio": 2014,
+"num": "103",
+"fecha": "2014-03-28",
+"tema": "REGISTRO DE LAS VENTAS EN FRANQUICIAS",
+"resumen": "",
+"consulta": "",
+"respuesta": "1. ¿Es franquicia comercial o de distribución de un producto? Las características mencionadas por el consultante no están relacionadas con un contrato de franquicia. No es clara la consulta en la descripción del tipo de contrato, pues en la comunicación se habla de un contrato de franquicia comercial donde el franquiciado es quien factura, pero el franquiciador es quien emite la factura y que de estos ingresos el franquiciado recibe un porcentaje del 44%. Dado que no existe claridad en la descripción del tipo de contrato por parte del consultante, el CTCP no puede responder si el negocio planteado por el consultante es un contrato de franquicia comercial o de distribución de productos, por lo cual el consultante debe revisar las condiciones del contrato suscrito entre las partes. Para mayor claridad, a continuación se describen las características de tres tipos de contrato, el de franquicia, el de distribución y el de mercancía en consignación. e Elfranquiciador es el propietario de la marca + El franquiciado obtiene una la licencia para explotar la marca del franquiciador que le permite mercadear un producto o prestar un servicio bajo el nombre o marca del franquiciador, en establecimientos de comercio de su propiedad, sin vínculos de subordinación con el franquiciador. + El franquiciado paga al franquiciador una suma de dinero al momento de recibir la franquicia y unas regalías periódicas de acuerdo a lo pactado en el contrato de franquicia. + El contrato de franquicia le permite al franquiciado usar el nombre, los colores, la publicidad, los procedimientos, lo estándares del franquicia respecto a la marca y a recibir y usar los conocimientos del franquiciador en su establecimiento de comercio. + Elfranquiciado se compromete a proyectar la misma imagen corporativa …",
+"ponente": "Wilmar Franco Franco",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=1f61bfd2-3dcb-4d79-b42c-fca15533adbd",
+"menciones": [],
+"otras": [
+"Ley 1314 de 2009"
+],
+"traslado": false,
+"trib": 16,
 "con_texto": true
 }
 }
