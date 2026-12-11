@@ -2081,7 +2081,7 @@ else {
 function insRow131()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Art&iacute;culo modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#18' >18</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#28' >28</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2027 y siguientes, para reporte a partir del a&ntilde;o calendario 2028. &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_19059_2026.htm#0' >19059</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table131').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table131').insertRow(0);
@@ -2097,7 +2097,7 @@ else {
 function insRow132()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>ART&Iacute;CULO 1.3.8.3.1. INFORMACI&Oacute;N DE DONACIONES RECIBIDAS Y CERTIFICADAS POR LAS ENTIDADES NO CONTRIBUYENTES. En cumplimiento de lo definido en el <A href='decreto_1625_2016.htm#1.2.1.4.4' >1.2.1.4.4</A>. del Decreto n&uacute;mero 1625 de 2016 &Uacute;nico Reglamentario en Materia Tributaria las entidades se&ntilde;aladas en los art&iacute;culos <A href='estatuto_tributario.htm#22' >22</A> y <A href='estatuto_tributario.htm#23' >23</A> del Estatuto Tributario deber&aacute;n informar las donaciones recibidas, que fueron debidamente certificadas a los donantes, conforme con los par&aacute;metros establecidos en las especificaciones t&eacute;cnicas del Formato 2575 versi&oacute;n 1, de la siguiente manera:</p><p>1. Forma de la donaci&oacute;n certificada.</p><p>2. Monto de la donaci&oacute;n certificada.</p><p>3. Tipo de persona donante.</p><p>4. Tipo de documento del donante.</p><p>5. N&uacute;mero de identificaci&oacute;n del donante.</p><p>6. Nombres y apellidos o raz&oacute;n social del donante.</p><p>Si una misma persona natural o jur&iacute;dica ha efectuado donaciones en diferentes formas, debe relacionar al donante tantas veces como formas de donaci&oacute;n haya efectuado.</p><p>La informaci&oacute;n se debe reportar de acuerdo con la siguiente codificaci&oacute;n seg&uacute;n correspondan, de la siguiente manera:</p><p>FORMA DE LA DONACI&Oacute;N CERTIFICADA</p><p>C&oacute;digo	Descripci&oacute;n</p><p>1	Efectivo</p><p>2	T&iacute;tulos valores</p><p>3	Bienes inmuebles</p><p>4	Bienes muebles</p><p>5	Bienes intangibles</p><p>6	Otros</p><p>TIPO DE PERSONA DONANTE</p><p>C&oacute;digo	Descripci&oacute;n</p><p>1	Persona Jur&iacute;dica</p><p>2	Persona Natural</p><p>(Art&iacute;culo <A href='resolucion_dian_0162_2023.htm#61' >61</A>, Resoluci&oacute;n 162 de 2023)</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Art&iacute;culo modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#18' >18</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#28' >28</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2027 y siguientes, para reporte a partir del a&ntilde;o calendario 2028. &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table132').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table132').insertRow(0);
@@ -2113,7 +2113,7 @@ else {
 function insRow133()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Art&iacute;culo modificado por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#21' >21</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>ART&Iacute;CULO 1.3.8.3.1. INFORMACI&Oacute;N DE DONACIONES RECIBIDAS Y CERTIFICADAS POR LAS ENTIDADES NO CONTRIBUYENTES. En cumplimiento de lo definido en el <A href='decreto_1625_2016.htm#1.2.1.4.4' >1.2.1.4.4</A>. del Decreto n&uacute;mero 1625 de 2016 &Uacute;nico Reglamentario en Materia Tributaria las entidades se&ntilde;aladas en los art&iacute;culos <A href='estatuto_tributario.htm#22' >22</A> y <A href='estatuto_tributario.htm#23' >23</A> del Estatuto Tributario deber&aacute;n informar las donaciones recibidas, que fueron debidamente certificadas a los donantes, conforme con los par&aacute;metros establecidos en las especificaciones t&eacute;cnicas del Formato 2575 versi&oacute;n 1, de la siguiente manera:</p><p>1. Forma de la donaci&oacute;n certificada.</p><p>2. Monto de la donaci&oacute;n certificada.</p><p>3. Tipo de persona donante.</p><p>4. Tipo de documento del donante.</p><p>5. N&uacute;mero de identificaci&oacute;n del donante.</p><p>6. Nombres y apellidos o raz&oacute;n social del donante.</p><p>Si una misma persona natural o jur&iacute;dica ha efectuado donaciones en diferentes formas, debe relacionar al donante tantas veces como formas de donaci&oacute;n haya efectuado.</p><p>La informaci&oacute;n se debe reportar de acuerdo con la siguiente codificaci&oacute;n seg&uacute;n correspondan, de la siguiente manera:</p><p>FORMA DE LA DONACI&Oacute;N CERTIFICADA</p><p>C&oacute;digo	Descripci&oacute;n</p><p>1	Efectivo</p><p>2	T&iacute;tulos valores</p><p>3	Bienes inmuebles</p><p>4	Bienes muebles</p><p>5	Bienes intangibles</p><p>6	Otros</p><p>TIPO DE PERSONA DONANTE</p><p>C&oacute;digo	Descripci&oacute;n</p><p>1	Persona Jur&iacute;dica</p><p>2	Persona Natural</p><p>(Art&iacute;culo <A href='resolucion_dian_0162_2023.htm#61' >61</A>, Resoluci&oacute;n 162 de 2023)</p> </td></tr></tbody>";
 var z=document.getElementById('Table133').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table133').insertRow(0);
@@ -2129,7 +2129,7 @@ else {
 function insRow134()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>ART&Iacute;CULO 1.3.8.4.1. Los responsables del Impuesto Nacional al Carbono definidos en el art&iacute;culo <A href='ley_1819_2016.htm#221' >221</A> de la Ley 1819 de 2016, de acuerdo con lo establecido en el art&iacute;culo <A href='decreto_1625_2016.htm#1.5.5.8' >1.5.5.8</A>. del Decreto n&uacute;mero 1625 de 2016 &Uacute;nico Reglamentario en Materia Tributaria, deber&aacute;n presentar la siguiente informaci&oacute;n en relaci&oacute;n con la documentaci&oacute;n que acompa&ntilde;a la solicitud de no causaci&oacute;n del impuesto por parte de los sujetos pasivos que certifiquen ser carbono neutro, conforme con los par&aacute;metros establecidos en las especificaciones t&eacute;cnicas del Formato 2574 versi&oacute;n 2, de la siguiente manera:</p><p>1. Tipo de documento del sujeto pasivo del Impuesto al Carbono.</p><p>2. N&uacute;mero de identificaci&oacute;n del sujeto pasivo del Impuesto al Carbono.</p><p>3. Nombre o raz&oacute;n Social del sujeto pasivo del Impuesto al Carbono.</p><p>4. Direcci&oacute;n, departamento, municipio y pa&iacute;s del sujeto pasivo del Impuesto al Carbono.</p><p>5. Cantidad de combustible f&oacute;sil sobre la que se hace efectiva la no causaci&oacute;n del Impuesto al Carbono.</p><p>6. Unidad de medida en la que se expresa la cantidad de combustible sobre la que se hace efectiva la no causaci&oacute;n del Impuesto al Carbono.</p><p>7. Equivalencia en toneladas de di&oacute;xido de carbono (ton CO2) del combustible sobre el que se hace efectiva la no causaci&oacute;n del Impuesto al Carbono.</p><p>8. Nombre de la iniciativa de mitigaci&oacute;n de GEI.</p><p>9. Tipo de documento del titular de la iniciativa de mitigaci&oacute;n.</p><p>10. N&uacute;mero de identificaci&oacute;n del titular de la iniciativa de mitigaci&oacute;n.</p><p>11. Cantidad de reducciones de emisiones o remociones de GEI canceladas expresadas en TON CO2.</p><p>12. A&ntilde;o dentro del cual se generaron las reducciones de emisiones o remociones de GEI canceladas.</p><p>13. Serial inicial emisiones canceladas.</p><p>14. Serial final emisiones canceladas.</p><p>15. Tipo de documento del organismo verificador.</p><p>16. N&uacute;mero de identificaci&oacute;n del organismo verificador.</p><p>17. Raz&oacute;n Social del organismo verificador.</p><p>La unidad de medida en la que se expresa la Cantidad de combustible f&oacute;sil sobre la que se hace efectiva la no causaci&oacute;n del Impuesto al Carbono podr&aacute; expresarse en las siguientes unidades de medida:</p><p><IMG SRC='../graficas/resolucion_dian_0227_2025_obj_9.gif' WIDTH='211' HEIGHT='60'/></p><p>PAR&Aacute;GRAFO. Los seriales de emisiones canceladas deben corresponder con los consignados en el Registro Nacional de Reducci&oacute;n de Emisiones de Gases de Efecto Invernadero (GEI) - RENARE.</p><p>(Art&iacute;culo <A href='resolucion_dian_0162_2023.htm#62' >62</A>, Resoluci&oacute;n 162 de 2023) &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Art&iacute;culo modificado por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#21' >21</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table134').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table134').insertRow(0);
@@ -2145,7 +2145,7 @@ else {
 function insRow135()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>&lt;1&gt; Plazos para el reporte de la informaci&oacute;n del a&ntilde;o gravable 2025, respecto de los Grandes Contribuyentes cuyos &uacute;ltimos d&iacute;gitos del NIT sean 1, 2 o 3 modificado por el art&iacute;culo <A href='resolucion_dian_0012_2026.htm#4' >4</A> de la Resoluci&oacute;n 12 de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>ART&Iacute;CULO 1.3.8.4.1. Los responsables del Impuesto Nacional al Carbono definidos en el art&iacute;culo <A href='ley_1819_2016.htm#221' >221</A> de la Ley 1819 de 2016, de acuerdo con lo establecido en el art&iacute;culo <A href='decreto_1625_2016.htm#1.5.5.8' >1.5.5.8</A>. del Decreto n&uacute;mero 1625 de 2016 &Uacute;nico Reglamentario en Materia Tributaria, deber&aacute;n presentar la siguiente informaci&oacute;n en relaci&oacute;n con la documentaci&oacute;n que acompa&ntilde;a la solicitud de no causaci&oacute;n del impuesto por parte de los sujetos pasivos que certifiquen ser carbono neutro, conforme con los par&aacute;metros establecidos en las especificaciones t&eacute;cnicas del Formato 2574 versi&oacute;n 2, de la siguiente manera:</p><p>1. Tipo de documento del sujeto pasivo del Impuesto al Carbono.</p><p>2. N&uacute;mero de identificaci&oacute;n del sujeto pasivo del Impuesto al Carbono.</p><p>3. Nombre o raz&oacute;n Social del sujeto pasivo del Impuesto al Carbono.</p><p>4. Direcci&oacute;n, departamento, municipio y pa&iacute;s del sujeto pasivo del Impuesto al Carbono.</p><p>5. Cantidad de combustible f&oacute;sil sobre la que se hace efectiva la no causaci&oacute;n del Impuesto al Carbono.</p><p>6. Unidad de medida en la que se expresa la cantidad de combustible sobre la que se hace efectiva la no causaci&oacute;n del Impuesto al Carbono.</p><p>7. Equivalencia en toneladas de di&oacute;xido de carbono (ton CO2) del combustible sobre el que se hace efectiva la no causaci&oacute;n del Impuesto al Carbono.</p><p>8. Nombre de la iniciativa de mitigaci&oacute;n de GEI.</p><p>9. Tipo de documento del titular de la iniciativa de mitigaci&oacute;n.</p><p>10. N&uacute;mero de identificaci&oacute;n del titular de la iniciativa de mitigaci&oacute;n.</p><p>11. Cantidad de reducciones de emisiones o remociones de GEI canceladas expresadas en TON CO2.</p><p>12. A&ntilde;o dentro del cual se generaron las reducciones de emisiones o remociones de GEI canceladas.</p><p>13. Serial inicial emisiones canceladas.</p><p>14. Serial final emisiones canceladas.</p><p>15. Tipo de documento del organismo verificador.</p><p>16. N&uacute;mero de identificaci&oacute;n del organismo verificador.</p><p>17. Raz&oacute;n Social del organismo verificador.</p><p>La unidad de medida en la que se expresa la Cantidad de combustible f&oacute;sil sobre la que se hace efectiva la no causaci&oacute;n del Impuesto al Carbono podr&aacute; expresarse en las siguientes unidades de medida:</p><p><IMG SRC='../graficas/resolucion_dian_0227_2025_obj_9.gif' WIDTH='211' HEIGHT='60'/></p><p>PAR&Aacute;GRAFO. Los seriales de emisiones canceladas deben corresponder con los consignados en el Registro Nacional de Reducci&oacute;n de Emisiones de Gases de Efecto Invernadero (GEI) - RENARE.</p><p>(Art&iacute;culo <A href='resolucion_dian_0162_2023.htm#62' >62</A>, Resoluci&oacute;n 162 de 2023) &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table135').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table135').insertRow(0);
@@ -2161,7 +2161,7 @@ else {
 function insRow136()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Par&aacute;grafo modificado por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#22' >22</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>&lt;1&gt; Plazos para el reporte de la informaci&oacute;n del a&ntilde;o gravable 2025, respecto de los Grandes Contribuyentes cuyos &uacute;ltimos d&iacute;gitos del NIT sean 1, 2 o 3 modificado por el art&iacute;culo <A href='resolucion_dian_0012_2026.htm#4' >4</A> de la Resoluci&oacute;n 12 de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table136').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table136').insertRow(0);
@@ -2177,7 +2177,7 @@ else {
 function insRow137()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>PAR&Aacute;GRAFO 6o. La informaci&oacute;n de que tratan los Art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.3.12.9' >1.3.12.9</A> a Art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.3.12.16' >1.3.12.16</A> de la presente resoluci&oacute;n correspondiente a las entidades que expiden certificados, calificaciones u otros actos administrativos expedidos, podr&aacute; ser presentada de manera voluntaria respecto de los a&ntilde;os gravables 2021, 2022, 2023 y 2024 en los plazos de entrega de informaci&oacute;n del a&ntilde;o gravable 2025, es decir en el a&ntilde;o calendario 2026. La informaci&oacute;n correspondiente a los a&ntilde;os gravables 2025 y siguientes se reportar&aacute; obligatoriamente en los plazos previstos en este art&iacute;culo.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Par&aacute;grafo modificado por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#22' >22</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table137').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table137').insertRow(0);
@@ -2193,7 +2193,7 @@ else {
 function insRow138()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Par&aacute;grafo adicionado por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#22' >22</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>PAR&Aacute;GRAFO 6o. La informaci&oacute;n de que tratan los Art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.3.12.9' >1.3.12.9</A> a Art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.3.12.16' >1.3.12.16</A> de la presente resoluci&oacute;n correspondiente a las entidades que expiden certificados, calificaciones u otros actos administrativos expedidos, podr&aacute; ser presentada de manera voluntaria respecto de los a&ntilde;os gravables 2021, 2022, 2023 y 2024 en los plazos de entrega de informaci&oacute;n del a&ntilde;o gravable 2025, es decir en el a&ntilde;o calendario 2026. La informaci&oacute;n correspondiente a los a&ntilde;os gravables 2025 y siguientes se reportar&aacute; obligatoriamente en los plazos previstos en este art&iacute;culo.</p> </td></tr></tbody>";
 var z=document.getElementById('Table138').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table138').insertRow(0);
@@ -2225,7 +2225,7 @@ else {
 function insRow140()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Establece el art&iacute;culo <A href='resolucion_dian_0021_2026.htm#9' >9</A> de la Resoluci&oacute;n 21 de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial:</p><p><span class='i_aj'>'ART&Iacute;CULO <A href='resolucion_dian_0021_2026.htm#9' >9</A>o. PLAZOS EXTRAORDINARIOS. Para el reporte de la informaci&oacute;n del a&ntilde;o gravable 2025, se ampl&iacute;a el plazo previsto en el art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.3.9.1.3' >1.3.9.1.3</A>. de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, en los siguientes casos:</span></p><p><span class='i_aj'>9.1. El plazo para presentar los formatos 2839 V1 y 2840 V1, ser&aacute; hasta el 31 de agosto de 2026.</span></p><p><span class='i_aj'>9.2. El plazo para presentar el formato 2820 para quienes, estando obligados, lo hicieron sin el uso del Instrumento de Firma Electr&oacute;nica emitido por la DIAN o que no lo hicieron por las circunstancias t&eacute;cnicas expuestas en el considerando 5 de la presente resoluci&oacute;n, ser&aacute; hasta el 31 de julio de 2026. Los dem&aacute;s obligados a presentar el formato 2820 podr&aacute;n hacerlo hasta el 31 de agosto de 2026.</span></p><p><span class='i_aj'>9.3. El plazo para presentar los formatos 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834 y 2835 ser&aacute; hasta el 31 agosto de 2026.</span></p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Par&aacute;grafo adicionado por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#22' >22</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table140').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table140').insertRow(0);
@@ -2241,7 +2241,7 @@ else {
 function insRow141()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1219_2026.htm#0' >1219</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Establece el art&iacute;culo <A href='resolucion_dian_0021_2026.htm#9' >9</A> de la Resoluci&oacute;n 21 de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial:</p><p><span class='i_aj'>'ART&Iacute;CULO <A href='resolucion_dian_0021_2026.htm#9' >9</A>o. PLAZOS EXTRAORDINARIOS. Para el reporte de la informaci&oacute;n del a&ntilde;o gravable 2025, se ampl&iacute;a el plazo previsto en el art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.3.9.1.3' >1.3.9.1.3</A>. de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, en los siguientes casos:</span></p><p><span class='i_aj'>9.1. El plazo para presentar los formatos 2839 V1 y 2840 V1, ser&aacute; hasta el 31 de agosto de 2026.</span></p><p><span class='i_aj'>9.2. El plazo para presentar el formato 2820 para quienes, estando obligados, lo hicieron sin el uso del Instrumento de Firma Electr&oacute;nica emitido por la DIAN o que no lo hicieron por las circunstancias t&eacute;cnicas expuestas en el considerando 5 de la presente resoluci&oacute;n, ser&aacute; hasta el 31 de julio de 2026. Los dem&aacute;s obligados a presentar el formato 2820 podr&aacute;n hacerlo hasta el 31 de agosto de 2026.</span></p><p><span class='i_aj'>9.3. El plazo para presentar los formatos 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834 y 2835 ser&aacute; hasta el 31 agosto de 2026.</span></p> </td></tr></tbody>";
 var z=document.getElementById('Table141').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table141').insertRow(0);
@@ -2257,7 +2257,7 @@ else {
 function insRow142()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>&lt;4&gt; &#160;Especificaciones t&eacute;cnicas de los formatos 1004, 1005, 1013, 1022, 1023, 1026, 1159, 1481, 2273, 2274, 2275, 2276, 2277, 2279, 2575, 2631, 2683, 2821, 2822, 2834, 2835, 2839, 2854 y 2856 modificados; y especificaciones t&eacute;cnicas del formato 2624 adicionadas por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#19' >19</A> &#160;de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, las modificaciones introducidas por la Resoluci&oacute;n 33 de 2026 tendr&aacute;n aplicaci&oacute;n a partir del a&ntilde;o gravable que corresponda, seg&uacute;n la siguiente relaci&oacute;n de formatos:</p><p>2026 y siguientes: 1159v10, 2273v2, 1023v7, 2277v1, 1022v9, 2274v2, 1013v9, 1005v9, 2275v2, 1481v10, 2631v1, 2683v1, 2279v2, 2839v2, 2822v1,2854v1,2856v1, 2821v1.</p><p>2027 y siguientes: 1026v7, 1004v9, 2276v5, 2575v2, 2834v2, 2835v2</p><p>2028 y siguientes: 2624v1</p><p>&lt;3&gt; &#160;Especificaciones t&eacute;cnicas de los formatos 2839 y 2840 modificadas por el art&iacute;culo <A href='resolucion_dian_0021_2026.htm#1' >1</A> de la Resoluci&oacute;n 21 de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>&lt;2&gt; Especificaciones t&eacute;cnicas de los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834 y 2835 modificadas por el art&iacute;culo <A href='resolucion_dian_0012_2026.htm#1' >1</A> de la Resoluci&oacute;n 12 de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>&lt;1&gt; Especificaciones t&eacute;cnicas de los formatos 1001, 1005, 1647, 5247, 5248, 5249, 5250, 5251, 5252, 1476, 2574, 2823, 2824, 2825, 2829, y 2840 modificadas; y, formatos 2821, 2822, 2854 y 2856 adicionados por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1219_2026.htm#0' >1219</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table142').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table142').insertRow(0);
@@ -2273,7 +2273,7 @@ else {
 function insRow143()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>&lt;El texto original puede ser consultado en este <A href='resolucion_dian_2025-textos_derogados.htm#1.3.10.1' >enlace</A>&gt; </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>&lt;4&gt; &#160;Especificaciones t&eacute;cnicas de los formatos 1004, 1005, 1013, 1022, 1023, 1026, 1159, 1481, 2273, 2274, 2275, 2276, 2277, 2279, 2575, 2631, 2683, 2821, 2822, 2834, 2835, 2839, 2854 y 2856 modificados; y especificaciones t&eacute;cnicas del formato 2624 adicionadas por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#19' >19</A> &#160;de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, las modificaciones introducidas por la Resoluci&oacute;n 33 de 2026 tendr&aacute;n aplicaci&oacute;n a partir del a&ntilde;o gravable que corresponda, seg&uacute;n la siguiente relaci&oacute;n de formatos:</p><p>2026 y siguientes: 1159v10, 2273v2, 1023v7, 2277v1, 1022v9, 2274v2, 1013v9, 1005v9, 2275v2, 1481v10, 2631v1, 2683v1, 2279v2, 2839v2, 2822v1,2854v1,2856v1, 2821v1.</p><p>2027 y siguientes: 1026v7, 1004v9, 2276v5, 2575v2, 2834v2, 2835v2</p><p>2028 y siguientes: 2624v1</p><p>&lt;3&gt; &#160;Especificaciones t&eacute;cnicas de los formatos 2839 y 2840 modificadas por el art&iacute;culo <A href='resolucion_dian_0021_2026.htm#1' >1</A> de la Resoluci&oacute;n 21 de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>&lt;2&gt; Especificaciones t&eacute;cnicas de los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834 y 2835 modificadas por el art&iacute;culo <A href='resolucion_dian_0012_2026.htm#1' >1</A> de la Resoluci&oacute;n 12 de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>&lt;1&gt; Especificaciones t&eacute;cnicas de los formatos 1001, 1005, 1647, 5247, 5248, 5249, 5250, 5251, 5252, 1476, 2574, 2823, 2824, 2825, 2829, y 2840 modificadas; y, formatos 2821, 2822, 2854 y 2856 adicionados por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table143').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table143').insertRow(0);
@@ -2289,7 +2289,7 @@ else {
 function insRow144()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_10627_2026.htm#0' >10627</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>&lt;El texto original puede ser consultado en este <A href='resolucion_dian_2025-textos_derogados.htm#1.3.10.1' >enlace</A>&gt; </p> </td></tr></tbody>";
 var z=document.getElementById('Table144').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table144').insertRow(0);
@@ -2305,7 +2305,7 @@ else {
 function insRow145()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_10640_2025.htm#0' >10640</A> de 2025</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_10627_2026.htm#0' >10627</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table145').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table145').insertRow(0);
@@ -2321,7 +2321,7 @@ else {
 function insRow146()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Numerales 19 y 20 adicionados por el art&iacute;culo <A href='resolucion_dian_0012_2026.htm#2' >2</A> de la Resoluci&oacute;n 12 de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_10640_2025.htm#0' >10640</A> de 2025</p> </td></tr></tbody>";
 var z=document.getElementById('Table146').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table146').insertRow(0);
@@ -2337,7 +2337,7 @@ else {
 function insRow147()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Inciso adicionado por el art&iacute;culo <A href='resolucion_dian_0012_2026.htm#2' >2</A> de la Resoluci&oacute;n 12 de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Numerales 19 y 20 adicionados por el art&iacute;culo <A href='resolucion_dian_0012_2026.htm#2' >2</A> de la Resoluci&oacute;n 12 de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table147').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table147').insertRow(0);
@@ -2353,7 +2353,7 @@ else {
 function insRow148()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Tabla adicionada por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#24' >24</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Inciso adicionado por el art&iacute;culo <A href='resolucion_dian_0012_2026.htm#2' >2</A> de la Resoluci&oacute;n 12 de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table148').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table148').insertRow(0);
@@ -2369,7 +2369,7 @@ else {
 function insRow149()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Art&iacute;culo modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#20' >20</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#28' >28</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2027 y siguientes, para reporte a partir del a&ntilde;o calendario 2028. &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Tabla adicionada por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#24' >24</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table149').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table149').insertRow(0);
@@ -2385,7 +2385,7 @@ else {
 function insRow150()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_15945_2025.htm#0' >15945</A> de 2025</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Art&iacute;culo modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#20' >20</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#28' >28</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2027 y siguientes, para reporte a partir del a&ntilde;o calendario 2028. &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table150').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table150').insertRow(0);
@@ -2401,7 +2401,7 @@ else {
 function insRow151()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>ART&Iacute;CULO 1.3.12.7. INFORMACI&Oacute;N A REPORTAR POR PERSONAS JUR&Iacute;DICAS Y SUS ASIMILADAS Y ALGUNAS ENTIDADES NO CONTRIBUYENTES SE&Ntilde;ALADAS EN EL ART&Iacute;CULO 23 DEL ESTATUTO TRIBUTARIO, RELACIONADA CON LA DESTINACI&Oacute;N Y EJECUCI&Oacute;N DEL BENEFICIO NETO O EXCEDENTE. En virtud del art&iacute;culo <A href='estatuto_tributario.htm#631-3' >631-3</A> del Estatuto Tributario y los sujetos obligados a reportar informaci&oacute;n de que trata el numeral 5 del Art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.3.1.1' >1.3.1.1</A> de la presente resoluci&oacute;n que son considerados no contribuyentes declarantes de conformidad con el art&iacute;culo <A href='estatuto_tributario.htm#23' >23</A> del Estatuto Tributario que se relacionan a continuaci&oacute;n: sindicatos, asociaciones gremiales, fondos de empleados, fondos mutuos de inversi&oacute;n, las iglesias y confesiones religiosas reconocidas por el Ministerio del Interior o por la ley, sociedades o entidades de alcoh&oacute;licos an&oacute;nimos, siempre que en el a&ntilde;o gravable a reportar o en el a&ntilde;o gravable inmediatamente anterior, hayan obtenido ingresos brutos superiores a veinte mil Unidades de Valor Tributario (20.000 UVT), deber&aacute;n suministrar la informaci&oacute;n relacionada con la destinaci&oacute;n y ejecuci&oacute;n del beneficio o excedente neto y la informaci&oacute;n relacionada con los pagos o erogaciones de la ejecuci&oacute;n del beneficio neto o excedente durante el a&ntilde;o gravable, conforme con los par&aacute;metros establecidos en las especificaciones t&eacute;cnicas del Formato 2835 Versi&oacute;n 1, indicando la siguiente:</p><p>1. A&ntilde;o gravable en que se determina el beneficio neto o excedente. Corresponde al a&ntilde;o gravable anterior al informado.</p><p>2. Tipo de entidad informante.</p><p>3. Valor del beneficio neto o excedente.</p><p>4. Actividad que desarrolla el objeto social.</p><p>5. Valor del beneficio neto o excedente ejecutado en el a&ntilde;o siguiente a su determinaci&oacute;n.</p><p>6. Valor del beneficio neto o excedente pendiente de ejecutar.</p><p>Adicionalmente, deber&aacute;n informarse los apellidos y nombres o raz&oacute;n social, identificaci&oacute;n, direcci&oacute;n y pa&iacute;s de residencia o domicilio de cada una de las personas o entidades beneficiarias de los pagos o abonos en cuenta por la ejecuci&oacute;n de los excedentes incluida la compra de activos fijos o movibles y las retenciones en la fuente practicadas o asumidas a t&iacute;tulo de los impuestos sobre la Renta, IVA y Timbre.</p><p>PAR&Aacute;GRAFO 1o. Para las casillas que utilicen c&oacute;digos o conceptos, se utilizar&aacute;n los siguientes:</p><p><span class='b_aj'>Concepto del pago</span></p><p>Se utilizan los conceptos de pagos del formato 1001.</p><p><span class='b_aj'>Tipo de entidad informante</span></p><p><span class='b_aj'><IMG SRC='../graficas/resolucion_dian_0227_2025_obj_10.gif' WIDTH='531' HEIGHT='539'/></span></p><p>PAR&Aacute;GRAFO 2o. Para reportar el n&uacute;mero de identificaci&oacute;n de las entidades o sociedades del exterior se debe diligenciar con el n&uacute;mero, c&oacute;digo o clave de identificaci&oacute;n, tal como figura en el registro fiscal tributario del pa&iacute;s de residencia o domicilio y tipo de documento 42. Cuando en dicho pa&iacute;s no se utilice n&uacute;mero, c&oacute;digo o clave fiscal, se debe informar con identificaci&oacute;n 444444001 en forma ascendente, variando consecutivamente en una unidad hasta el 444449999 y con tipo de documento 43.</p><p>Para reportar el n&uacute;mero de identificaci&oacute;n de las personas naturales del exterior, al reportar el n&uacute;mero de identificaci&oacute;n se debe diligenciar con el n&uacute;mero, c&oacute;digo o clave de identificaci&oacute;n registrado en el pa&iacute;s de residencia o domicilio fiscal con tipo de documento 42.</p><p>PAR&Aacute;GRAFO 3o. La informaci&oacute;n entregada de acuerdo con lo establecido en este art&iacute;culo no debe ser reportada en los formatos 1001, 1014, 1056, 1159 y 5247 de pagos y abonos en cuenta y retenciones practicadas.'</p><p>(Art&iacute;culo <A href='resolucion_dian_0162_2023.htm#74' >74</A>, Resoluci&oacute;n 162 de 2023, modificado &lt;adicionado&gt; por el art&iacute;culo <A href='resolucion_dian_0188_2024.htm#14' >14</A> de la Resoluci&oacute;n 188 de 2024)</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_15945_2025.htm#0' >15945</A> de 2025</p> </td></tr></tbody>";
 var z=document.getElementById('Table151').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table151').insertRow(0);
@@ -2417,7 +2417,7 @@ else {
 function insRow152()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Art&iacute;culo modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#21' >21</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#28' >28</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2027 y siguientes, para reporte a partir del a&ntilde;o calendario 2028. &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>ART&Iacute;CULO 1.3.12.7. INFORMACI&Oacute;N A REPORTAR POR PERSONAS JUR&Iacute;DICAS Y SUS ASIMILADAS Y ALGUNAS ENTIDADES NO CONTRIBUYENTES SE&Ntilde;ALADAS EN EL ART&Iacute;CULO 23 DEL ESTATUTO TRIBUTARIO, RELACIONADA CON LA DESTINACI&Oacute;N Y EJECUCI&Oacute;N DEL BENEFICIO NETO O EXCEDENTE. En virtud del art&iacute;culo <A href='estatuto_tributario.htm#631-3' >631-3</A> del Estatuto Tributario y los sujetos obligados a reportar informaci&oacute;n de que trata el numeral 5 del Art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.3.1.1' >1.3.1.1</A> de la presente resoluci&oacute;n que son considerados no contribuyentes declarantes de conformidad con el art&iacute;culo <A href='estatuto_tributario.htm#23' >23</A> del Estatuto Tributario que se relacionan a continuaci&oacute;n: sindicatos, asociaciones gremiales, fondos de empleados, fondos mutuos de inversi&oacute;n, las iglesias y confesiones religiosas reconocidas por el Ministerio del Interior o por la ley, sociedades o entidades de alcoh&oacute;licos an&oacute;nimos, siempre que en el a&ntilde;o gravable a reportar o en el a&ntilde;o gravable inmediatamente anterior, hayan obtenido ingresos brutos superiores a veinte mil Unidades de Valor Tributario (20.000 UVT), deber&aacute;n suministrar la informaci&oacute;n relacionada con la destinaci&oacute;n y ejecuci&oacute;n del beneficio o excedente neto y la informaci&oacute;n relacionada con los pagos o erogaciones de la ejecuci&oacute;n del beneficio neto o excedente durante el a&ntilde;o gravable, conforme con los par&aacute;metros establecidos en las especificaciones t&eacute;cnicas del Formato 2835 Versi&oacute;n 1, indicando la siguiente:</p><p>1. A&ntilde;o gravable en que se determina el beneficio neto o excedente. Corresponde al a&ntilde;o gravable anterior al informado.</p><p>2. Tipo de entidad informante.</p><p>3. Valor del beneficio neto o excedente.</p><p>4. Actividad que desarrolla el objeto social.</p><p>5. Valor del beneficio neto o excedente ejecutado en el a&ntilde;o siguiente a su determinaci&oacute;n.</p><p>6. Valor del beneficio neto o excedente pendiente de ejecutar.</p><p>Adicionalmente, deber&aacute;n informarse los apellidos y nombres o raz&oacute;n social, identificaci&oacute;n, direcci&oacute;n y pa&iacute;s de residencia o domicilio de cada una de las personas o entidades beneficiarias de los pagos o abonos en cuenta por la ejecuci&oacute;n de los excedentes incluida la compra de activos fijos o movibles y las retenciones en la fuente practicadas o asumidas a t&iacute;tulo de los impuestos sobre la Renta, IVA y Timbre.</p><p>PAR&Aacute;GRAFO 1o. Para las casillas que utilicen c&oacute;digos o conceptos, se utilizar&aacute;n los siguientes:</p><p><span class='b_aj'>Concepto del pago</span></p><p>Se utilizan los conceptos de pagos del formato 1001.</p><p><span class='b_aj'>Tipo de entidad informante</span></p><p><span class='b_aj'><IMG SRC='../graficas/resolucion_dian_0227_2025_obj_10.gif' WIDTH='531' HEIGHT='539'/></span></p><p>PAR&Aacute;GRAFO 2o. Para reportar el n&uacute;mero de identificaci&oacute;n de las entidades o sociedades del exterior se debe diligenciar con el n&uacute;mero, c&oacute;digo o clave de identificaci&oacute;n, tal como figura en el registro fiscal tributario del pa&iacute;s de residencia o domicilio y tipo de documento 42. Cuando en dicho pa&iacute;s no se utilice n&uacute;mero, c&oacute;digo o clave fiscal, se debe informar con identificaci&oacute;n 444444001 en forma ascendente, variando consecutivamente en una unidad hasta el 444449999 y con tipo de documento 43.</p><p>Para reportar el n&uacute;mero de identificaci&oacute;n de las personas naturales del exterior, al reportar el n&uacute;mero de identificaci&oacute;n se debe diligenciar con el n&uacute;mero, c&oacute;digo o clave de identificaci&oacute;n registrado en el pa&iacute;s de residencia o domicilio fiscal con tipo de documento 42.</p><p>PAR&Aacute;GRAFO 3o. La informaci&oacute;n entregada de acuerdo con lo establecido en este art&iacute;culo no debe ser reportada en los formatos 1001, 1014, 1056, 1159 y 5247 de pagos y abonos en cuenta y retenciones practicadas.'</p><p>(Art&iacute;culo <A href='resolucion_dian_0162_2023.htm#74' >74</A>, Resoluci&oacute;n 162 de 2023, modificado &lt;adicionado&gt; por el art&iacute;culo <A href='resolucion_dian_0188_2024.htm#14' >14</A> de la Resoluci&oacute;n 188 de 2024)</p> </td></tr></tbody>";
 var z=document.getElementById('Table152').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table152').insertRow(0);
@@ -2433,7 +2433,7 @@ else {
 function insRow153()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_15945_2025.htm#0' >15945</A> de 2025</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Art&iacute;culo modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#21' >21</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#28' >28</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2027 y siguientes, para reporte a partir del a&ntilde;o calendario 2028. &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table153').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table153').insertRow(0);
@@ -2449,7 +2449,7 @@ else {
 function insRow154()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>ART&Iacute;CULO 1.3.12.8. INFORMACI&Oacute;N A REPORTAR POR PERSONAS JUR&Iacute;DICAS Y SUS ASIMILADAS Y ALGUNAS ENTIDADES NO CONTRIBUYENTES SE&Ntilde;ALADAS EN EL ART&Iacute;CULO 23 DEL ESTATUTO TRIBUTARIO, RELACIONADA CON LA DESTINACI&Oacute;N Y EJECUCI&Oacute;N DEL BENEFICIO NETO O EXCEDENTE EN UN PLAZO MAYOR A UN A&Ntilde;O. En virtud del art&iacute;culo <A href='estatuto_tributario.htm#631-3' >631-3</A> del Estatuto Tributario y los sujetos obligados a reportar informaci&oacute;n de que trata el numeral 5 del Art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.3.1.1' >1.3.1.1</A> de la presente resoluci&oacute;n que son considerados no contribuyentes declarantes de conformidad con el art&iacute;culo <A href='estatuto_tributario.htm#23' >23</A> del Estatuto Tributario, se&ntilde;aladas en el Art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.3.12.7' >1.3.12.7</A> de la presente resoluci&oacute;n, deber&aacute;n suministrar la informaci&oacute;n de la ejecuci&oacute;n de excedentes cuando se efect&uacute;e en un plazo mayor a un a&ntilde;o, conforme con los par&aacute;metros establecidos en las especificaciones t&eacute;cnicas del Formato 2834 Versi&oacute;n 1, indicando lo siguiente:</p><p>1. A&ntilde;o gravable en que se determina el beneficio neto o excedente.</p><p>2. Tipo de entidad informante.</p><p>3. Valor del beneficio neto o excedente.</p><p>4. Valor del beneficio neto o excedente a ejecutar en m&aacute;s de un a&ntilde;o.</p><p>5. Actividad que desarrolla el objeto social.</p><p>6. Valor del beneficio neto o excedente asignado para desarrollar el objeto social.</p><p>7. Valor del beneficio neto o excedente ejecutado en el objeto social.</p><p>8. Valor del beneficio neto o excedente pendiente de ejecutar para el desarrollo del objeto social.</p><p>Adicionalmente, deber&aacute;n informarse los apellidos y nombres o raz&oacute;n social, identificaci&oacute;n, direcci&oacute;n y pa&iacute;s de residencia o domicilio de cada una de las personas o entidades beneficiarias de los pagos o abonos en cuenta por la ejecuci&oacute;n de los excedentes incluida la compra de activos fijos o movibles y las retenciones en la fuente practicadas o asumidas a t&iacute;tulo de los impuestos sobre la Renta, IVA y Timbre.</p><p>PAR&Aacute;GRAFO 1o. Se deben informar todos los programas, proyectos o actividades pendientes de ejecutar sin importar el a&ntilde;o en que se determin&oacute; el beneficio neto o excedente.</p><p>PAR&Aacute;GRAFO 2o. Para las casillas que utilicen c&oacute;digos o conceptos, se utilizar&aacute;n los siguientes:</p><p><span class='b_aj'>Concepto del pago</span></p><p>Se utilizan los conceptos de pagos del formato 1001.</p><p><span class='b_aj'>Tipo de entidad informante</span></p><p><span class='b_aj'><IMG SRC='../graficas/resolucion_dian_0227_2025_obj_11.gif' WIDTH='533' HEIGHT='157'/></span></p><p>Actividad que desarrolla el objeto social</p><p><IMG SRC='../graficas/resolucion_dian_0227_2025_obj_12.gif' WIDTH='530' HEIGHT='372'/></p><p>PAR&Aacute;GRAFO 3o. Para reportar el n&uacute;mero de identificaci&oacute;n de las entidades o sociedades del exterior se debe diligenciar con el n&uacute;mero, c&oacute;digo o clave de identificaci&oacute;n, tal como figura en el registro fiscal tributario del pa&iacute;s de residencia o domicilio y tipo de documento 42. Cuando en dicho pa&iacute;s no se utilice n&uacute;mero, c&oacute;digo o clave fiscal, se debe informar con identificaci&oacute;n 444444001 en forma ascendente, variando consecutivamente en una unidad hasta el 444449999 y con tipo de documento 43.</p><p>Para reportar el n&uacute;mero de identificaci&oacute;n de las personas naturales del exterior, al reportar el n&uacute;mero de identificaci&oacute;n se debe diligenciar con el n&uacute;mero, c&oacute;digo o clave de identificaci&oacute;n registrado en el pa&iacute;s de residencia o domicilio fiscal con tipo de documento 42.</p><p>PAR&Aacute;GRAFO 4o. La informaci&oacute;n entregada de acuerdo con lo establecido en este art&iacute;culo no debe ser reportada en los formatos 1001, 1014, 1056, 1159 y 5247 de pagos y abonos en cuenta y retenciones practicadas.</p><p>(Art&iacute;culo <A href='resolucion_dian_0162_2023.htm#75' >75</A>, Resoluci&oacute;n 162 de 2023, adicionado por el art&iacute;culo <A href='resolucion_dian_0188_2024.htm#15' >15</A> de la Resoluci&oacute;n 188 de 2024) &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_15945_2025.htm#0' >15945</A> de 2025</p> </td></tr></tbody>";
 var z=document.getElementById('Table154').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table154').insertRow(0);
@@ -2465,7 +2465,7 @@ else {
 function insRow155()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Inciso modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#22' >22</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#25' >25</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes, para reporte a partir del a&ntilde;o calendario 2027. &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>ART&Iacute;CULO 1.3.12.8. INFORMACI&Oacute;N A REPORTAR POR PERSONAS JUR&Iacute;DICAS Y SUS ASIMILADAS Y ALGUNAS ENTIDADES NO CONTRIBUYENTES SE&Ntilde;ALADAS EN EL ART&Iacute;CULO 23 DEL ESTATUTO TRIBUTARIO, RELACIONADA CON LA DESTINACI&Oacute;N Y EJECUCI&Oacute;N DEL BENEFICIO NETO O EXCEDENTE EN UN PLAZO MAYOR A UN A&Ntilde;O. En virtud del art&iacute;culo <A href='estatuto_tributario.htm#631-3' >631-3</A> del Estatuto Tributario y los sujetos obligados a reportar informaci&oacute;n de que trata el numeral 5 del Art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.3.1.1' >1.3.1.1</A> de la presente resoluci&oacute;n que son considerados no contribuyentes declarantes de conformidad con el art&iacute;culo <A href='estatuto_tributario.htm#23' >23</A> del Estatuto Tributario, se&ntilde;aladas en el Art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.3.12.7' >1.3.12.7</A> de la presente resoluci&oacute;n, deber&aacute;n suministrar la informaci&oacute;n de la ejecuci&oacute;n de excedentes cuando se efect&uacute;e en un plazo mayor a un a&ntilde;o, conforme con los par&aacute;metros establecidos en las especificaciones t&eacute;cnicas del Formato 2834 Versi&oacute;n 1, indicando lo siguiente:</p><p>1. A&ntilde;o gravable en que se determina el beneficio neto o excedente.</p><p>2. Tipo de entidad informante.</p><p>3. Valor del beneficio neto o excedente.</p><p>4. Valor del beneficio neto o excedente a ejecutar en m&aacute;s de un a&ntilde;o.</p><p>5. Actividad que desarrolla el objeto social.</p><p>6. Valor del beneficio neto o excedente asignado para desarrollar el objeto social.</p><p>7. Valor del beneficio neto o excedente ejecutado en el objeto social.</p><p>8. Valor del beneficio neto o excedente pendiente de ejecutar para el desarrollo del objeto social.</p><p>Adicionalmente, deber&aacute;n informarse los apellidos y nombres o raz&oacute;n social, identificaci&oacute;n, direcci&oacute;n y pa&iacute;s de residencia o domicilio de cada una de las personas o entidades beneficiarias de los pagos o abonos en cuenta por la ejecuci&oacute;n de los excedentes incluida la compra de activos fijos o movibles y las retenciones en la fuente practicadas o asumidas a t&iacute;tulo de los impuestos sobre la Renta, IVA y Timbre.</p><p>PAR&Aacute;GRAFO 1o. Se deben informar todos los programas, proyectos o actividades pendientes de ejecutar sin importar el a&ntilde;o en que se determin&oacute; el beneficio neto o excedente.</p><p>PAR&Aacute;GRAFO 2o. Para las casillas que utilicen c&oacute;digos o conceptos, se utilizar&aacute;n los siguientes:</p><p><span class='b_aj'>Concepto del pago</span></p><p>Se utilizan los conceptos de pagos del formato 1001.</p><p><span class='b_aj'>Tipo de entidad informante</span></p><p><span class='b_aj'><IMG SRC='../graficas/resolucion_dian_0227_2025_obj_11.gif' WIDTH='533' HEIGHT='157'/></span></p><p>Actividad que desarrolla el objeto social</p><p><IMG SRC='../graficas/resolucion_dian_0227_2025_obj_12.gif' WIDTH='530' HEIGHT='372'/></p><p>PAR&Aacute;GRAFO 3o. Para reportar el n&uacute;mero de identificaci&oacute;n de las entidades o sociedades del exterior se debe diligenciar con el n&uacute;mero, c&oacute;digo o clave de identificaci&oacute;n, tal como figura en el registro fiscal tributario del pa&iacute;s de residencia o domicilio y tipo de documento 42. Cuando en dicho pa&iacute;s no se utilice n&uacute;mero, c&oacute;digo o clave fiscal, se debe informar con identificaci&oacute;n 444444001 en forma ascendente, variando consecutivamente en una unidad hasta el 444449999 y con tipo de documento 43.</p><p>Para reportar el n&uacute;mero de identificaci&oacute;n de las personas naturales del exterior, al reportar el n&uacute;mero de identificaci&oacute;n se debe diligenciar con el n&uacute;mero, c&oacute;digo o clave de identificaci&oacute;n registrado en el pa&iacute;s de residencia o domicilio fiscal con tipo de documento 42.</p><p>PAR&Aacute;GRAFO 4o. La informaci&oacute;n entregada de acuerdo con lo establecido en este art&iacute;culo no debe ser reportada en los formatos 1001, 1014, 1056, 1159 y 5247 de pagos y abonos en cuenta y retenciones practicadas.</p><p>(Art&iacute;culo <A href='resolucion_dian_0162_2023.htm#75' >75</A>, Resoluci&oacute;n 162 de 2023, adicionado por el art&iacute;culo <A href='resolucion_dian_0188_2024.htm#15' >15</A> de la Resoluci&oacute;n 188 de 2024) &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table155').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table155').insertRow(0);
@@ -2481,7 +2481,7 @@ else {
 function insRow156()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;INCISO&gt; &#160;Las personas naturales o jur&iacute;dicas y dem&aacute;s entidades p&uacute;blicas o privadas de que trata los numerales 5 y 6 del Art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.3.1.1' >1.3.1.1</A> de la presente resoluci&oacute;n, sin tener en cuenta el l&iacute;mite de ingresos brutos superior 2400 UVT, que operen como donante ejecutor, entidad ejecutora y/o contratista ejecutor de fondos provenientes de auxilios o donaciones destinados a los programas de utilidad com&uacute;n, deber&aacute; suministrar la informaci&oacute;n relacionada con los pagos o abonos en cuenta de los recursos destinados a estos programas de acuerdo con lo establecido en el art&iacute;culo <A href='ley_0788_2002.htm#96' >96</A> de la ley 788 de 2002, el art&iacute;culo <A href='decreto_1625_2016.htm#1.3.1.9.9' >1.3.1.9.9</A> y el par&aacute;grafo del art&iacute;culo <A href='decreto_1625_2016.htm#1.3.1.9.10' >1.3.1.9.10</A> del Decreto n&uacute;mero 1625 de 2016 &Uacute;nico Reglamentario en Materia Tributaria, conforme con los par&aacute;metros establecidos en las especificaciones t&eacute;cnicas del Formato 2839 Versi&oacute;n 1, indicando la siguiente:</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Inciso modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#22' >22</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#25' >25</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes, para reporte a partir del a&ntilde;o calendario 2027. &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table156').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table156').insertRow(0);
@@ -2497,7 +2497,7 @@ else {
 function insRow157()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Par&aacute;grafo adicionado &#160;por el art&iacute;culo <A href='resolucion_dian_0021_2026.htm#8' >8</A> de la Resoluci&oacute;n 21 de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;INCISO&gt; &#160;Las personas naturales o jur&iacute;dicas y dem&aacute;s entidades p&uacute;blicas o privadas de que trata los numerales 5 y 6 del Art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.3.1.1' >1.3.1.1</A> de la presente resoluci&oacute;n, sin tener en cuenta el l&iacute;mite de ingresos brutos superior 2400 UVT, que operen como donante ejecutor, entidad ejecutora y/o contratista ejecutor de fondos provenientes de auxilios o donaciones destinados a los programas de utilidad com&uacute;n, deber&aacute; suministrar la informaci&oacute;n relacionada con los pagos o abonos en cuenta de los recursos destinados a estos programas de acuerdo con lo establecido en el art&iacute;culo <A href='ley_0788_2002.htm#96' >96</A> de la ley 788 de 2002, el art&iacute;culo <A href='decreto_1625_2016.htm#1.3.1.9.9' >1.3.1.9.9</A> y el par&aacute;grafo del art&iacute;culo <A href='decreto_1625_2016.htm#1.3.1.9.10' >1.3.1.9.10</A> del Decreto n&uacute;mero 1625 de 2016 &Uacute;nico Reglamentario en Materia Tributaria, conforme con los par&aacute;metros establecidos en las especificaciones t&eacute;cnicas del Formato 2839 Versi&oacute;n 1, indicando la siguiente:</p> </td></tr></tbody>";
 var z=document.getElementById('Table157').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table157').insertRow(0);
@@ -2513,7 +2513,7 @@ else {
 function insRow158()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Art&iacute;culo adicionado por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#25' >25</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Par&aacute;grafo adicionado &#160;por el art&iacute;culo <A href='resolucion_dian_0021_2026.htm#8' >8</A> de la Resoluci&oacute;n 21 de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table158').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table158').insertRow(0);
@@ -2529,7 +2529,7 @@ else {
 function insRow159()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Art&iacute;culo adicionado por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#26' >26</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Art&iacute;culo adicionado por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#25' >25</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table159').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table159').insertRow(0);
@@ -2545,7 +2545,7 @@ else {
 function insRow160()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Numerales modificados por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#23' >23</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#25' >25</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes, para reporte a partir del a&ntilde;o calendario 2027. &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Art&iacute;culo adicionado por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#26' >26</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table160').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table160').insertRow(0);
@@ -2561,7 +2561,7 @@ else {
 function insRow161()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto adicionado por la Resoluci&oacute;n 233 de 2025:</span></p><p>1. NIT o N&uacute;mero de Identificaci&oacute;n del Exterior del propietario del comercio </p><p>2. Nombres y apellidos o raz&oacute;n social del propietario del comercio que recibe el ingreso </p><p>3. Nombre del Comercio </p><p>4. Ciudad del Comercio </p><p>5. Pa&iacute;s Comercio </p><p>6. Rubro del Comercio </p><p>7. Tipo de contrato </p><p>8. N&uacute;mero de la Referencia </p><p>9. Tipo Cliente </p><p>10. NIT o N&uacute;mero de Identificaci&oacute;n del Exterior del cliente </p><p>11. Nombres y apellidos o raz&oacute;n social del cliente </p><p>12. Ciudad de ubicaci&oacute;n del cliente </p><p>13. Pa&iacute;s de ubicaci&oacute;n del cliente </p><p>14. Tipo Operaci&oacute;n </p><p>15. Descripci&oacute;n de la Operaci&oacute;n </p><p>16. N&uacute;mero de Transacciones totales de la vigencia </p><p>17. Moneda de Origen </p><p>18. Monto en $ COP </p><p>19. Medio de pago </p><p>20. Forma de Pago. </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Numerales modificados por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#23' >23</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#25' >25</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes, para reporte a partir del a&ntilde;o calendario 2027. &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table161').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table161').insertRow(0);
@@ -2577,7 +2577,7 @@ else {
 function insRow162()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Par&aacute;grafo modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#23' >23</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#25' >25</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes, para reporte a partir del a&ntilde;o calendario 2027. &#160;&#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto adicionado por la Resoluci&oacute;n 233 de 2025:</span></p><p>1. NIT o N&uacute;mero de Identificaci&oacute;n del Exterior del propietario del comercio </p><p>2. Nombres y apellidos o raz&oacute;n social del propietario del comercio que recibe el ingreso </p><p>3. Nombre del Comercio </p><p>4. Ciudad del Comercio </p><p>5. Pa&iacute;s Comercio </p><p>6. Rubro del Comercio </p><p>7. Tipo de contrato </p><p>8. N&uacute;mero de la Referencia </p><p>9. Tipo Cliente </p><p>10. NIT o N&uacute;mero de Identificaci&oacute;n del Exterior del cliente </p><p>11. Nombres y apellidos o raz&oacute;n social del cliente </p><p>12. Ciudad de ubicaci&oacute;n del cliente </p><p>13. Pa&iacute;s de ubicaci&oacute;n del cliente </p><p>14. Tipo Operaci&oacute;n </p><p>15. Descripci&oacute;n de la Operaci&oacute;n </p><p>16. N&uacute;mero de Transacciones totales de la vigencia </p><p>17. Moneda de Origen </p><p>18. Monto en $ COP </p><p>19. Medio de pago </p><p>20. Forma de Pago. </p> </td></tr></tbody>";
 var z=document.getElementById('Table162').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table162').insertRow(0);
@@ -2593,7 +2593,7 @@ else {
 function insRow163()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto adicionado por la Resoluci&oacute;n 233 de 2025:</span></p><p>PAR&Aacute;GRAFO 2o. Para los ingresos obtenidos de entidades o sociedades del exterior, al reportar el n&uacute;mero de identificaci&oacute;n se debe diligenciar con el n&uacute;mero, c&oacute;digo o clave de identificaci&oacute;n, tal como figura en el registro fiscal tributario del pa&iacute;s de residencia o domicilio y tipo de documento 42. Cuando en dicho pa&iacute;s no se utilice n&uacute;mero, c&oacute;digo o clave fiscal, se debe informar con identificaci&oacute;n 444444001 en forma ascendente, variando consecutivamente en una unidad hasta el 444449999 y con tipo de documento 43. </p><p>Para los ingresos obtenidos de personas naturales del exterior, al reportar el n&uacute;mero de identificaci&oacute;n se debe diligenciar con el n&uacute;mero, c&oacute;digo o clave de identificaci&oacute;n registrado en el pa&iacute;s de residencia o domicilio fiscal. </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Par&aacute;grafo modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#23' >23</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#25' >25</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes, para reporte a partir del a&ntilde;o calendario 2027. &#160;&#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table163').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table163').insertRow(0);
@@ -2609,7 +2609,7 @@ else {
 function insRow164()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Art&iacute;culo adicionado por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#27' >27</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto adicionado por la Resoluci&oacute;n 233 de 2025:</span></p><p>PAR&Aacute;GRAFO 2o. Para los ingresos obtenidos de entidades o sociedades del exterior, al reportar el n&uacute;mero de identificaci&oacute;n se debe diligenciar con el n&uacute;mero, c&oacute;digo o clave de identificaci&oacute;n, tal como figura en el registro fiscal tributario del pa&iacute;s de residencia o domicilio y tipo de documento 42. Cuando en dicho pa&iacute;s no se utilice n&uacute;mero, c&oacute;digo o clave fiscal, se debe informar con identificaci&oacute;n 444444001 en forma ascendente, variando consecutivamente en una unidad hasta el 444449999 y con tipo de documento 43. </p><p>Para los ingresos obtenidos de personas naturales del exterior, al reportar el n&uacute;mero de identificaci&oacute;n se debe diligenciar con el n&uacute;mero, c&oacute;digo o clave de identificaci&oacute;n registrado en el pa&iacute;s de residencia o domicilio fiscal. </p> </td></tr></tbody>";
 var z=document.getElementById('Table164').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table164').insertRow(0);
@@ -2625,7 +2625,7 @@ else {
 function insRow165()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Numerales modificados por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#24' >24</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#25' >25</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes, para reporte a partir del a&ntilde;o calendario 2027. &#160;&#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Art&iacute;culo adicionado por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#27' >27</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table165').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table165').insertRow(0);
@@ -2641,7 +2641,7 @@ else {
 function insRow166()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto adicionado por la Resoluci&oacute;n 233 de 2025:</span></p><p>1. N&uacute;mero de identificaci&oacute;n del usuario </p><p>2. Nombres y apellidos o raz&oacute;n social del usuario </p><p>3. Direcci&oacute;n del usuario </p><p>4. Pa&iacute;s del usuario </p><p>5. Numero de la cuenta de usuario </p><p>6. Nombre de la cuenta de usuario o seud&oacute;nimo </p><p>7. Saldo inicial de la cuenta de usuario </p><p>8. Saldo final de la cuenta de usuario </p><p>9. Tipo de operaci&oacute;n </p><p>10. Valor total recibido en el a&ntilde;o por las operaciones con activos digitales tazadas en moneda De curso legal, al valor justo de mercado en el momento de la operaci&oacute;n </p><p>11. N&uacute;mero total de unidades transadas </p><p>12. Nombre completo del tipo de activo digital transado </p><p>13. Nombres y apellidos o raz&oacute;n social del usuario contraparte de la operaci&oacute;n </p><p>14. N&uacute;mero de identificaci&oacute;n del usuario contraparte de la operaci&oacute;n </p><p>15. Direcci&oacute;n del usuario contraparte de la operaci&oacute;n </p><p>16. Pa&iacute;s del usuario contraparte de la operaci&oacute;n </p><p>17. Numero de la cuenta de usuario contraparte de la operaci&oacute;n </p><p>18. Nombre de la cuenta de usuario o seud&oacute;nimo contraparte de la operaci&oacute;n </p><p>19. Nombres y apellidos o raz&oacute;n social del Proveedor de Servicios de Activos Digitales que intermedia a la contraparte </p><p>20. Direcci&oacute;n del Proveedor de Servicios de Activos Digitales que intermedia a la contraparte. </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Numerales modificados por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#24' >24</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#25' >25</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes, para reporte a partir del a&ntilde;o calendario 2027. &#160;&#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table166').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table166').insertRow(0);
@@ -2657,7 +2657,7 @@ else {
 function insRow167()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Art&iacute;culo adicionado por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#28' >28</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto adicionado por la Resoluci&oacute;n 233 de 2025:</span></p><p>1. N&uacute;mero de identificaci&oacute;n del usuario </p><p>2. Nombres y apellidos o raz&oacute;n social del usuario </p><p>3. Direcci&oacute;n del usuario </p><p>4. Pa&iacute;s del usuario </p><p>5. Numero de la cuenta de usuario </p><p>6. Nombre de la cuenta de usuario o seud&oacute;nimo </p><p>7. Saldo inicial de la cuenta de usuario </p><p>8. Saldo final de la cuenta de usuario </p><p>9. Tipo de operaci&oacute;n </p><p>10. Valor total recibido en el a&ntilde;o por las operaciones con activos digitales tazadas en moneda De curso legal, al valor justo de mercado en el momento de la operaci&oacute;n </p><p>11. N&uacute;mero total de unidades transadas </p><p>12. Nombre completo del tipo de activo digital transado </p><p>13. Nombres y apellidos o raz&oacute;n social del usuario contraparte de la operaci&oacute;n </p><p>14. N&uacute;mero de identificaci&oacute;n del usuario contraparte de la operaci&oacute;n </p><p>15. Direcci&oacute;n del usuario contraparte de la operaci&oacute;n </p><p>16. Pa&iacute;s del usuario contraparte de la operaci&oacute;n </p><p>17. Numero de la cuenta de usuario contraparte de la operaci&oacute;n </p><p>18. Nombre de la cuenta de usuario o seud&oacute;nimo contraparte de la operaci&oacute;n </p><p>19. Nombres y apellidos o raz&oacute;n social del Proveedor de Servicios de Activos Digitales que intermedia a la contraparte </p><p>20. Direcci&oacute;n del Proveedor de Servicios de Activos Digitales que intermedia a la contraparte. </p> </td></tr></tbody>";
 var z=document.getElementById('Table167').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table167').insertRow(0);
@@ -2673,7 +2673,7 @@ else {
 function insRow168()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_3546_2026.htm#0' >3546</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Art&iacute;culo adicionado por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#28' >28</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table168').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table168').insertRow(0);
@@ -2689,7 +2689,7 @@ else {
 function insRow169()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_6047_2023.htm#INICIO' >6047</A> de 2023</p><p>Concepto DIAN <A href='oficio_dian_0114_2023.htm#INICIO' >114</A> de 2023</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_3546_2026.htm#0' >3546</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table169').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table169').insertRow(0);
@@ -2705,7 +2705,7 @@ else {
 function insRow170()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_6047_2023.htm#INICIO' >6047</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_907877_2022.htm#INICIO' >907877</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905874_2022.htm#INICIO' >905874</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_6047_2023.htm#INICIO' >6047</A> de 2023</p><p>Concepto DIAN <A href='oficio_dian_0114_2023.htm#INICIO' >114</A> de 2023</p> </td></tr></tbody>";
 var z=document.getElementById('Table170').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table170').insertRow(0);
@@ -2721,7 +2721,7 @@ else {
 function insRow171()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_4318_2023.htm#INICIO' >4318</A> de 2023</p><p>Concepto DIAN <A href='oficio_dian_5616_2023.htm#INICIO' >5616</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_907035_2022.htm#INICIO' >907035</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905363_2022.htm#INICIO' >905363</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905210_2022.htm#INICIO' >905210</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_6047_2023.htm#INICIO' >6047</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_907877_2022.htm#INICIO' >907877</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905874_2022.htm#INICIO' >905874</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table171').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table171').insertRow(0);
@@ -2737,7 +2737,7 @@ else {
 function insRow172()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_906775_2022.htm#INICIO' >906775</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_906698_2022.htm#INICIO' >906698</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_4318_2023.htm#INICIO' >4318</A> de 2023</p><p>Concepto DIAN <A href='oficio_dian_5616_2023.htm#INICIO' >5616</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_907035_2022.htm#INICIO' >907035</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905363_2022.htm#INICIO' >905363</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905210_2022.htm#INICIO' >905210</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table172').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table172').insertRow(0);
@@ -2753,7 +2753,7 @@ else {
 function insRow173()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_0620_2023.htm#INICIO' >620</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_907877_2022.htm#INICIO' >907877</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_907035_2022.htm#INICIO' >907035</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_906698_2022.htm#INICIO' >906698</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_906775_2022.htm#INICIO' >906775</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_906698_2022.htm#INICIO' >906698</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table173').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table173').insertRow(0);
@@ -2769,7 +2769,7 @@ else {
 function insRow174()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_17704_2026.htm#0' >17704</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_4318_2023.htm#INICIO' >4318</A> de 2023</p><p>Concepto DIAN <A href='oficio_dian_4127_2023.htm#INICIO' >4127</A> de 2023</p><p>Concepto DIAN <A href='oficio_dian_2842_2023.htm#INICIO' >2842</A> de 2023</p><p>Concepto DIAN <A href='oficio_dian_2839_2023.htm#INICIO' >2839</A> de 2023</p><p>Concepto DIAN <A href='oficio_dian_0659_2023.htm#INICIO' >659</A> de 2023</p><p>Concepto DIAN <A href='oficio_dian_0213_2023.htm#INICIO' >213</A> de 2023</p><p>Concepto DIAN <A href='oficio_dian_0131_2023.htm#INICIO' >131</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_908869_2022.htm#INICIO' >908869</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_908573_2022.htm#INICIO' >908573</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_908566_2022.htm#INICIO' >908566</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_908348_2022.htm#INICIO' >908348</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_907880_2022.htm#INICIO' >907880</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_907654_2022.htm#INICIO' >907654</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905210_2022.htm#INICIO' >905210</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905196_2022.htm#INICIO' >905196</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_0620_2023.htm#INICIO' >620</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_907877_2022.htm#INICIO' >907877</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_907035_2022.htm#INICIO' >907035</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_906698_2022.htm#INICIO' >906698</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table174').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table174').insertRow(0);
@@ -2785,7 +2785,7 @@ else {
 function insRow175()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_4244_2023.htm#INICIO' >4244</A> de 2023</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_17704_2026.htm#0' >17704</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_4318_2023.htm#INICIO' >4318</A> de 2023</p><p>Concepto DIAN <A href='oficio_dian_4127_2023.htm#INICIO' >4127</A> de 2023</p><p>Concepto DIAN <A href='oficio_dian_2842_2023.htm#INICIO' >2842</A> de 2023</p><p>Concepto DIAN <A href='oficio_dian_2839_2023.htm#INICIO' >2839</A> de 2023</p><p>Concepto DIAN <A href='oficio_dian_0659_2023.htm#INICIO' >659</A> de 2023</p><p>Concepto DIAN <A href='oficio_dian_0213_2023.htm#INICIO' >213</A> de 2023</p><p>Concepto DIAN <A href='oficio_dian_0131_2023.htm#INICIO' >131</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_908869_2022.htm#INICIO' >908869</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_908573_2022.htm#INICIO' >908573</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_908566_2022.htm#INICIO' >908566</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_908348_2022.htm#INICIO' >908348</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_907880_2022.htm#INICIO' >907880</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_907654_2022.htm#INICIO' >907654</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905210_2022.htm#INICIO' >905210</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905196_2022.htm#INICIO' >905196</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table175').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table175').insertRow(0);
@@ -2801,7 +2801,7 @@ else {
 function insRow176()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Numeral adicionado por el art&iacute;culo <A href='resolucion_dian_0004_2026.htm#1' >1</A> de la Resoluci&oacute;n 4 de 30 de enero de 2026, 'por la cual se adiciona un numeral tercero al art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.4.1.5' >1.4.1.5</A> y se modifica el par&aacute;grafo del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.4.1.10' >1.4.1.10</A> de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre de 2025, Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria', publicada en el Diario Oficial No. 53.384 de 31 de enero de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_4244_2023.htm#INICIO' >4244</A> de 2023</p> </td></tr></tbody>";
 var z=document.getElementById('Table176').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table176').insertRow(0);
@@ -2817,7 +2817,7 @@ else {
 function insRow177()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_4318_2023.htm#INICIO' >4318</A> de 2023</p><p>Concepto DIAN <A href='oficio_dian_4127_2023.htm#INICIO' >4127</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_907553_2022.htm#INICIO' >907553</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_907042_2022.htm#INICIO' >907042</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_906173_2022.htm#INICIO' >906173</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Numeral adicionado por el art&iacute;culo <A href='resolucion_dian_0004_2026.htm#1' >1</A> de la Resoluci&oacute;n 4 de 30 de enero de 2026, 'por la cual se adiciona un numeral tercero al art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.4.1.5' >1.4.1.5</A> y se modifica el par&aacute;grafo del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.4.1.10' >1.4.1.10</A> de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre de 2025, Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria', publicada en el Diario Oficial No. 53.384 de 31 de enero de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table177').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table177').insertRow(0);
@@ -2833,7 +2833,7 @@ else {
 function insRow178()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_6047_2023.htm#INICIO' >6047</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_905159_2022.htm#INICIO' >905159</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_4318_2023.htm#INICIO' >4318</A> de 2023</p><p>Concepto DIAN <A href='oficio_dian_4127_2023.htm#INICIO' >4127</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_907553_2022.htm#INICIO' >907553</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_907042_2022.htm#INICIO' >907042</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_906173_2022.htm#INICIO' >906173</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table178').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table178').insertRow(0);
@@ -2849,7 +2849,7 @@ else {
 function insRow179()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_6047_2023.htm#INICIO' >6047</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_907042_2022.htm#INICIO' >907042</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_906998_2022.htm#INICIO' >906998</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905159_2022.htm#INICIO' >905159</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_6047_2023.htm#INICIO' >6047</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_905159_2022.htm#INICIO' >905159</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table179').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table179').insertRow(0);
@@ -2865,7 +2865,7 @@ else {
 function insRow180()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_905873_2022.htm#INICIO' >905873</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905159_2022.htm#INICIO' >905159</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_6047_2023.htm#INICIO' >6047</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_907042_2022.htm#INICIO' >907042</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_906998_2022.htm#INICIO' >906998</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905159_2022.htm#INICIO' >905159</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table180').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table180').insertRow(0);
@@ -2881,7 +2881,7 @@ else {
 function insRow181()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_17704_2026.htm#0' >17704</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_6047_2023.htm#INICIO' >6047</A> de 2023</p><p>Concepto DIAN <A href='oficio_dian_0213_2023.htm#INICIO' >213</A> de 2023</p><p>Concepto DIAN <A href='oficio_dian_0131_2023.htm#INICIO' >131</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_908869_2022.htm#INICIO' >908869</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_908566_2022.htm#INICIO' >908566</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_906698_2022.htm#INICIO' >906698</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_906173_2022.htm#INICIO' >906173</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905210_2022.htm#INICIO' >905210</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_905873_2022.htm#INICIO' >905873</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905159_2022.htm#INICIO' >905159</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table181').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table181').insertRow(0);
@@ -2897,7 +2897,7 @@ else {
 function insRow182()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_5616_2023.htm#INICIO' >5616</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_908573_2022.htm#INICIO' >908573</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_17704_2026.htm#0' >17704</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_6047_2023.htm#INICIO' >6047</A> de 2023</p><p>Concepto DIAN <A href='oficio_dian_0213_2023.htm#INICIO' >213</A> de 2023</p><p>Concepto DIAN <A href='oficio_dian_0131_2023.htm#INICIO' >131</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_908869_2022.htm#INICIO' >908869</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_908566_2022.htm#INICIO' >908566</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_906698_2022.htm#INICIO' >906698</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_906173_2022.htm#INICIO' >906173</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905210_2022.htm#INICIO' >905210</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table182').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table182').insertRow(0);
@@ -2913,7 +2913,7 @@ else {
 function insRow183()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_908573_2022.htm#INICIO' >908573</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_906173_2022.htm#INICIO' >906173</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905872_2022.htm#INICIO' >905872</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_5616_2023.htm#INICIO' >5616</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_908573_2022.htm#INICIO' >908573</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table183').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table183').insertRow(0);
@@ -2929,7 +2929,7 @@ else {
 function insRow184()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Par&aacute;grafo modificado por el art&iacute;culo <A href='resolucion_dian_0004_2026.htm#2' >2</A> de la Resoluci&oacute;n 4 &#160;de 30 de enero de 2026, 'por la cual se adiciona un numeral tercero al art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.4.1.5' >1.4.1.5</A> y se modifica el par&aacute;grafo del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.4.1.10' >1.4.1.10</A> de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre de 2025, Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria', publicada en el Diario Oficial No. 53.384 de 31 de enero de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_908573_2022.htm#INICIO' >908573</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_906173_2022.htm#INICIO' >906173</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905872_2022.htm#INICIO' >905872</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table184').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table184').insertRow(0);
@@ -2945,7 +2945,7 @@ else {
 function insRow185()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>PAR&Aacute;GRAFO. Los Organismos de acci&oacute;n comunal a los que se refiere el art&iacute;culo 7 de la Ley 2166 de 2021, constituidos al 30 de noviembre de 2025, deber&aacute;n efectuar el suministro inicial de la informaci&oacute;n en el Registro &Uacute;nico de Beneficiarios Finales (RUB), a trav&eacute;s de los sistemas inform&aacute;ticos de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales - DIAN, a m&aacute;s tardar el 31 de enero de 2026, proporcionando la informaci&oacute;n correspondiente a la fecha en que se efect&uacute;a el suministro de la informaci&oacute;n. Las constituidas a partir del 1 de diciembre de 2025, deber&aacute;n hacerlo a m&aacute;s tardar dentro de los dos (2) meses siguientes a la inscripci&oacute;n en el Registro &Uacute;nico Tributario -RUT.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Par&aacute;grafo modificado por el art&iacute;culo <A href='resolucion_dian_0004_2026.htm#2' >2</A> de la Resoluci&oacute;n 4 &#160;de 30 de enero de 2026, 'por la cual se adiciona un numeral tercero al art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.4.1.5' >1.4.1.5</A> y se modifica el par&aacute;grafo del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.4.1.10' >1.4.1.10</A> de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre de 2025, Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria', publicada en el Diario Oficial No. 53.384 de 31 de enero de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table185').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table185').insertRow(0);
@@ -2961,7 +2961,7 @@ else {
 function insRow186()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_6960_2024.htm#0' >6960</A> de 2024</p><p>Oficio DIAN <A href='oficio_dian_907880_2022.htm#INICIO' >907880</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>PAR&Aacute;GRAFO. Los Organismos de acci&oacute;n comunal a los que se refiere el art&iacute;culo 7 de la Ley 2166 de 2021, constituidos al 30 de noviembre de 2025, deber&aacute;n efectuar el suministro inicial de la informaci&oacute;n en el Registro &Uacute;nico de Beneficiarios Finales (RUB), a trav&eacute;s de los sistemas inform&aacute;ticos de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales - DIAN, a m&aacute;s tardar el 31 de enero de 2026, proporcionando la informaci&oacute;n correspondiente a la fecha en que se efect&uacute;a el suministro de la informaci&oacute;n. Las constituidas a partir del 1 de diciembre de 2025, deber&aacute;n hacerlo a m&aacute;s tardar dentro de los dos (2) meses siguientes a la inscripci&oacute;n en el Registro &Uacute;nico Tributario -RUT.</p> </td></tr></tbody>";
 var z=document.getElementById('Table186').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table186').insertRow(0);
@@ -2977,7 +2977,7 @@ else {
 function insRow187()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_907880_2022.htm#INICIO' >907880</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_6960_2024.htm#0' >6960</A> de 2024</p><p>Oficio DIAN <A href='oficio_dian_907880_2022.htm#INICIO' >907880</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table187').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table187').insertRow(0);
@@ -2993,7 +2993,7 @@ else {
 function insRow188()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_12989_2026.htm#0' >12989</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_907880_2022.htm#INICIO' >907880</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table188').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table188').insertRow(0);
@@ -3025,7 +3025,7 @@ else {
 function insRow190()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_0131_2023.htm#INICIO' >131</A> de 2023</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_12989_2026.htm#0' >12989</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table190').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table190').insertRow(0);
@@ -3041,7 +3041,7 @@ else {
 function insRow191()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_906698_2022.htm#INICIO' >906698</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905196_2022.htm#INICIO' >905196</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905159_2022.htm#INICIO' >905159</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_902335_2022.htm#INICIO' >902335</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_0131_2023.htm#INICIO' >131</A> de 2023</p> </td></tr></tbody>";
 var z=document.getElementById('Table191').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table191').insertRow(0);
@@ -3057,7 +3057,7 @@ else {
 function insRow192()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_7615_2023.htm#INICIO' >7615</A> de 2023</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_906698_2022.htm#INICIO' >906698</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905196_2022.htm#INICIO' >905196</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905159_2022.htm#INICIO' >905159</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_902335_2022.htm#INICIO' >902335</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table192').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table192').insertRow(0);
@@ -3073,7 +3073,7 @@ else {
 function insRow193()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Ley 2195 de 2022; Art. <A href='ley_2195_2022.htm#13' >13</A> </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_7615_2023.htm#INICIO' >7615</A> de 2023</p> </td></tr></tbody>";
 var z=document.getElementById('Table193').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table193').insertRow(0);
@@ -3089,7 +3089,7 @@ else {
 function insRow194()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Inciso adicionado por el art&iacute;culo <A href='resolucion_dian_0246_2025.htm#1' >1</A> de la Resoluci&oacute;n 246 de 30 de diciembre de 2025, 'por la cual se adiciona un inciso tercero al art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.4.3.1' >1.4.3.1</A>. de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria, en relaci&oacute;n con la determinaci&oacute;n de nuevos contribuyentes que deben presentar el reporte de conciliaci&oacute;n fiscal', publicada en el Diario Oficial No. 53.354 de 31 de diciembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Ley 2195 de 2022; Art. <A href='ley_2195_2022.htm#13' >13</A> </p> </td></tr></tbody>";
 var z=document.getElementById('Table194').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table194').insertRow(0);
@@ -3105,7 +3105,7 @@ else {
 function insRow195()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_11606_2026.htm#0' >11606</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Inciso adicionado por el art&iacute;culo <A href='resolucion_dian_0246_2025.htm#1' >1</A> de la Resoluci&oacute;n 246 de 30 de diciembre de 2025, 'por la cual se adiciona un inciso tercero al art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.4.3.1' >1.4.3.1</A>. de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria, en relaci&oacute;n con la determinaci&oacute;n de nuevos contribuyentes que deben presentar el reporte de conciliaci&oacute;n fiscal', publicada en el Diario Oficial No. 53.354 de 31 de diciembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table195').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table195').insertRow(0);
@@ -3121,7 +3121,7 @@ else {
 function insRow196()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo adicionado por el art&iacute;culo <A href='resolucion_dian_0234_2025.htm#1' >1</A> de la Resoluci&oacute;n 234 de 5 de noviembre de 2025, 'por la cual se adopta el Servicio Inform&aacute;tico R&eacute;gimen Zona Econ&oacute;mica y Social Especial (SI ZESE) y se corrige un yerro de la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0228_2025.htm#0' >0228</A> del 30 de septiembre de 2025', publicada en el Diario Oficial No. 53.296 de 6 de noviembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_11606_2026.htm#0' >11606</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table196').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table196').insertRow(0);
@@ -3281,7 +3281,7 @@ else {
 function insRow206()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1532_2024.htm#0' >1532</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo adicionado por el art&iacute;culo <A href='resolucion_dian_0234_2025.htm#1' >1</A> de la Resoluci&oacute;n 234 de 5 de noviembre de 2025, 'por la cual se adopta el Servicio Inform&aacute;tico R&eacute;gimen Zona Econ&oacute;mica y Social Especial (SI ZESE) y se corrige un yerro de la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0228_2025.htm#0' >0228</A> del 30 de septiembre de 2025', publicada en el Diario Oficial No. 53.296 de 6 de noviembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table206').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table206').insertRow(0);
@@ -3297,7 +3297,7 @@ else {
 function insRow207()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_11620_2025.htm#0' >11620</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_6304_2024.htm#0' >6304</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1532_2024.htm#0' >1532</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table207').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table207').insertRow(0);
@@ -3313,7 +3313,7 @@ else {
 function insRow208()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_13416_2025.htm#0' >13416</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_12333_2025.htm#0' >12333</A> de 2025</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_11620_2025.htm#0' >11620</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_6304_2024.htm#0' >6304</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table208').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table208').insertRow(0);
@@ -3329,7 +3329,7 @@ else {
 function insRow209()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_5716_2026.htm#0' >5716</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_6212_2024.htm#0' >6212</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_13416_2025.htm#0' >13416</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_12333_2025.htm#0' >12333</A> de 2025</p> </td></tr></tbody>";
 var z=document.getElementById('Table209').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table209').insertRow(0);
@@ -3345,7 +3345,7 @@ else {
 function insRow210()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_10449_2025.htm#0' >10449</A> de 2025</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_5716_2026.htm#0' >5716</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_6212_2024.htm#0' >6212</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table210').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table210').insertRow(0);
@@ -3361,7 +3361,7 @@ else {
 function insRow211()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_16340_2026.htm#0' >16340</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_5990_2024.htm#0' >5990</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_10449_2025.htm#0' >10449</A> de 2025</p> </td></tr></tbody>";
 var z=document.getElementById('Table211').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table211').insertRow(0);
@@ -3377,7 +3377,7 @@ else {
 function insRow212()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_4232_2024.htm#0' >4232</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_16340_2026.htm#0' >16340</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_5990_2024.htm#0' >5990</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table212').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table212').insertRow(0);
@@ -3537,7 +3537,7 @@ else {
 function insRow222()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_10617_2024.htm#0' >10617</A> de 2024</p><p>Concepto DIAN <A href='oficio_dian_5762_2024.htm#0' >5762</A> de 2024</p><p>Concepto DIAN <A href='oficio_dian_4232_2024.htm#0' >4232</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_4232_2024.htm#0' >4232</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table222').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table222').insertRow(0);
@@ -3553,7 +3553,7 @@ else {
 function insRow223()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_4232_2024.htm#0' >4232</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_10617_2024.htm#0' >10617</A> de 2024</p><p>Concepto DIAN <A href='oficio_dian_5762_2024.htm#0' >5762</A> de 2024</p><p>Concepto DIAN <A href='oficio_dian_4232_2024.htm#0' >4232</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table223').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table223').insertRow(0);
@@ -3585,7 +3585,7 @@ else {
 function insRow225()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_16340_2026.htm#0' >16340</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_12633_2026.htm#0' >12633</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_3546_2026.htm#0' >3546</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_13416_2025.htm#0' >13416</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_12333_2025.htm#0' >12333</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_12073_2025.htm#0' >12073</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_12028_2025.htm#0' >12028</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_5475_2025.htm#0' >5475</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_19978_2024.htm#0' >19978</A> de 2024</p><p>Concepto DIAN <A href='oficio_dian_4232_2024.htm#0' >4232</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_4232_2024.htm#0' >4232</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table225').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table225').insertRow(0);
@@ -3601,7 +3601,7 @@ else {
 function insRow226()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_7217_2026.htm#0' >7217</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_6304_2024.htm#0' >6304</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_16340_2026.htm#0' >16340</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_12633_2026.htm#0' >12633</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_3546_2026.htm#0' >3546</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_13416_2025.htm#0' >13416</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_12333_2025.htm#0' >12333</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_12073_2025.htm#0' >12073</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_12028_2025.htm#0' >12028</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_5475_2025.htm#0' >5475</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_19978_2024.htm#0' >19978</A> de 2024</p><p>Concepto DIAN <A href='oficio_dian_4232_2024.htm#0' >4232</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table226').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table226').insertRow(0);
@@ -3617,7 +3617,7 @@ else {
 function insRow227()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1874_2025.htm#0' >1874</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_6304_2024.htm#0' >6304</A> de 2024</p><p>Concepto DIAN <A href='oficio_dian_3656_2024.htm#0' >3656</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_7217_2026.htm#0' >7217</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_6304_2024.htm#0' >6304</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table227').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table227').insertRow(0);
@@ -3633,7 +3633,7 @@ else {
 function insRow228()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1563_2024.htm#0' >1563</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1874_2025.htm#0' >1874</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_6304_2024.htm#0' >6304</A> de 2024</p><p>Concepto DIAN <A href='oficio_dian_3656_2024.htm#0' >3656</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table228').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table228').insertRow(0);
@@ -3649,7 +3649,7 @@ else {
 function insRow229()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_7217_2026.htm#0' >7217</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_1874_2025.htm#0' >1874</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_23570_2024.htm#0' >23570</A> de 2024</p><p>Concepto DIAN <A href='oficio_dian_3656_2024.htm#0' >3656</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1563_2024.htm#0' >1563</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table229').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table229').insertRow(0);
@@ -3665,7 +3665,7 @@ else {
 function insRow230()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_16621_2025.htm#0' >16621</A> de 2025</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_7217_2026.htm#0' >7217</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_1874_2025.htm#0' >1874</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_23570_2024.htm#0' >23570</A> de 2024</p><p>Concepto DIAN <A href='oficio_dian_3656_2024.htm#0' >3656</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table230').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table230').insertRow(0);
@@ -3681,7 +3681,7 @@ else {
 function insRow231()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_16621_2025.htm#0' >16621</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_8661_2024.htm#0' >8661</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_16621_2025.htm#0' >16621</A> de 2025</p> </td></tr></tbody>";
 var z=document.getElementById('Table231').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table231').insertRow(0);
@@ -3697,7 +3697,7 @@ else {
 function insRow232()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_16621_2025.htm#0' >16621</A> de 2025</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_16621_2025.htm#0' >16621</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_8661_2024.htm#0' >8661</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table232').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table232').insertRow(0);
@@ -3713,7 +3713,7 @@ else {
 function insRow233()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_8661_2024.htm#0' >8661</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_16621_2025.htm#0' >16621</A> de 2025</p> </td></tr></tbody>";
 var z=document.getElementById('Table233').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table233').insertRow(0);
@@ -3729,7 +3729,7 @@ else {
 function insRow234()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_0270_2025.htm#0' >270</A> de 2025</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_8661_2024.htm#0' >8661</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table234').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table234').insertRow(0);
@@ -3745,7 +3745,7 @@ else {
 function insRow235()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_8661_2024.htm#0' >8661</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_0270_2025.htm#0' >270</A> de 2025</p> </td></tr></tbody>";
 var z=document.getElementById('Table235').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table235').insertRow(0);
@@ -3761,7 +3761,7 @@ else {
 function insRow236()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_15968_2025.htm#0' >15968</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_8661_2024.htm#0' >8661</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table236').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table236').insertRow(0);
@@ -3777,7 +3777,7 @@ else {
 function insRow237()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_16621_2025.htm#0' >16621</A> de 2025</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_15968_2025.htm#0' >15968</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table237').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table237').insertRow(0);
@@ -3793,7 +3793,7 @@ else {
 function insRow238()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_6038_2025.htm#0' >6038</A> de 2025</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_16621_2025.htm#0' >16621</A> de 2025</p> </td></tr></tbody>";
 var z=document.getElementById('Table238').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table238').insertRow(0);
@@ -3809,7 +3809,7 @@ else {
 function insRow239()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_17077_2026.htm#0' >17077</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_19978_2024.htm#0' >19978</A> de 2024</p><p>Concepto DIAN <A href='oficio_dian_4232_2024.htm#0' >4232</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_6038_2025.htm#0' >6038</A> de 2025</p> </td></tr></tbody>";
 var z=document.getElementById('Table239').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table239').insertRow(0);
@@ -3825,7 +3825,7 @@ else {
 function insRow240()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_4232_2024.htm#0' >4232</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_17077_2026.htm#0' >17077</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_19978_2024.htm#0' >19978</A> de 2024</p><p>Concepto DIAN <A href='oficio_dian_4232_2024.htm#0' >4232</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table240').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table240').insertRow(0);
@@ -3857,7 +3857,7 @@ else {
 function insRow242()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_12633_2026.htm#0' >12633</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_11864_2025.htm#0' >11864</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_6962_2024.htm#0' >6962</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_4232_2024.htm#0' >4232</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table242').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table242').insertRow(0);
@@ -3873,7 +3873,7 @@ else {
 function insRow243()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_13416_2025.htm#0' >13416</A> de 2025</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_12633_2026.htm#0' >12633</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_11864_2025.htm#0' >11864</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_6962_2024.htm#0' >6962</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table243').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table243').insertRow(0);
@@ -3889,7 +3889,7 @@ else {
 function insRow244()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_2837_2024.htm#0' >2837</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_13416_2025.htm#0' >13416</A> de 2025</p> </td></tr></tbody>";
 var z=document.getElementById('Table244').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table244').insertRow(0);
@@ -3921,7 +3921,7 @@ else {
 function insRow246()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_6962_2024.htm#0' >6962</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_2837_2024.htm#0' >2837</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table246').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table246').insertRow(0);
@@ -3937,7 +3937,7 @@ else {
 function insRow247()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_20900_2024.htm#0' >20900</A> de 2024</p><p>Concepto Unificado DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_6962_2024.htm#0' >6962</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table247').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table247').insertRow(0);
@@ -3953,7 +3953,7 @@ else {
 function insRow248()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_10573_2024.htm#0' >10573</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_20900_2024.htm#0' >20900</A> de 2024</p><p>Concepto Unificado DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table248').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table248').insertRow(0);
@@ -3969,7 +3969,7 @@ else {
 function insRow249()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_12633_2026.htm#0' >12633</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_10573_2024.htm#0' >10573</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table249').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table249').insertRow(0);
@@ -3985,7 +3985,7 @@ else {
 function insRow250()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Subsecci&oacute;n adicionada por el art&iacute;culo <A href='resolucion_dian_0011_2026.htm#1' >1</A> de la Resoluci&oacute;n 11 de 23 de abril de 2026, 'por la cual se adiciona una subsecci&oacute;n transitoria a la Secci&oacute;n <A href='resolucion_dian_0227_2025.htm#SECCI&Oacute;N 1.5.1.5' >5</A> del Cap&iacute;tulo 1 del T&iacute;tulo 5 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 000227 de 2015 '&Uacute;nica en materia tributaria, aduanera y cambiaria' para establecer las condiciones para la transmisi&oacute;n de facturas electr&oacute;nicas en casos de reconocimiento voluntario del incumplimiento de la obligaci&oacute;n formal de facturar, en desarrollo de lo dispuesto en art&iacute;culo <A href='decreto_0240_2026.htm#5' >5o</A> del Decreto Legislativo 0240 de 2026', publicada en el Diario Oficial No. 53.475 de 28 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_12633_2026.htm#0' >12633</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table250').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table250').insertRow(0);
@@ -4081,7 +4081,7 @@ else {
 function insRow256()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_2328_2026.htm#0' >2328</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Subsecci&oacute;n adicionada por el art&iacute;culo <A href='resolucion_dian_0011_2026.htm#1' >1</A> de la Resoluci&oacute;n 11 de 23 de abril de 2026, 'por la cual se adiciona una subsecci&oacute;n transitoria a la Secci&oacute;n <A href='resolucion_dian_0227_2025.htm#SECCI&Oacute;N 1.5.1.5' >5</A> del Cap&iacute;tulo 1 del T&iacute;tulo 5 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 000227 de 2015 '&Uacute;nica en materia tributaria, aduanera y cambiaria' para establecer las condiciones para la transmisi&oacute;n de facturas electr&oacute;nicas en casos de reconocimiento voluntario del incumplimiento de la obligaci&oacute;n formal de facturar, en desarrollo de lo dispuesto en art&iacute;culo <A href='decreto_0240_2026.htm#5' >5o</A> del Decreto Legislativo 0240 de 2026', publicada en el Diario Oficial No. 53.475 de 28 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table256').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table256').insertRow(0);
@@ -4145,7 +4145,7 @@ else {
 function insRow260()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_7047_2025.htm#0' >7047</A> de 2025</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_2328_2026.htm#0' >2328</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table260').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table260').insertRow(0);
@@ -4177,7 +4177,7 @@ else {
 function insRow262()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1531_2024.htm#0' >1531</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_7047_2025.htm#0' >7047</A> de 2025</p> </td></tr></tbody>";
 var z=document.getElementById('Table262').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table262').insertRow(0);
@@ -4193,7 +4193,7 @@ else {
 function insRow263()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_20163_2023.htm#INICIO' >20163</A> de 2023</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1531_2024.htm#0' >1531</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table263').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table263').insertRow(0);
@@ -4209,7 +4209,7 @@ else {
 function insRow264()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_8877_2024.htm#0' >8877</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_20163_2023.htm#INICIO' >20163</A> de 2023</p> </td></tr></tbody>";
 var z=document.getElementById('Table264').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table264').insertRow(0);
@@ -4225,7 +4225,7 @@ else {
 function insRow265()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_5527_2025.htm#0' >5527</A> de 2025</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_8877_2024.htm#0' >8877</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table265').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table265').insertRow(0);
@@ -4241,7 +4241,7 @@ else {
 function insRow266()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_12666_2026.htm#0' >12666</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_19132_2026.htm#0' >19132</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table266').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table266').insertRow(0);
@@ -4257,7 +4257,7 @@ else {
 function insRow267()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 1. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.1.5.3.' >4.1.5.3.</A></p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_5527_2025.htm#0' >5527</A> de 2025</p> </td></tr></tbody>";
 var z=document.getElementById('Table267').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table267').insertRow(0);
@@ -4273,7 +4273,7 @@ else {
 function insRow268()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_3633_2024.htm#0' >3633</A> de 2024</p><p>Concepto DIAN <A href='oficio_dian_7309_2023.htm#INICIO' >7309</A> de 2023</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_12666_2026.htm#0' >12666</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table268').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table268').insertRow(0);
@@ -4289,7 +4289,7 @@ else {
 function insRow269()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_12333_2025.htm#0' >12333</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_8129_2025.htm#0' >8129</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_6942_2025.htm#0' >6942</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_3632_2024.htm#0' >3632</A> de 2024</p><p>Oficio DIAN <A href='oficio_dian_2784_2023.htm#INICIO' >2784</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_904126_2022.htm#INICIO' >904126</A> de 2022</p><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 1. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.1.5.' >4.1.5.</A></p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 1. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.1.5.3.' >4.1.5.3.</A></p> </td></tr></tbody>";
 var z=document.getElementById('Table269').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table269').insertRow(0);
@@ -4321,7 +4321,7 @@ else {
 function insRow271()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 1. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.1.5.3.' >4.1.5.3.</A></p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_12333_2025.htm#0' >12333</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_8129_2025.htm#0' >8129</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_6942_2025.htm#0' >6942</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_3632_2024.htm#0' >3632</A> de 2024</p><p>Oficio DIAN <A href='oficio_dian_2784_2023.htm#INICIO' >2784</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_904126_2022.htm#INICIO' >904126</A> de 2022</p><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 1. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.1.5.' >4.1.5.</A></p> </td></tr></tbody>";
 var z=document.getElementById('Table271').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table271').insertRow(0);
@@ -4337,7 +4337,7 @@ else {
 function insRow272()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_2784_2023.htm#INICIO' >2784</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_906702_2022.htm#INICIO' >906702</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_3633_2024.htm#0' >3633</A> de 2024</p><p>Concepto DIAN <A href='oficio_dian_7309_2023.htm#INICIO' >7309</A> de 2023</p> </td></tr></tbody>";
 var z=document.getElementById('Table272').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table272').insertRow(0);
@@ -4353,7 +4353,7 @@ else {
 function insRow273()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_2784_2023.htm#INICIO' >2784</A> de 2023</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 1. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.1.5.3.' >4.1.5.3.</A></p> </td></tr></tbody>";
 var z=document.getElementById('Table273').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table273').insertRow(0);
@@ -4369,7 +4369,7 @@ else {
 function insRow274()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_2784_2023.htm#INICIO' >2784</A> de 2023</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_2784_2023.htm#INICIO' >2784</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_906702_2022.htm#INICIO' >906702</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table274').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table274').insertRow(0);
@@ -4385,7 +4385,7 @@ else {
 function insRow275()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_12666_2026.htm#0' >12666</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_12333_2025.htm#0' >12333</A> de 2025</p><p>Oficio DIAN <A href='oficio_dian_906184_2022.htm#INICIO' >906184</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_2784_2023.htm#INICIO' >2784</A> de 2023</p> </td></tr></tbody>";
 var z=document.getElementById('Table275').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table275').insertRow(0);
@@ -4401,7 +4401,7 @@ else {
 function insRow276()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_904271_2022.htm#INICIO' >904271</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_2784_2023.htm#INICIO' >2784</A> de 2023</p> </td></tr></tbody>";
 var z=document.getElementById('Table276').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table276').insertRow(0);
@@ -4417,7 +4417,7 @@ else {
 function insRow277()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 1. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.1.5.' >4.1.5.</A></p><p>Oficio DIAN <A href='oficio_dian_904271_2022.htm#INICIO' >904271</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_12666_2026.htm#0' >12666</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_12333_2025.htm#0' >12333</A> de 2025</p><p>Oficio DIAN <A href='oficio_dian_906184_2022.htm#INICIO' >906184</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table277').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table277').insertRow(0);
@@ -4433,7 +4433,7 @@ else {
 function insRow278()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_12666_2026.htm#0' >12666</A> de 2026</p><p>Oficio DIAN <A href='oficio_dian_0522_2023.htm#INICIO' >522</A> de 2023</p><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 1. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.1.4.1.' >4.1.4.1.</A></p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_904271_2022.htm#INICIO' >904271</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table278').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table278').insertRow(0);
@@ -4449,7 +4449,7 @@ else {
 function insRow279()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.2.2.' >4.2.2.</A> ; <A href='concepto_tributario_dian_0000106_2022.htm#4.2.3.2.' >4.2.3.2.</A> ; <A href='concepto_tributario_dian_0000106_2022.htm#4.2.4.10.' >4.2.4.10.</A></p><p>Oficio DIAN <A href='oficio_dian_906441_2022.htm#INICIO' >906441</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_914809_2021.htm#INICIO' >914809</A> de 2021</p><p>Oficio DIAN <A href='oficio_dian_901689_2021.htm#INICIO' >901689</A> de 2021</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 1. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.1.5.' >4.1.5.</A></p><p>Oficio DIAN <A href='oficio_dian_904271_2022.htm#INICIO' >904271</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table279').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table279').insertRow(0);
@@ -4465,7 +4465,7 @@ else {
 function insRow280()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_904276_2022.htm#INICIO' >904276</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_901708_2022.htm#INICIO' >901708</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_901706_2022.htm#INICIO' >901706</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_12666_2026.htm#0' >12666</A> de 2026</p><p>Oficio DIAN <A href='oficio_dian_0522_2023.htm#INICIO' >522</A> de 2023</p><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 1. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.1.4.1.' >4.1.4.1.</A></p> </td></tr></tbody>";
 var z=document.getElementById('Table280').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table280').insertRow(0);
@@ -4481,7 +4481,7 @@ else {
 function insRow281()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_901869_2022.htm#INICIO' >901869</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_901867_2022.htm#INICIO' >901867</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_901707_2022.htm#INICIO' >901707</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.2.2.' >4.2.2.</A> ; <A href='concepto_tributario_dian_0000106_2022.htm#4.2.3.2.' >4.2.3.2.</A> ; <A href='concepto_tributario_dian_0000106_2022.htm#4.2.4.10.' >4.2.4.10.</A></p><p>Oficio DIAN <A href='oficio_dian_906441_2022.htm#INICIO' >906441</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_914809_2021.htm#INICIO' >914809</A> de 2021</p><p>Oficio DIAN <A href='oficio_dian_901689_2021.htm#INICIO' >901689</A> de 2021</p> </td></tr></tbody>";
 var z=document.getElementById('Table281').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table281').insertRow(0);
@@ -4497,7 +4497,7 @@ else {
 function insRow282()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_912416_2021.htm#INICIO' >912416</A> de 2021</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_904276_2022.htm#INICIO' >904276</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_901708_2022.htm#INICIO' >901708</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_901706_2022.htm#INICIO' >901706</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table282').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table282').insertRow(0);
@@ -4513,7 +4513,7 @@ else {
 function insRow283()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1511_2024.htm#0' >1511</A> de 2024</p><p>Concepto DIAN <A href='oficio_dian_3932_2023.htm#INICIO' >3932</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_906714_2022.htm#INICIO' >906714</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_901703_2022.htm#INICIO' >901703</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_912416_2021.htm#INICIO' >912416</A> de 2021</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_901869_2022.htm#INICIO' >901869</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_901867_2022.htm#INICIO' >901867</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_901707_2022.htm#INICIO' >901707</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table283').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table283').insertRow(0);
@@ -4529,7 +4529,7 @@ else {
 function insRow284()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_9534_2026.htm#0' >9534</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_14745_2025.htm#0' >14745</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_3932_2023.htm#INICIO' >3932</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_906445_2022.htm#INICIO' >906445</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_906441_2022.htm#INICIO' >906441</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_904137_2022.htm#INICIO' >904137</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_912416_2021.htm#INICIO' >912416</A> de 2021</p> </td></tr></tbody>";
 var z=document.getElementById('Table284').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table284').insertRow(0);
@@ -4545,7 +4545,7 @@ else {
 function insRow285()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.2.4.9.' >4.2.4.9.</A> ; <A href='concepto_tributario_dian_0000106_2022.htm#4.2.5.1.' >4.2.5.1.</A></p><p>Concepto DIAN <A href='oficio_dian_10193_2026.htm#0' >10193</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_3932_2023.htm#INICIO' >3932</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_906445_2022.htm#INICIO' >906445</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_904137_2022.htm#INICIO' >904137</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1511_2024.htm#0' >1511</A> de 2024</p><p>Concepto DIAN <A href='oficio_dian_3932_2023.htm#INICIO' >3932</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_906714_2022.htm#INICIO' >906714</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_901703_2022.htm#INICIO' >901703</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_912416_2021.htm#INICIO' >912416</A> de 2021</p> </td></tr></tbody>";
 var z=document.getElementById('Table285').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table285').insertRow(0);
@@ -4561,7 +4561,7 @@ else {
 function insRow286()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.2.1.' >4.2.1.</A> ; <A href='concepto_tributario_dian_0000106_2022.htm#4.2.2.2.1.' >4.2.2.2.1.</A> ; <A href='concepto_tributario_dian_0000106_2022.htm#4.2.3.2.' >&#160;4.2.3.2.</A></p><p>Concepto DIAN <A href='oficio_dian_9534_2026.htm#0' >9534</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_1511_2024.htm#0' >1511</A> de 2024</p><p>Oficio DIAN <A href='oficio_dian_906714_2022.htm#INICIO' >906714</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_901869_2022.htm#INICIO' >901869</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_901867_2022.htm#INICIO' >901867</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_901707_2022.htm#INICIO' >901707</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_901689_2021.htm#INICIO' >901689</A> de 2021</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_9534_2026.htm#0' >9534</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_14745_2025.htm#0' >14745</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_3932_2023.htm#INICIO' >3932</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_906445_2022.htm#INICIO' >906445</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_906441_2022.htm#INICIO' >906441</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_904137_2022.htm#INICIO' >904137</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table286').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table286').insertRow(0);
@@ -4577,7 +4577,7 @@ else {
 function insRow287()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.2.2.' >4.2.2.</A></p><p>Concepto DIAN <A href='oficio_dian_10193_2026.htm#0' >10193</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.2.4.9.' >4.2.4.9.</A> ; <A href='concepto_tributario_dian_0000106_2022.htm#4.2.5.1.' >4.2.5.1.</A></p><p>Concepto DIAN <A href='oficio_dian_10193_2026.htm#0' >10193</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_3932_2023.htm#INICIO' >3932</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_906445_2022.htm#INICIO' >906445</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_904137_2022.htm#INICIO' >904137</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table287').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table287').insertRow(0);
@@ -4593,7 +4593,7 @@ else {
 function insRow288()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.2.5.1.' >4.2.5.1.</A></p><p>Oficio DIAN <A href='oficio_dian_913885_2021.htm#INICIO' >913885</A> de 2021</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.2.1.' >4.2.1.</A> ; <A href='concepto_tributario_dian_0000106_2022.htm#4.2.2.2.1.' >4.2.2.2.1.</A> ; <A href='concepto_tributario_dian_0000106_2022.htm#4.2.3.2.' >&#160;4.2.3.2.</A></p><p>Concepto DIAN <A href='oficio_dian_9534_2026.htm#0' >9534</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_1511_2024.htm#0' >1511</A> de 2024</p><p>Oficio DIAN <A href='oficio_dian_906714_2022.htm#INICIO' >906714</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_901869_2022.htm#INICIO' >901869</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_901867_2022.htm#INICIO' >901867</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_901707_2022.htm#INICIO' >901707</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_901689_2021.htm#INICIO' >901689</A> de 2021</p> </td></tr></tbody>";
 var z=document.getElementById('Table288').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table288').insertRow(0);
@@ -4609,7 +4609,7 @@ else {
 function insRow289()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_901869_2022.htm#INICIO' >901869</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_908670_2021.htm#INICIO' >908670</A> de 2021</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.2.2.' >4.2.2.</A></p><p>Concepto DIAN <A href='oficio_dian_10193_2026.htm#0' >10193</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table289').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table289').insertRow(0);
@@ -4625,7 +4625,7 @@ else {
 function insRow290()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.2.2.' >4.2.2.</A></p><p>Oficio DIAN <A href='oficio_dian_901708_2022.htm#INICIO' >901708</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.2.5.1.' >4.2.5.1.</A></p><p>Oficio DIAN <A href='oficio_dian_913885_2021.htm#INICIO' >913885</A> de 2021</p> </td></tr></tbody>";
 var z=document.getElementById('Table290').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table290').insertRow(0);
@@ -4641,7 +4641,7 @@ else {
 function insRow291()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.2.4.7.' >4.2.4.7.</A></p><p>Oficio DIAN <A href='oficio_dian_908670_2021.htm#INICIO' >908670</A> de 2021</p><p>Oficio DIAN <A href='oficio_dian_908122_2021.htm#INICIO' >908122</A> de 2021</p><p>Oficio DIAN <A href='oficio_dian_903875_2021.htm#INICIO' >903875</A> de 2021</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_901869_2022.htm#INICIO' >901869</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_908670_2021.htm#INICIO' >908670</A> de 2021</p> </td></tr></tbody>";
 var z=document.getElementById('Table291').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table291').insertRow(0);
@@ -4657,7 +4657,7 @@ else {
 function insRow292()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.2.4.17.' >4.2.4.17.</A></p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_18940_2026.htm#0' >18940</A> de 2026</p><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.2.2.' >4.2.2.</A></p><p>Oficio DIAN <A href='oficio_dian_901708_2022.htm#INICIO' >901708</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table292').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table292').insertRow(0);
@@ -4673,7 +4673,7 @@ else {
 function insRow293()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.2.4.9.' >4.2.4.9.</A></p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.2.4.7.' >4.2.4.7.</A></p><p>Oficio DIAN <A href='oficio_dian_908670_2021.htm#INICIO' >908670</A> de 2021</p><p>Oficio DIAN <A href='oficio_dian_908122_2021.htm#INICIO' >908122</A> de 2021</p><p>Oficio DIAN <A href='oficio_dian_903875_2021.htm#INICIO' >903875</A> de 2021</p> </td></tr></tbody>";
 var z=document.getElementById('Table293').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table293').insertRow(0);
@@ -4689,7 +4689,7 @@ else {
 function insRow294()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.2.4.6.' >4.2.4.6.</A></p><p>Oficio DIAN <A href='oficio_dian_903875_2021.htm#INICIO' >903875</A> de 2021</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.2.4.17.' >4.2.4.17.</A></p> </td></tr></tbody>";
 var z=document.getElementById('Table294').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table294').insertRow(0);
@@ -4705,7 +4705,7 @@ else {
 function insRow295()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.2.4.6.' >4.2.4.6.</A></p><p>Oficio DIAN <A href='oficio_dian_903875_2021.htm#INICIO' >903875</A> de 2021</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.2.4.9.' >4.2.4.9.</A></p> </td></tr></tbody>";
 var z=document.getElementById('Table295').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table295').insertRow(0);
@@ -4721,7 +4721,7 @@ else {
 function insRow296()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo V. Cap&iacute;tulo 1. Num. <A href='concepto_tributario_dian_0000106_2022.htm#5.1.1.1.' >5.1.1.1.</A></p><p>Oficio DIAN <A href='oficio_dian_906781_2022.htm#INICIO' >906781</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.2.4.6.' >4.2.4.6.</A></p><p>Oficio DIAN <A href='oficio_dian_903875_2021.htm#INICIO' >903875</A> de 2021</p> </td></tr></tbody>";
 var z=document.getElementById('Table296').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table296').insertRow(0);
@@ -4737,7 +4737,7 @@ else {
 function insRow297()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_4716_2023.htm#INICIO' >4716</A> de 2023</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo IV. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#4.2.4.6.' >4.2.4.6.</A></p><p>Oficio DIAN <A href='oficio_dian_903875_2021.htm#INICIO' >903875</A> de 2021</p> </td></tr></tbody>";
 var z=document.getElementById('Table297').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table297').insertRow(0);
@@ -4753,7 +4753,7 @@ else {
 function insRow298()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_13331_2023.htm#INICIO' >13331</A> de 2023</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo V. Cap&iacute;tulo 1. Num. <A href='concepto_tributario_dian_0000106_2022.htm#5.1.1.1.' >5.1.1.1.</A></p><p>Oficio DIAN <A href='oficio_dian_906781_2022.htm#INICIO' >906781</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table298').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table298').insertRow(0);
@@ -4769,7 +4769,7 @@ else {
 function insRow299()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1213_2026.htm#0' >1213</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_19132_2026.htm#0' >19132</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_4716_2023.htm#INICIO' >4716</A> de 2023</p> </td></tr></tbody>";
 var z=document.getElementById('Table299').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table299').insertRow(0);
@@ -4785,7 +4785,7 @@ else {
 function insRow300()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_9471_2026.htm#0' >9471</A> de 2026</p><p>Oficio DIAN <A href='oficio_dian_906782_2022.htm#INICIO' >906782</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_13331_2023.htm#INICIO' >13331</A> de 2023</p> </td></tr></tbody>";
 var z=document.getElementById('Table300').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table300').insertRow(0);
@@ -4801,7 +4801,7 @@ else {
 function insRow301()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_13331_2023.htm#INICIO' >13331</A> de 2023</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1213_2026.htm#0' >1213</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table301').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table301').insertRow(0);
@@ -4817,7 +4817,7 @@ else {
 function insRow302()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo II. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#2.2.6.1.' >2.2.6.1.</A></p><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo V. Cap&iacute;tulo 1. Num. <A href='concepto_tributario_dian_0000106_2022.htm#5.1.1.1.' >5.1.1.1.</A></p><p>Concepto DIAN <A href='oficio_dian_4716_2023.htm#INICIO' >4716</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_3418_2023.htm#INICIO' >3418</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_906781_2022.htm#INICIO' >906781</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_9471_2026.htm#0' >9471</A> de 2026</p><p>Oficio DIAN <A href='oficio_dian_906782_2022.htm#INICIO' >906782</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table302').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table302').insertRow(0);
@@ -4833,7 +4833,7 @@ else {
 function insRow303()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_3902_2025.htm#0' >3902</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_7058_2024.htm#0' >7058</A> de 2024</p><p>Concepto DIAN <A href='oficio_dian_4716_2023.htm#INICIO' >4716</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_906773_2022.htm#INICIO' >906773</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_906713_2022.htm#INICIO' >906713</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_906701_2022.htm#INICIO' >906701</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905562_2022.htm#INICIO' >905562</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905552_2022.htm#INICIO' >905552</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_904921_2022.htm#INICIO' >904921</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_13331_2023.htm#INICIO' >13331</A> de 2023</p> </td></tr></tbody>";
 var z=document.getElementById('Table303').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table303').insertRow(0);
@@ -4849,7 +4849,7 @@ else {
 function insRow304()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_16346_2026.htm#0' >16346</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_19132_2026.htm#0' >19132</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table304').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table304').insertRow(0);
@@ -4865,7 +4865,7 @@ else {
 function insRow305()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_16346_2026.htm#0' >16346</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo II. Cap&iacute;tulo 2. Num. <A href='concepto_tributario_dian_0000106_2022.htm#2.2.6.1.' >2.2.6.1.</A></p><p>Concepto Unificado Sistema de facturaci&oacute;n electr&oacute;nica DIAN <A href='concepto_tributario_dian_0000106_2022.htm#0' >106</A> de 2022; T&iacute;tulo V. Cap&iacute;tulo 1. Num. <A href='concepto_tributario_dian_0000106_2022.htm#5.1.1.1.' >5.1.1.1.</A></p><p>Concepto DIAN <A href='oficio_dian_4716_2023.htm#INICIO' >4716</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_3418_2023.htm#INICIO' >3418</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_906781_2022.htm#INICIO' >906781</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table305').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table305').insertRow(0);
@@ -4881,7 +4881,7 @@ else {
 function insRow306()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Resoluci&oacute;n DIAN <A href='resolucion_dian_0227_2025.htm#0' >227</A> de 2025; Art. <A href='resolucion_dian_0227_2025.htm#1.6.5.2.2' >1.6.5.2.2</A> </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_3902_2025.htm#0' >3902</A> de 2025</p><p>Concepto DIAN <A href='oficio_dian_7058_2024.htm#0' >7058</A> de 2024</p><p>Concepto DIAN <A href='oficio_dian_4716_2023.htm#INICIO' >4716</A> de 2023</p><p>Oficio DIAN <A href='oficio_dian_906773_2022.htm#INICIO' >906773</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_906713_2022.htm#INICIO' >906713</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_906701_2022.htm#INICIO' >906701</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905562_2022.htm#INICIO' >905562</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_905552_2022.htm#INICIO' >905552</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_904921_2022.htm#INICIO' >904921</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table306').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table306').insertRow(0);
@@ -4897,7 +4897,7 @@ else {
 function insRow307()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_0094_2022.htm#0' >94</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_16346_2026.htm#0' >16346</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table307').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table307').insertRow(0);
@@ -4913,7 +4913,7 @@ else {
 function insRow308()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Resoluci&oacute;n DIAN <A href='resolucion_dian_0227_2025.htm#0' >227</A> de 2025; Art. <A href='resolucion_dian_0227_2025.htm#1.6.5.2.2' >1.6.5.2.2</A> </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_16346_2026.htm#0' >16346</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table308').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table308').insertRow(0);
@@ -4929,7 +4929,7 @@ else {
 function insRow309()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_0114_2019.htm#INICIO' >114</A> de 2019 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Resoluci&oacute;n DIAN <A href='resolucion_dian_0227_2025.htm#0' >227</A> de 2025; Art. <A href='resolucion_dian_0227_2025.htm#1.6.5.2.2' >1.6.5.2.2</A> </p> </td></tr></tbody>";
 var z=document.getElementById('Table309').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table309').insertRow(0);
@@ -4945,7 +4945,7 @@ else {
 function insRow310()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_1430_2019.htm#INICIO' >1430</A> de 2019 &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_0094_2022.htm#0' >94</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table310').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table310').insertRow(0);
@@ -4961,7 +4961,7 @@ else {
 function insRow311()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Resoluci&oacute;n DIAN 227 de 2025; Art. <A href='resolucion_dian_0227_2025.htm#1.2.2.20' >1.2.2.20</A> </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Resoluci&oacute;n DIAN <A href='resolucion_dian_0227_2025.htm#0' >227</A> de 2025; Art. <A href='resolucion_dian_0227_2025.htm#1.6.5.2.2' >1.6.5.2.2</A> </p> </td></tr></tbody>";
 var z=document.getElementById('Table311').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table311').insertRow(0);
@@ -4977,7 +4977,7 @@ else {
 function insRow312()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_1430_2019.htm#INICIO' >1430</A> de 2019 &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_0114_2019.htm#INICIO' >114</A> de 2019 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table312').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table312').insertRow(0);
@@ -4993,7 +4993,7 @@ else {
 function insRow313()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_914511_2021.htm#INICIO' >914511</A> de 2021</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_1430_2019.htm#INICIO' >1430</A> de 2019 &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table313').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table313').insertRow(0);
@@ -5009,7 +5009,7 @@ else {
 function insRow314()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_914511_2021.htm#INICIO' >914511</A> de 2021</p><p>Oficio DIAN <A href='oficio_dian_1430_2019.htm#INICIO' >1430</A> de 2019 &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Resoluci&oacute;n DIAN 227 de 2025; Art. <A href='resolucion_dian_0227_2025.htm#1.2.2.20' >1.2.2.20</A> </p> </td></tr></tbody>";
 var z=document.getElementById('Table314').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table314').insertRow(0);
@@ -5025,7 +5025,7 @@ else {
 function insRow315()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_3912_2018.htm#INICIO' >3912</A> de 2018 &#160;</p><p>Oficio Tributario DIAN <A href='oficio_dian_45532_2014.htm#INICIO' >45532</A> de 2014 &#160;&#160;&#160;&#160;&#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_1430_2019.htm#INICIO' >1430</A> de 2019 &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table315').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table315').insertRow(0);
@@ -5041,7 +5041,7 @@ else {
 function insRow316()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_3912_2018.htm#INICIO' >3912</A> de 2018 &#160;</p><p>Oficio Tributario DIAN <A href='oficio_dian_45532_2014.htm#INICIO' >45532</A> de 2014 &#160;&#160;&#160;&#160;&#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_914511_2021.htm#INICIO' >914511</A> de 2021</p> </td></tr></tbody>";
 var z=document.getElementById('Table316').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table316').insertRow(0);
@@ -5057,7 +5057,7 @@ else {
 function insRow317()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_904835_2022.htm#INICIO' >904835</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_903550_2020.htm#INICIO' >903550</A> de 2020</p><p>Oficio DIAN <A href='oficio_dian_3912_2018.htm#INICIO' >3912</A> de 2018 &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_914511_2021.htm#INICIO' >914511</A> de 2021</p><p>Oficio DIAN <A href='oficio_dian_1430_2019.htm#INICIO' >1430</A> de 2019 &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table317').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table317').insertRow(0);
@@ -5073,7 +5073,7 @@ else {
 function insRow318()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_45532_2014.htm#INICIO' >45532</A> de 2014 &#160;&#160;&#160;&#160;&#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_3912_2018.htm#INICIO' >3912</A> de 2018 &#160;</p><p>Oficio Tributario DIAN <A href='oficio_dian_45532_2014.htm#INICIO' >45532</A> de 2014 &#160;&#160;&#160;&#160;&#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table318').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table318').insertRow(0);
@@ -5089,7 +5089,7 @@ else {
 function insRow319()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_45532_2014.htm#INICIO' >45532</A> de 2014 &#160;&#160;&#160;&#160;&#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_3912_2018.htm#INICIO' >3912</A> de 2018 &#160;</p><p>Oficio Tributario DIAN <A href='oficio_dian_45532_2014.htm#INICIO' >45532</A> de 2014 &#160;&#160;&#160;&#160;&#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table319').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table319').insertRow(0);
@@ -5105,7 +5105,7 @@ else {
 function insRow320()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_16340_2026.htm#0' >16340</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_904835_2022.htm#INICIO' >904835</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_903550_2020.htm#INICIO' >903550</A> de 2020</p><p>Oficio DIAN <A href='oficio_dian_3912_2018.htm#INICIO' >3912</A> de 2018 &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table320').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table320').insertRow(0);
@@ -5121,7 +5121,7 @@ else {
 function insRow321()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_16340_2026.htm#0' >16340</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_45532_2014.htm#INICIO' >45532</A> de 2014 &#160;&#160;&#160;&#160;&#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table321').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table321').insertRow(0);
@@ -5137,7 +5137,7 @@ else {
 function insRow322()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio Tributario DIAN <A href='oficio_dian_33438_2015.htm#INICIO' >33438</A> de 2015 &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_45532_2014.htm#INICIO' >45532</A> de 2014 &#160;&#160;&#160;&#160;&#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table322').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table322').insertRow(0);
@@ -5153,7 +5153,7 @@ else {
 function insRow323()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio Tributario DIAN <A href='oficio_dian_33438_2015.htm#INICIO' >33438</A> de 2015 &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_16340_2026.htm#0' >16340</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table323').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table323').insertRow(0);
@@ -5169,7 +5169,7 @@ else {
 function insRow324()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_0725_2018.htm#inicio' >725</A> de 2018 &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_19134_2026.htm#0' >19134</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table324').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table324').insertRow(0);
@@ -5185,7 +5185,7 @@ else {
 function insRow325()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Resoluci&oacute;n DIAN <A href='resolucion_dian_0015_2018.htm#inicio' >15</A> de 2018</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_16340_2026.htm#0' >16340</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table325').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table325').insertRow(0);
@@ -5201,7 +5201,7 @@ else {
 function insRow326()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_904833_2022.htm#INICIO' >904833</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_910627_2020.htm#INICIO' >910627</A> de 2020</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio Tributario DIAN <A href='oficio_dian_33438_2015.htm#INICIO' >33438</A> de 2015 &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table326').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table326').insertRow(0);
@@ -5217,7 +5217,7 @@ else {
 function insRow327()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Resoluci&oacute;n DIAN <A href='resolucion_dian_0015_2018.htm#inicio' >15</A> de 2018</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio Tributario DIAN <A href='oficio_dian_33438_2015.htm#INICIO' >33438</A> de 2015 &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table327').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table327').insertRow(0);
@@ -5233,7 +5233,7 @@ else {
 function insRow328()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_15188_2026.htm#0' >15188</A> de 2026</p><p>Oficio DIAN <A href='oficio_dian_904833_2022.htm#INICIO' >904833</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_910627_2020.htm#INICIO' >910627</A> de 2020</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_0725_2018.htm#inicio' >725</A> de 2018 &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table328').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table328').insertRow(0);
@@ -5249,7 +5249,7 @@ else {
 function insRow329()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_9474_2026.htm#0' >9474</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Resoluci&oacute;n DIAN <A href='resolucion_dian_0015_2018.htm#inicio' >15</A> de 2018</p> </td></tr></tbody>";
 var z=document.getElementById('Table329').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table329').insertRow(0);
@@ -5265,7 +5265,7 @@ else {
 function insRow330()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio Tributario DIAN <A href='oficio_dian_33438_2015.htm#inicio' >33438</A> de 2015 &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_904833_2022.htm#INICIO' >904833</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_910627_2020.htm#INICIO' >910627</A> de 2020</p> </td></tr></tbody>";
 var z=document.getElementById('Table330').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table330').insertRow(0);
@@ -5281,7 +5281,7 @@ else {
 function insRow331()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo sustituido por el art&iacute;culo 1 de la Resoluci&oacute;n 241 de 24 de diciembre de 2025, 'por la cual se sustituye el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.9' >9</A> del T&iacute;tulo 6, de la Parte 1 y el numeral 2 del art&iacute;culo 3o de Anexos de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 000<A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir del 1o de enero de 2026.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Resoluci&oacute;n DIAN <A href='resolucion_dian_0015_2018.htm#inicio' >15</A> de 2018</p> </td></tr></tbody>";
 var z=document.getElementById('Table331').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table331').insertRow(0);
@@ -5297,7 +5297,7 @@ else {
 function insRow332()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>&gt;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_15188_2026.htm#0' >15188</A> de 2026</p><p>Oficio DIAN <A href='oficio_dian_904833_2022.htm#INICIO' >904833</A> de 2022</p><p>Oficio DIAN <A href='oficio_dian_910627_2020.htm#INICIO' >910627</A> de 2020</p> </td></tr></tbody>";
 var z=document.getElementById('Table332').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table332').insertRow(0);
@@ -5313,7 +5313,7 @@ else {
 function insRow333()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_7117_2026.htm#0' >7117</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_9474_2026.htm#0' >9474</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table333').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table333').insertRow(0);
@@ -5329,7 +5329,7 @@ else {
 function insRow334()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_7117_2026.htm#0' >7117</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio Tributario DIAN <A href='oficio_dian_33438_2015.htm#inicio' >33438</A> de 2015 &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table334').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table334').insertRow(0);
@@ -5361,7 +5361,7 @@ else {
 function insRow336()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>. Sobre el tema tratado en este art&iacute;culo consultar el art&iacute;culo <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >1.6.9.1</A>&gt;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>&gt;</p> </td></tr></tbody>";
 var z=document.getElementById('Table336').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table336').insertRow(0);
@@ -5377,7 +5377,7 @@ else {
 function insRow337()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo sustituido por el art&iacute;culo 1 de la Resoluci&oacute;n 241 de 24 de diciembre de 2025, 'por la cual se sustituye el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.9' >9</A> del T&iacute;tulo 6, de la Parte 1 y el numeral 2 del art&iacute;culo 3o de Anexos de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 000<A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir del 1o de enero de 2026.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_7117_2026.htm#0' >7117</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table337').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table337').insertRow(0);
@@ -5393,7 +5393,7 @@ else {
 function insRow338()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_10520_2025.htm#0' >10520</A> de 2025</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_7117_2026.htm#0' >7117</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table338').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table338').insertRow(0);
@@ -5409,7 +5409,7 @@ else {
 function insRow339()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>. Sobre el tema tratado en este art&iacute;culo consultar el art&iacute;culo <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.2' >1.6.9.2</A>&gt;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo sustituido por el art&iacute;culo 1 de la Resoluci&oacute;n 241 de 24 de diciembre de 2025, 'por la cual se sustituye el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.9' >9</A> del T&iacute;tulo 6, de la Parte 1 y el numeral 2 del art&iacute;culo 3o de Anexos de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 000<A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir del 1o de enero de 2026.</p> </td></tr></tbody>";
 var z=document.getElementById('Table339').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table339').insertRow(0);
@@ -5425,7 +5425,7 @@ else {
 function insRow340()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo sustituido por el art&iacute;culo 1 de la Resoluci&oacute;n 241 de 24 de diciembre de 2025, 'por la cual se sustituye el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.9' >9</A> del T&iacute;tulo 6, de la Parte 1 y el numeral 2 del art&iacute;culo 3o de Anexos de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 000<A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir del 1o de enero de 2026.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>. Sobre el tema tratado en este art&iacute;culo consultar el art&iacute;culo <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >1.6.9.1</A>&gt;</p> </td></tr></tbody>";
 var z=document.getElementById('Table340').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table340').insertRow(0);
@@ -5441,7 +5441,7 @@ else {
 function insRow341()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_18414_2026.htm#0' >18414</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo sustituido por el art&iacute;culo 1 de la Resoluci&oacute;n 241 de 24 de diciembre de 2025, 'por la cual se sustituye el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.9' >9</A> del T&iacute;tulo 6, de la Parte 1 y el numeral 2 del art&iacute;culo 3o de Anexos de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 000<A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir del 1o de enero de 2026.</p> </td></tr></tbody>";
 var z=document.getElementById('Table341').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table341').insertRow(0);
@@ -5457,7 +5457,7 @@ else {
 function insRow342()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>. Sobre el tema tratado en este art&iacute;culo consultar el art&iacute;culo <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.3' >1.6.9.3</A>&gt;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_10520_2025.htm#0' >10520</A> de 2025</p> </td></tr></tbody>";
 var z=document.getElementById('Table342').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table342').insertRow(0);
@@ -5473,7 +5473,7 @@ else {
 function insRow343()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo sustituido por el art&iacute;culo 1 de la Resoluci&oacute;n 241 de 24 de diciembre de 2025, 'por la cual se sustituye el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.9' >9</A> del T&iacute;tulo 6, de la Parte 1 y el numeral 2 del art&iacute;culo 3o de Anexos de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 000<A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir del 1o de enero de 2026.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>. Sobre el tema tratado en este art&iacute;culo consultar el art&iacute;culo <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.2' >1.6.9.2</A>&gt;</p> </td></tr></tbody>";
 var z=document.getElementById('Table343').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table343').insertRow(0);
@@ -5489,7 +5489,7 @@ else {
 function insRow344()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_17685_2026.htm#0' >17685</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo sustituido por el art&iacute;culo 1 de la Resoluci&oacute;n 241 de 24 de diciembre de 2025, 'por la cual se sustituye el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.9' >9</A> del T&iacute;tulo 6, de la Parte 1 y el numeral 2 del art&iacute;culo 3o de Anexos de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 000<A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir del 1o de enero de 2026.</p> </td></tr></tbody>";
 var z=document.getElementById('Table344').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table344').insertRow(0);
@@ -5505,7 +5505,7 @@ else {
 function insRow345()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>. Sobre el tema tratado en este art&iacute;culo consultar el art&iacute;culo <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.4' >1.6.9.4</A>&gt;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_18414_2026.htm#0' >18414</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table345').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table345').insertRow(0);
@@ -5521,7 +5521,7 @@ else {
 function insRow346()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo sustituido por el art&iacute;culo 1 de la Resoluci&oacute;n 241 de 24 de diciembre de 2025, 'por la cual se sustituye el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.9' >9</A> del T&iacute;tulo 6, de la Parte 1 y el numeral 2 del art&iacute;culo 3o de Anexos de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 000<A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir del 1o de enero de 2026.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>. Sobre el tema tratado en este art&iacute;culo consultar el art&iacute;culo <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.3' >1.6.9.3</A>&gt;</p> </td></tr></tbody>";
 var z=document.getElementById('Table346').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table346').insertRow(0);
@@ -5537,7 +5537,7 @@ else {
 function insRow347()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>. Sobre el tema tratado en este art&iacute;culo consultar el art&iacute;culo <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.5' >1.6.9.5</A>&gt;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo sustituido por el art&iacute;culo 1 de la Resoluci&oacute;n 241 de 24 de diciembre de 2025, 'por la cual se sustituye el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.9' >9</A> del T&iacute;tulo 6, de la Parte 1 y el numeral 2 del art&iacute;culo 3o de Anexos de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 000<A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir del 1o de enero de 2026.</p> </td></tr></tbody>";
 var z=document.getElementById('Table347').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table347').insertRow(0);
@@ -5553,7 +5553,7 @@ else {
 function insRow348()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo sustituido por el art&iacute;culo 1 de la Resoluci&oacute;n 241 de 24 de diciembre de 2025, 'por la cual se sustituye el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.9' >9</A> del T&iacute;tulo 6, de la Parte 1 y el numeral 2 del art&iacute;culo 3o de Anexos de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 000<A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir del 1o de enero de 2026.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_17685_2026.htm#0' >17685</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table348').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table348').insertRow(0);
@@ -5569,7 +5569,7 @@ else {
 function insRow349()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>. Sobre el tema tratado en este art&iacute;culo consultar el art&iacute;culo <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.6' >1.6.9.6</A>&gt;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>. Sobre el tema tratado en este art&iacute;culo consultar el art&iacute;culo <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.4' >1.6.9.4</A>&gt;</p> </td></tr></tbody>";
 var z=document.getElementById('Table349').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table349').insertRow(0);
@@ -5601,7 +5601,7 @@ else {
 function insRow351()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>. Sobre el tema tratado en este art&iacute;culo consultar el art&iacute;culo <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.7' >1.6.9.7</A>&gt;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>. Sobre el tema tratado en este art&iacute;culo consultar el art&iacute;culo <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.5' >1.6.9.5</A>&gt;</p> </td></tr></tbody>";
 var z=document.getElementById('Table351').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table351').insertRow(0);
@@ -5633,7 +5633,7 @@ else {
 function insRow353()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>&gt;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>. Sobre el tema tratado en este art&iacute;culo consultar el art&iacute;culo <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.6' >1.6.9.6</A>&gt;</p> </td></tr></tbody>";
 var z=document.getElementById('Table353').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table353').insertRow(0);
@@ -5665,7 +5665,7 @@ else {
 function insRow355()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>. Sobre el tema tratado en este art&iacute;culo consultar el art&iacute;culo <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.9' >1.6.9.9</A>&gt;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>. Sobre el tema tratado en este art&iacute;culo consultar el art&iacute;culo <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.7' >1.6.9.7</A>&gt;</p> </td></tr></tbody>";
 var z=document.getElementById('Table355').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table355').insertRow(0);
@@ -5697,7 +5697,7 @@ else {
 function insRow357()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_17685_2026.htm#0' >17685</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>&gt;</p> </td></tr></tbody>";
 var z=document.getElementById('Table357').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table357').insertRow(0);
@@ -5713,7 +5713,7 @@ else {
 function insRow358()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>. Sobre el tema tratado en este art&iacute;culo consultar el art&iacute;culo <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.10' >1.6.9.10</A>&gt;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo sustituido por el art&iacute;culo 1 de la Resoluci&oacute;n 241 de 24 de diciembre de 2025, 'por la cual se sustituye el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.9' >9</A> del T&iacute;tulo 6, de la Parte 1 y el numeral 2 del art&iacute;culo 3o de Anexos de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 000<A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir del 1o de enero de 2026.</p> </td></tr></tbody>";
 var z=document.getElementById('Table358').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table358').insertRow(0);
@@ -5729,7 +5729,7 @@ else {
 function insRow359()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo sustituido por el art&iacute;culo 1 de la Resoluci&oacute;n 241 de 24 de diciembre de 2025, 'por la cual se sustituye el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.9' >9</A> del T&iacute;tulo 6, de la Parte 1 y el numeral 2 del art&iacute;culo 3o de Anexos de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 000<A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir del 1o de enero de 2026.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>. Sobre el tema tratado en este art&iacute;culo consultar el art&iacute;culo <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.9' >1.6.9.9</A>&gt;</p> </td></tr></tbody>";
 var z=document.getElementById('Table359').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table359').insertRow(0);
@@ -5745,7 +5745,7 @@ else {
 function insRow360()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>. Sobre el tema tratado en este art&iacute;culo consultar el art&iacute;culo <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.11' >1.6.9.11</A>&gt;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo sustituido por el art&iacute;culo 1 de la Resoluci&oacute;n 241 de 24 de diciembre de 2025, 'por la cual se sustituye el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.9' >9</A> del T&iacute;tulo 6, de la Parte 1 y el numeral 2 del art&iacute;culo 3o de Anexos de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 000<A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir del 1o de enero de 2026.</p> </td></tr></tbody>";
 var z=document.getElementById('Table360').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table360').insertRow(0);
@@ -5761,7 +5761,7 @@ else {
 function insRow361()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Resoluci&oacute;n 228 de.2025; Art. <A href='resolucion_dian_0228_2025.htm#1' >1</A> Par. Transitorio (R. 227 de 2025; Art. <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> Par. Transitorio)</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_17685_2026.htm#0' >17685</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table361').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table361').insertRow(0);
@@ -5777,7 +5777,7 @@ else {
 function insRow362()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Numeral modificado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#1' >1</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>. Sobre el tema tratado en este art&iacute;culo consultar el art&iacute;culo <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.10' >1.6.9.10</A>&gt;</p> </td></tr></tbody>";
 var z=document.getElementById('Table362').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table362').insertRow(0);
@@ -5793,7 +5793,7 @@ else {
 function insRow363()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>1.3. La expresi&oacute;n <span class='b_aj'>'Operador de Plataforma Sujeto a Reporte' </span>significa cualquier Operador de Plataforma, que sea residente a efectos fiscales en la Rep&uacute;blica de Colombia o, cuando un Operador de Plataforma no tenga residencia a efectos fiscales, ya sea que:</p><p>1.3.1. Est&eacute; regida bajo las leyes de la Rep&uacute;blica de Colombia; o</p><p>1.3.2. Tenga su sede efectiva de administraci&oacute;n en la Rep&uacute;blica de Colombia.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo sustituido por el art&iacute;culo 1 de la Resoluci&oacute;n 241 de 24 de diciembre de 2025, 'por la cual se sustituye el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.9' >9</A> del T&iacute;tulo 6, de la Parte 1 y el numeral 2 del art&iacute;culo 3o de Anexos de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 000<A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir del 1o de enero de 2026.</p> </td></tr></tbody>";
 var z=document.getElementById('Table363').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table363').insertRow(0);
@@ -5809,7 +5809,7 @@ else {
 function insRow364()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_2762_2026.htm#0' >2762</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto ariginal de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Consultar el texto original de este cap&iacute;tulo directamente en este <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.1' >vinculo</A>. Sobre el tema tratado en este art&iacute;culo consultar el art&iacute;culo <A href='resolucion_dian_2025-textos_derogados.htm#1.6.9.11' >1.6.9.11</A>&gt;</p> </td></tr></tbody>";
 var z=document.getElementById('Table364').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table364').insertRow(0);
@@ -5825,7 +5825,7 @@ else {
 function insRow365()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Numeral modificado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#2' >2</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Resoluci&oacute;n 228 de.2025; Art. <A href='resolucion_dian_0228_2025.htm#1' >1</A> Par. Transitorio (R. 227 de 2025; Art. <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> Par. Transitorio)</p> </td></tr></tbody>";
 var z=document.getElementById('Table365').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table365').insertRow(0);
@@ -5841,7 +5841,7 @@ else {
 function insRow366()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>1.9. La expresi&oacute;n '<span class='b_aj'>Actividad Relevante</span>' significa:</p><p>1.9.1. Un Servicio Relevante; o</p><p>1.9.2. La venta de Bienes por Contraprestaci&oacute;n</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Numeral modificado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#1' >1</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table366').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table366').insertRow(0);
@@ -5857,7 +5857,7 @@ else {
 function insRow367()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_11801_2025.htm#0' >11801</A> de 2025</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>1.3. La expresi&oacute;n <span class='b_aj'>'Operador de Plataforma Sujeto a Reporte' </span>significa cualquier Operador de Plataforma, que sea residente a efectos fiscales en la Rep&uacute;blica de Colombia o, cuando un Operador de Plataforma no tenga residencia a efectos fiscales, ya sea que:</p><p>1.3.1. Est&eacute; regida bajo las leyes de la Rep&uacute;blica de Colombia; o</p><p>1.3.2. Tenga su sede efectiva de administraci&oacute;n en la Rep&uacute;blica de Colombia.</p> </td></tr></tbody>";
 var z=document.getElementById('Table367').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table367').insertRow(0);
@@ -5873,7 +5873,7 @@ else {
 function insRow368()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Numeral derogado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#10' >10</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_2762_2026.htm#0' >2762</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table368').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table368').insertRow(0);
@@ -5889,7 +5889,7 @@ else {
 function insRow369()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>3.1.1. Que se identifica en una lista p&uacute;blica, la cual contiene las jurisdicciones signatarias del Acuerdo Multilateral de Autoridades Competentes relativo al Intercambio Autom&aacute;tico de Informaci&oacute;n sobre Plataformas Digitales.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Numeral modificado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#2' >2</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table369').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table369').insertRow(0);
@@ -5905,7 +5905,7 @@ else {
 function insRow370()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Numeral modificado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#3' >3</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>1.9. La expresi&oacute;n '<span class='b_aj'>Actividad Relevante</span>' significa:</p><p>1.9.1. Un Servicio Relevante; o</p><p>1.9.2. La venta de Bienes por Contraprestaci&oacute;n</p> </td></tr></tbody>";
 var z=document.getElementById('Table370').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table370').insertRow(0);
@@ -5921,7 +5921,7 @@ else {
 function insRow371()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>3.2. La expresi&oacute;n '<span class='b_aj'>Jurisdicci&oacute;n Reportable</span>' es la Rep&uacute;blica de Colombia y cualquier jurisdicci&oacute;n diferente a la Rep&uacute;blica de Colombia.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_11801_2025.htm#0' >11801</A> de 2025</p> </td></tr></tbody>";
 var z=document.getElementById('Table371').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table371').insertRow(0);
@@ -5937,7 +5937,7 @@ else {
 function insRow372()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Numeral modificado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#4' >4</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Numeral derogado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#10' >10</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table372').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table372').insertRow(0);
@@ -5953,7 +5953,7 @@ else {
 function insRow373()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>3.5. La expresi&oacute;n '<span class='b_aj'>Direcci&oacute;n Principal</span>' significa la direcci&oacute;n de residencia principal de un Vendedor Individual, as&iacute; como la direcci&oacute;n que es el domicilio social de una Entidad Vendedora.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>3.1.1. Que se identifica en una lista p&uacute;blica, la cual contiene las jurisdicciones signatarias del Acuerdo Multilateral de Autoridades Competentes relativo al Intercambio Autom&aacute;tico de Informaci&oacute;n sobre Plataformas Digitales.</p> </td></tr></tbody>";
 var z=document.getElementById('Table373').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table373').insertRow(0);
@@ -5969,7 +5969,7 @@ else {
 function insRow374()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Par&aacute;grafo adicionado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#1' >1</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Numeral modificado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#3' >3</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table374').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table374').insertRow(0);
@@ -5985,7 +5985,7 @@ else {
 function insRow375()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_9471_2026.htm#0' >9471</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_8528_2026.htm#0' >8528</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_14610_2025.htm#0' >14610</A> de 2025</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>3.2. La expresi&oacute;n '<span class='b_aj'>Jurisdicci&oacute;n Reportable</span>' es la Rep&uacute;blica de Colombia y cualquier jurisdicci&oacute;n diferente a la Rep&uacute;blica de Colombia.</p> </td></tr></tbody>";
 var z=document.getElementById('Table375').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table375').insertRow(0);
@@ -6001,7 +6001,7 @@ else {
 function insRow376()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Numeral derogado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#10' >10</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Numeral modificado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#4' >4</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table376').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table376').insertRow(0);
@@ -6017,7 +6017,7 @@ else {
 function insRow377()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>1.3. No obstante, lo dispuesto en los numerales 1.1.3 y 1.2.3 del presente art&iacute;culo, no es necesario recopilar el NIT o el n&uacute;mero de registro mercantil, respectivamente, si:</p><p>1.3.1. La Jurisdicci&oacute;n de Residencia del Vendedor no emite un NIT o n&uacute;mero de registro mercantil al Vendedor; o</p><p>1.3.2. La Jurisdicci&oacute;n de Residencia del Vendedor no requiere la recopilaci&oacute;n del NIT emitido a dicho Vendedor.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>3.5. La expresi&oacute;n '<span class='b_aj'>Direcci&oacute;n Principal</span>' significa la direcci&oacute;n de residencia principal de un Vendedor Individual, as&iacute; como la direcci&oacute;n que es el domicilio social de una Entidad Vendedora.</p> </td></tr></tbody>";
 var z=document.getElementById('Table377').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table377').insertRow(0);
@@ -6033,7 +6033,7 @@ else {
 function insRow378()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Numeral modificado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#5' >5</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Par&aacute;grafo adicionado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#1' >1</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table378').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table378').insertRow(0);
@@ -6049,7 +6049,7 @@ else {
 function insRow379()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>3.1. Un Operador de la Plataforma Sujeto a Reporte debe considerar que la jurisdicci&oacute;n de residencia fiscal es la determinada conforme al numeral 1.2 del presente art&iacute;culo.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_9471_2026.htm#0' >9471</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_8528_2026.htm#0' >8528</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_14610_2025.htm#0' >14610</A> de 2025</p> </td></tr></tbody>";
 var z=document.getElementById('Table379').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table379').insertRow(0);
@@ -6065,7 +6065,7 @@ else {
 function insRow380()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Numeral modificado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#6' >6</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Numeral derogado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#10' >10</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table380').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table380').insertRow(0);
@@ -6081,7 +6081,7 @@ else {
 function insRow381()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>7.2. Cuando un Operador de Plataforma cumple con las obligaciones de Debida Diligencia para un Operador de Plataforma Sujeto a Reporte con respecto a la misma Plataforma de conformidad con el numeral anterior, dicho Operador de Plataforma puede llevar a cabo los procedimientos de Debida Diligencia de conformidad con reglas sustancialmente similares en su jurisdicci&oacute;n asociada.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>1.3. No obstante, lo dispuesto en los numerales 1.1.3 y 1.2.3 del presente art&iacute;culo, no es necesario recopilar el NIT o el n&uacute;mero de registro mercantil, respectivamente, si:</p><p>1.3.1. La Jurisdicci&oacute;n de Residencia del Vendedor no emite un NIT o n&uacute;mero de registro mercantil al Vendedor; o</p><p>1.3.2. La Jurisdicci&oacute;n de Residencia del Vendedor no requiere la recopilaci&oacute;n del NIT emitido a dicho Vendedor.</p> </td></tr></tbody>";
 var z=document.getElementById('Table381').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table381').insertRow(0);
@@ -6097,7 +6097,7 @@ else {
 function insRow382()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Numeral modificado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#7' >7</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Numeral modificado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#5' >5</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table382').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table382').insertRow(0);
@@ -6113,7 +6113,7 @@ else {
 function insRow383()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>1.3. No obstante, lo dispuesto en los subp&aacute;rrafos 1.1 y 1.2 del presente art&iacute;culo, no se requiere que la informaci&oacute;n en relaci&oacute;n con un Vendedor Reportable se informe a la administraci&oacute;n tributaria de la Rep&uacute;blica de Colombia y cualquier otra jurisdicci&oacute;n diferente a la Rep&uacute;blica de Colombia, ni se ponga a disposici&oacute;n de dicho Vendedor Reportable en circunstancias en las que la Plataforma de Reporte el Operador ha obtenido garant&iacute;as adecuadas de que otro Operador de Plataforma cumple con las obligaciones de informaci&oacute;n de este art&iacute;culo:</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>3.1. Un Operador de la Plataforma Sujeto a Reporte debe considerar que la jurisdicci&oacute;n de residencia fiscal es la determinada conforme al numeral 1.2 del presente art&iacute;culo.</p> </td></tr></tbody>";
 var z=document.getElementById('Table383').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table383').insertRow(0);
@@ -6129,7 +6129,7 @@ else {
 function insRow384()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Numeral modificado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#7' >7</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Numeral modificado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#6' >6</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table384').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table384').insertRow(0);
@@ -6145,7 +6145,7 @@ else {
 function insRow385()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>1.3.2. Con respecto a dicho Vendedor Reportable, que no sea un Vendedor Reportable residente en la Rep&uacute;blica de Colombia y cualquier otra jurisdicci&oacute;n diferente a la Rep&uacute;blica de Colombia, bajo reglas sustancialmente similares en una jurisdicci&oacute;n asociada.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>7.2. Cuando un Operador de Plataforma cumple con las obligaciones de Debida Diligencia para un Operador de Plataforma Sujeto a Reporte con respecto a la misma Plataforma de conformidad con el numeral anterior, dicho Operador de Plataforma puede llevar a cabo los procedimientos de Debida Diligencia de conformidad con reglas sustancialmente similares en su jurisdicci&oacute;n asociada.</p> </td></tr></tbody>";
 var z=document.getElementById('Table385').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table385').insertRow(0);
@@ -6161,7 +6161,7 @@ else {
 function insRow386()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Numeral modificado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#8' >8</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Numeral modificado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#7' >7</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table386').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table386').insertRow(0);
@@ -6177,7 +6177,7 @@ else {
 function insRow387()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>2.2.3. Los Identificadores de Cuenta Financiera, en la medida en que est&eacute;n disponibles para el Operador de Plataforma Sujeto a Reporte y la jurisdicci&oacute;n de residencia del Vendedor Reportable est&eacute; incluida en lista;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>1.3. No obstante, lo dispuesto en los subp&aacute;rrafos 1.1 y 1.2 del presente art&iacute;culo, no se requiere que la informaci&oacute;n en relaci&oacute;n con un Vendedor Reportable se informe a la administraci&oacute;n tributaria de la Rep&uacute;blica de Colombia y cualquier otra jurisdicci&oacute;n diferente a la Rep&uacute;blica de Colombia, ni se ponga a disposici&oacute;n de dicho Vendedor Reportable en circunstancias en las que la Plataforma de Reporte el Operador ha obtenido garant&iacute;as adecuadas de que otro Operador de Plataforma cumple con las obligaciones de informaci&oacute;n de este art&iacute;culo:</p> </td></tr></tbody>";
 var z=document.getElementById('Table387').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table387').insertRow(0);
@@ -6193,7 +6193,7 @@ else {
 function insRow388()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Numeral modificado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#8' >8</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Numeral modificado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#7' >7</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table388').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table388').insertRow(0);
@@ -6209,7 +6209,7 @@ else {
 function insRow389()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>2.3.1. Los art&iacute;culos que se requieren recolectar conforme al numeral 1 del Art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la presente resoluci&oacute;n;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>1.3.2. Con respecto a dicho Vendedor Reportable, que no sea un Vendedor Reportable residente en la Rep&uacute;blica de Colombia y cualquier otra jurisdicci&oacute;n diferente a la Rep&uacute;blica de Colombia, bajo reglas sustancialmente similares en una jurisdicci&oacute;n asociada.</p> </td></tr></tbody>";
 var z=document.getElementById('Table389').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table389').insertRow(0);
@@ -6241,7 +6241,7 @@ else {
 function insRow391()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>2.3.3. El (los) Identificador(es) de Cuenta Financiera, en la medida en que est&eacute; disponible para el Operador de Plataforma Sujeto a Reporte la jurisdicci&oacute;n de residencia del Vendedor Reportable o la jurisdicci&oacute;n en la que se encuentra la propiedad inmueble est&eacute; incluida en lista;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>2.2.3. Los Identificadores de Cuenta Financiera, en la medida en que est&eacute;n disponibles para el Operador de Plataforma Sujeto a Reporte y la jurisdicci&oacute;n de residencia del Vendedor Reportable est&eacute; incluida en lista;</p> </td></tr></tbody>";
 var z=document.getElementById('Table391').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table391').insertRow(0);
@@ -6273,7 +6273,7 @@ else {
 function insRow393()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>2.3.4. Cuando sea diferente del nombre del Vendedor Reportable, el nombre del titular de la cuenta financiera a la que se paga o acredita la Contraprestaci&oacute;n, en la medida disponible para el Operador de Plataforma Sujeto a Reporte, as&iacute; como cualquier otra informaci&oacute;n de identificaci&oacute;n disponible para la Plataforma Sujeto a Reporte cuando sea diferente del nombre del Vendedor Reportable, el nombre del titular de la cuenta financiera a la que se paga o acredita la Contraprestaci&oacute;n, en la medida disponible para el Operador de Plataforma Sujeto a Reporte, as&iacute; como cualquier otra informaci&oacute;n de identificaci&oacute;n disponible para el Operador de Plataforma Sujeto a Reporte;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>2.3.1. Los art&iacute;culos que se requieren recolectar conforme al numeral 1 del Art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la presente resoluci&oacute;n;</p> </td></tr></tbody>";
 var z=document.getElementById('Table393').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table393').insertRow(0);
@@ -6289,7 +6289,7 @@ else {
 function insRow394()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo adicionado &#160;por el art&iacute;culo 1 de la Resoluci&oacute;n 240 de 24 de diciembre de 2025, 'por la cual se adiciona el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.11' >11</A> 'Intercambio de Informaci&oacute;n de Proveedores de Servicios de Criptoactivos' al T&iacute;tulo 6 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Numeral modificado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#8' >8</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table394').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table394').insertRow(0);
@@ -6305,7 +6305,7 @@ else {
 function insRow395()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo adicionado &#160;por el art&iacute;culo 1 de la Resoluci&oacute;n 240 de 24 de diciembre de 2025, 'por la cual se adiciona el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.11' >11</A> 'Intercambio de Informaci&oacute;n de Proveedores de Servicios de Criptoactivos' al T&iacute;tulo 6 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>2.3.3. El (los) Identificador(es) de Cuenta Financiera, en la medida en que est&eacute; disponible para el Operador de Plataforma Sujeto a Reporte la jurisdicci&oacute;n de residencia del Vendedor Reportable o la jurisdicci&oacute;n en la que se encuentra la propiedad inmueble est&eacute; incluida en lista;</p> </td></tr></tbody>";
 var z=document.getElementById('Table395').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table395').insertRow(0);
@@ -6321,7 +6321,7 @@ else {
 function insRow396()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_18444_2026.htm#0' >18444</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Numeral modificado por el art&iacute;culo <A href='resolucion_dian_0228_2025.htm#8' >8</A> de la Resoluci&oacute;n 228 de 30 de septiembre de 2025, 'por la cual se adicionan los numerales 3.2.1. y 3.2.2. al numeral 3.2. del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, se modifica el numeral 1.3. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 1.9 del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.2.1 al numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.5. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A>, el numeral 3.1 del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, el numeral 7.2 del numeral 7 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A>, los numerales 1.3. y 1.3.2. del numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A>, y los numerales 2.2.3., 2.3.1. y 2.3.3. del numeral 2 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.4' >1.6.10.4</A> y se deroga el numeral 3.1.1. del numeral 3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.2' >1.6.10.2</A> y el numeral 1.3 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.6.10.3' >1.6.10.3</A> de la Resoluci&oacute;n n&uacute;mero 000227 de 2025, que incorpor&oacute; la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0199_2024.htm#0' >199</A> de 2024, por la cual se establece para el a&ntilde;o gravable 2025 y siguientes, el contenido, las caracter&iacute;sticas t&eacute;cnicas y los plazos para la presentaci&oacute;n de la informaci&oacute;n que deben suministrar los Operadores de Plataformas Sujetos a Reportar a la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN) de conformidad con la Ley 1661 de 2013 y en cumplimiento del 'Acuerdo Multilateral de Autoridades Competentes en relaci&oacute;n con el Intercambio Autom&aacute;tico de Informaci&oacute;n de ingresos derivados a trav&eacute;s de Plataformas Digitales', publicada en el Diario Oficial No. 53.260 de 1 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table396').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table396').insertRow(0);
@@ -6337,7 +6337,7 @@ else {
 function insRow397()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo adicionado &#160;por el art&iacute;culo 1 de la Resoluci&oacute;n 240 de 24 de diciembre de 2025, 'por la cual se adiciona el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.11' >11</A> 'Intercambio de Informaci&oacute;n de Proveedores de Servicios de Criptoactivos' al T&iacute;tulo 6 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 &#160;de 2025:</span></p><p>2.3.4. Cuando sea diferente del nombre del Vendedor Reportable, el nombre del titular de la cuenta financiera a la que se paga o acredita la Contraprestaci&oacute;n, en la medida disponible para el Operador de Plataforma Sujeto a Reporte, as&iacute; como cualquier otra informaci&oacute;n de identificaci&oacute;n disponible para la Plataforma Sujeto a Reporte cuando sea diferente del nombre del Vendedor Reportable, el nombre del titular de la cuenta financiera a la que se paga o acredita la Contraprestaci&oacute;n, en la medida disponible para el Operador de Plataforma Sujeto a Reporte, as&iacute; como cualquier otra informaci&oacute;n de identificaci&oacute;n disponible para el Operador de Plataforma Sujeto a Reporte;</p> </td></tr></tbody>";
 var z=document.getElementById('Table397').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table397').insertRow(0);
@@ -6353,7 +6353,7 @@ else {
 function insRow398()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_18444_2026.htm#0' >18444</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo adicionado &#160;por el art&iacute;culo 1 de la Resoluci&oacute;n 240 de 24 de diciembre de 2025, 'por la cual se adiciona el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.11' >11</A> 'Intercambio de Informaci&oacute;n de Proveedores de Servicios de Criptoactivos' al T&iacute;tulo 6 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table398').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table398').insertRow(0);
@@ -6369,7 +6369,7 @@ else {
 function insRow399()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_18444_2026.htm#0' >18444</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo adicionado &#160;por el art&iacute;culo 1 de la Resoluci&oacute;n 240 de 24 de diciembre de 2025, 'por la cual se adiciona el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.11' >11</A> 'Intercambio de Informaci&oacute;n de Proveedores de Servicios de Criptoactivos' al T&iacute;tulo 6 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table399').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table399').insertRow(0);
@@ -6385,7 +6385,7 @@ else {
 function insRow400()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo adicionado &#160;por el art&iacute;culo 1 de la Resoluci&oacute;n 240 de 24 de diciembre de 2025, 'por la cual se adiciona el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.11' >11</A> 'Intercambio de Informaci&oacute;n de Proveedores de Servicios de Criptoactivos' al T&iacute;tulo 6 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_18444_2026.htm#0' >18444</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table400').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table400').insertRow(0);
@@ -6417,7 +6417,7 @@ else {
 function insRow402()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo adicionado &#160;por el art&iacute;culo 1 de la Resoluci&oacute;n 240 de 24 de diciembre de 2025, 'por la cual se adiciona el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.11' >11</A> 'Intercambio de Informaci&oacute;n de Proveedores de Servicios de Criptoactivos' al T&iacute;tulo 6 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_18444_2026.htm#0' >18444</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table402').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table402').insertRow(0);
@@ -6433,7 +6433,7 @@ else {
 function insRow403()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo adicionado &#160;por el art&iacute;culo 1 de la Resoluci&oacute;n 240 de 24 de diciembre de 2025, 'por la cual se adiciona el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.11' >11</A> 'Intercambio de Informaci&oacute;n de Proveedores de Servicios de Criptoactivos' al T&iacute;tulo 6 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_18444_2026.htm#0' >18444</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table403').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table403').insertRow(0);
@@ -6497,7 +6497,7 @@ else {
 function insRow407()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_18444_2026.htm#0' >18444</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo adicionado &#160;por el art&iacute;culo 1 de la Resoluci&oacute;n 240 de 24 de diciembre de 2025, 'por la cual se adiciona el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.11' >11</A> 'Intercambio de Informaci&oacute;n de Proveedores de Servicios de Criptoactivos' al T&iacute;tulo 6 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table407').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table407').insertRow(0);
@@ -6545,7 +6545,7 @@ else {
 function insRow410()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1217_2026.htm#0' >1217</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_11800_2025.htm#0' >11800</A> de 2025</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo adicionado &#160;por el art&iacute;culo 1 de la Resoluci&oacute;n 240 de 24 de diciembre de 2025, 'por la cual se adiciona el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.11' >11</A> 'Intercambio de Informaci&oacute;n de Proveedores de Servicios de Criptoactivos' al T&iacute;tulo 6 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table410').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table410').insertRow(0);
@@ -6561,7 +6561,7 @@ else {
 function insRow411()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1217_2026.htm#0' >1217</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_18444_2026.htm#0' >18444</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table411').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table411').insertRow(0);
@@ -6577,7 +6577,7 @@ else {
 function insRow412()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1217_2026.htm#0' >1217</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo adicionado &#160;por el art&iacute;culo 1 de la Resoluci&oacute;n 240 de 24 de diciembre de 2025, 'por la cual se adiciona el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.11' >11</A> 'Intercambio de Informaci&oacute;n de Proveedores de Servicios de Criptoactivos' al T&iacute;tulo 6 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table412').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table412').insertRow(0);
@@ -6593,7 +6593,7 @@ else {
 function insRow413()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1217_2026.htm#0' >1217</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Cap&iacute;tulo adicionado &#160;por el art&iacute;culo 1 de la Resoluci&oacute;n 240 de 24 de diciembre de 2025, 'por la cual se adiciona el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.11' >11</A> 'Intercambio de Informaci&oacute;n de Proveedores de Servicios de Criptoactivos' al T&iacute;tulo 6 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table413').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table413').insertRow(0);
@@ -6609,7 +6609,7 @@ else {
 function insRow414()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_904821_2021.htm#INICIO' >904821</A> de 2021</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1217_2026.htm#0' >1217</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_11800_2025.htm#0' >11800</A> de 2025</p> </td></tr></tbody>";
 var z=document.getElementById('Table414').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table414').insertRow(0);
@@ -6625,7 +6625,7 @@ else {
 function insRow415()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_907106_2021.htm#INICIO' >907106</A> de 2021</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1217_2026.htm#0' >1217</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table415').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table415').insertRow(0);
@@ -6641,7 +6641,7 @@ else {
 function insRow416()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_907106_2021.htm#INICIO' >907106</A> de 2021</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1217_2026.htm#0' >1217</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table416').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table416').insertRow(0);
@@ -6657,7 +6657,7 @@ else {
 function insRow417()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1734_2026.htm#0' >1734</A> de 2026</p><p>Oficio DIAN <A href='oficio_dian_907106_2021.htm#INICIO' >907106</A> de 2021</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1217_2026.htm#0' >1217</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table417').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table417').insertRow(0);
@@ -6673,7 +6673,7 @@ else {
 function insRow418()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_907106_2021.htm#INICIO' >907106</A> de 2021</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_904821_2021.htm#INICIO' >904821</A> de 2021</p> </td></tr></tbody>";
 var z=document.getElementById('Table418').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table418').insertRow(0);
@@ -6705,7 +6705,7 @@ else {
 function insRow420()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Consejo de Estado</span></p><p>- Demanda de nulidad contra este art&iacute;culo. Negada. Consejo de Estado, Secci&oacute;n Cuarta, Expediente No. 11001-03-27-000-2021-00092-00(<A href='11001-03-27-000-2021-00092-00(26190)_20230622.htm#0' >26190</A>) de 22/06/2023, Consejero Ponente Dr. Myriam Stella Guti&eacute;rrez Arg&uuml;ello.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_907106_2021.htm#INICIO' >907106</A> de 2021</p> </td></tr></tbody>";
 var z=document.getElementById('Table420').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table420').insertRow(0);
@@ -6721,7 +6721,7 @@ else {
 function insRow421()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Consejo de Estado</span></p><p>- Demanda de nulidad contra este art&iacute;culo. Negada. Consejo de Estado, Secci&oacute;n Cuarta, Expediente No. 11001-03-27-000-2021-00092-00(<A href='11001-03-27-000-2021-00092-00(26190)_20230622.htm#0' >26190</A>) de 22/06/2023, Consejero Ponente Dr. Myriam Stella Guti&eacute;rrez Arg&uuml;ello.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_1734_2026.htm#0' >1734</A> de 2026</p><p>Oficio DIAN <A href='oficio_dian_907106_2021.htm#INICIO' >907106</A> de 2021</p> </td></tr></tbody>";
 var z=document.getElementById('Table421').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table421').insertRow(0);
@@ -6737,7 +6737,7 @@ else {
 function insRow422()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Consejo de Estado</span></p><p>- Demanda de nulidad contra este art&iacute;culo. Negada. Consejo de Estado, Secci&oacute;n Cuarta, Expediente No. 11001-03-27-000-2021-00092-00(<A href='11001-03-27-000-2021-00092-00(26190)_20230622.htm#0' >26190</A>) de 22/06/2023, Consejero Ponente Dr. Myriam Stella Guti&eacute;rrez Arg&uuml;ello.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_907106_2021.htm#INICIO' >907106</A> de 2021</p> </td></tr></tbody>";
 var z=document.getElementById('Table422').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table422').insertRow(0);
@@ -6753,7 +6753,7 @@ else {
 function insRow423()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Resoluci&oacute;n DIAN 46 de 2019; Art. <A href='resolucion_dian_0046_2019.htm#9' >9</A> </p><p>Resoluci&oacute;n DIAN <A href='resolucion_dian_0227_2025.htm#0' >227</A> de 2025; Art. <A href='resolucion_dian_0227_2025.htm#1.6.5.1.3.1' >1.6.5.1.3.1</A> Inc. 2o.; Art. <A href='resolucion_dian_0227_2025.htm#1.6.5.1.3.2' >1.6.5.1.3.2</A> &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_907106_2021.htm#INICIO' >907106</A> de 2021</p> </td></tr></tbody>";
 var z=document.getElementById('Table423').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table423').insertRow(0);
@@ -6769,7 +6769,7 @@ else {
 function insRow424()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_914499_2021.htm#INICIO' >914499</A> de 2021</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Consejo de Estado</span></p><p>- Demanda de nulidad contra este art&iacute;culo. Negada. Consejo de Estado, Secci&oacute;n Cuarta, Expediente No. 11001-03-27-000-2021-00092-00(<A href='11001-03-27-000-2021-00092-00(26190)_20230622.htm#0' >26190</A>) de 22/06/2023, Consejero Ponente Dr. Myriam Stella Guti&eacute;rrez Arg&uuml;ello.</p> </td></tr></tbody>";
 var z=document.getElementById('Table424').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table424').insertRow(0);
@@ -6785,7 +6785,7 @@ else {
 function insRow425()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_914499_2021.htm#INICIO' >914499</A> de 2021</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Consejo de Estado</span></p><p>- Demanda de nulidad contra este art&iacute;culo. Negada. Consejo de Estado, Secci&oacute;n Cuarta, Expediente No. 11001-03-27-000-2021-00092-00(<A href='11001-03-27-000-2021-00092-00(26190)_20230622.htm#0' >26190</A>) de 22/06/2023, Consejero Ponente Dr. Myriam Stella Guti&eacute;rrez Arg&uuml;ello.</p> </td></tr></tbody>";
 var z=document.getElementById('Table425').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table425').insertRow(0);
@@ -6801,7 +6801,7 @@ else {
 function insRow426()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Circular DIAN <A href='circular_dian_0020_2020.htm#inicio' >20</A> de 2020 </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Consejo de Estado</span></p><p>- Demanda de nulidad contra este art&iacute;culo. Negada. Consejo de Estado, Secci&oacute;n Cuarta, Expediente No. 11001-03-27-000-2021-00092-00(<A href='11001-03-27-000-2021-00092-00(26190)_20230622.htm#0' >26190</A>) de 22/06/2023, Consejero Ponente Dr. Myriam Stella Guti&eacute;rrez Arg&uuml;ello.</p> </td></tr></tbody>";
 var z=document.getElementById('Table426').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table426').insertRow(0);
@@ -6817,7 +6817,7 @@ else {
 function insRow427()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_9481_2024.htm#0' >9481</A> de 2024</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Resoluci&oacute;n DIAN 46 de 2019; Art. <A href='resolucion_dian_0046_2019.htm#9' >9</A> </p><p>Resoluci&oacute;n DIAN <A href='resolucion_dian_0227_2025.htm#0' >227</A> de 2025; Art. <A href='resolucion_dian_0227_2025.htm#1.6.5.1.3.1' >1.6.5.1.3.1</A> Inc. 2o.; Art. <A href='resolucion_dian_0227_2025.htm#1.6.5.1.3.2' >1.6.5.1.3.2</A> &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table427').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table427').insertRow(0);
@@ -6833,7 +6833,7 @@ else {
 function insRow428()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Consejo de Estado, Secci&oacute;n Cuarta, Expediente No. 08001-23-33-000-2023-00090-01(<A href='08001-23-33-000-2023-00090-01(28318)_20240516.htm#0' >28318</A>) de 16 de mayo de 2024, C.P. Dr. Wilson Ramos Gir&oacute;n. </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_914499_2021.htm#INICIO' >914499</A> de 2021</p> </td></tr></tbody>";
 var z=document.getElementById('Table428').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table428').insertRow(0);
@@ -6849,7 +6849,7 @@ else {
 function insRow429()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Consejo de Estado, Secci&oacute;n Cuarta, Expediente No. 11001-03-27-000-2021-00053-00(<A href='11001-03-27-000-2021-00053-00(25650)_20221027.htm#inicio' >25650</A>) de 27 de octubre de 2022, C.P. Dr. Milton Chaves Garc&iacute;a. </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_914499_2021.htm#INICIO' >914499</A> de 2021</p> </td></tr></tbody>";
 var z=document.getElementById('Table429').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table429').insertRow(0);
@@ -6865,7 +6865,7 @@ else {
 function insRow430()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Consejo de Estado</span></p><p>- Demanda de nulidad contra este art&iacute;culo. Negada. Consejo de Estado, Secci&oacute;n Cuarta, Expediente No. 11001-03-27-000-2021-00053-00(<A href='11001-03-27-000-2021-00053-00(25650)_20221027.htm#inicio' >25650</A>) de 2022/10/27, Consejero Ponente Dr. Milton Chaves Garc&iacute;a.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Circular DIAN <A href='circular_dian_0020_2020.htm#inicio' >20</A> de 2020 </p> </td></tr></tbody>";
 var z=document.getElementById('Table430').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table430').insertRow(0);
@@ -6881,7 +6881,7 @@ else {
 function insRow431()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Consejo de Estado</span></p><p>- Control inmediato de legalidad sobre esta norma. Consejo de Estado, Sala Plena, Expediente No. 11001-03-15-000-2020-03590-00, Fallo de 2020/10/26, Consejero Ponente Dr. Jos&eacute; Roberto S&aacute;chica M&eacute;ndez. Art&iacute;culo declarado ajustado a derecho. (tr&aacute;nsito a cosa juzgada relativa).</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_9481_2024.htm#0' >9481</A> de 2024</p> </td></tr></tbody>";
 var z=document.getElementById('Table431').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table431').insertRow(0);
@@ -6897,7 +6897,7 @@ else {
 function insRow432()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Consejo de Estado</span></p><p>- Control inmediato de legalidad sobre esta norma. Consejo de Estado, Sala Plena, Expediente No. 11001-03-15-000-2020-03590-00, Fallo de 2020/10/26, Consejero Ponente Dr. Jos&eacute; Roberto S&aacute;chica M&eacute;ndez. Art&iacute;culo declarado ajustado a derecho. (tr&aacute;nsito a cosa juzgada relativa).</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Consejo de Estado, Secci&oacute;n Cuarta, Expediente No. 08001-23-33-000-2023-00090-01(<A href='08001-23-33-000-2023-00090-01(28318)_20240516.htm#0' >28318</A>) de 16 de mayo de 2024, C.P. Dr. Wilson Ramos Gir&oacute;n. </p> </td></tr></tbody>";
 var z=document.getElementById('Table432').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table432').insertRow(0);
@@ -6913,7 +6913,7 @@ else {
 function insRow433()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Consejo de Estado</span></p><p>- Control inmediato de legalidad sobre esta norma. Consejo de Estado, Sala Plena, Expediente No. 11001-03-15-000-2020-03590-00, Fallo de 2020/10/26, Consejero Ponente Dr. Jos&eacute; Roberto S&aacute;chica M&eacute;ndez. Art&iacute;culo declarado ajustado a derecho. (tr&aacute;nsito a cosa juzgada relativa).</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Consejo de Estado, Secci&oacute;n Cuarta, Expediente No. 11001-03-27-000-2021-00053-00(<A href='11001-03-27-000-2021-00053-00(25650)_20221027.htm#inicio' >25650</A>) de 27 de octubre de 2022, C.P. Dr. Milton Chaves Garc&iacute;a. </p> </td></tr></tbody>";
 var z=document.getElementById('Table433').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table433').insertRow(0);
@@ -6929,7 +6929,7 @@ else {
 function insRow434()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio Tributario DIAN <A href='oficio_dian_75762_2006.htm#1' >75762</A> de 2006</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Consejo de Estado</span></p><p>- Demanda de nulidad contra este art&iacute;culo. Negada. Consejo de Estado, Secci&oacute;n Cuarta, Expediente No. 11001-03-27-000-2021-00053-00(<A href='11001-03-27-000-2021-00053-00(25650)_20221027.htm#inicio' >25650</A>) de 2022/10/27, Consejero Ponente Dr. Milton Chaves Garc&iacute;a.</p> </td></tr></tbody>";
 var z=document.getElementById('Table434').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table434').insertRow(0);
@@ -6945,7 +6945,7 @@ else {
 function insRow435()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_914504_2021.htm#INICIO' >914504</A> de 2021</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Consejo de Estado</span></p><p>- Control inmediato de legalidad sobre esta norma. Consejo de Estado, Sala Plena, Expediente No. 11001-03-15-000-2020-03590-00, Fallo de 2020/10/26, Consejero Ponente Dr. Jos&eacute; Roberto S&aacute;chica M&eacute;ndez. Art&iacute;culo declarado ajustado a derecho. (tr&aacute;nsito a cosa juzgada relativa).</p> </td></tr></tbody>";
 var z=document.getElementById('Table435').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table435').insertRow(0);
@@ -6961,7 +6961,7 @@ else {
 function insRow436()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Circular DIAN <A href='circular_dian_0003_2026.htm#0' >3</A> de 2026 </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Consejo de Estado</span></p><p>- Control inmediato de legalidad sobre esta norma. Consejo de Estado, Sala Plena, Expediente No. 11001-03-15-000-2020-03590-00, Fallo de 2020/10/26, Consejero Ponente Dr. Jos&eacute; Roberto S&aacute;chica M&eacute;ndez. Art&iacute;culo declarado ajustado a derecho. (tr&aacute;nsito a cosa juzgada relativa).</p> </td></tr></tbody>";
 var z=document.getElementById('Table436').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table436').insertRow(0);
@@ -6977,7 +6977,7 @@ else {
 function insRow437()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio Tributario DIAN <A href='oficio_dian_75762_2006.htm#1' >75762</A> de 2006</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Consejo de Estado</span></p><p>- Control inmediato de legalidad sobre esta norma. Consejo de Estado, Sala Plena, Expediente No. 11001-03-15-000-2020-03590-00, Fallo de 2020/10/26, Consejero Ponente Dr. Jos&eacute; Roberto S&aacute;chica M&eacute;ndez. Art&iacute;culo declarado ajustado a derecho. (tr&aacute;nsito a cosa juzgada relativa).</p> </td></tr></tbody>";
 var z=document.getElementById('Table437').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table437').insertRow(0);
@@ -6993,7 +6993,7 @@ else {
 function insRow438()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>La modificaci&oacute;n a la Resoluci&oacute;n de Minhacienda 8 de 2000 por el art&iacute;culo 8 de la Resoluci&oacute;n 1739 de 31 de julio de 2026, elimin&oacute; la obligaci&oacute;n de suministro de formularios y recibos oficiales.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio Tributario DIAN <A href='oficio_dian_75762_2006.htm#1' >75762</A> de 2006</p> </td></tr></tbody>";
 var z=document.getElementById('Table438').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table438').insertRow(0);
@@ -7009,7 +7009,7 @@ else {
 function insRow439()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Secci&oacute;n adicionada por el art&iacute;culo <A href='resolucion_dian_0008_2026.htm#1' >1</A> de la Resoluci&oacute;n 8 de 25 de marzo de 2026, 'por la cual se adiciona la Secci&oacute;n 5 'Procedimiento para el recaudo y pago de la tarifa del 0.1% establecida en el art&iacute;culo 21 de la Ley 2251 de 2022 sobre operaciones de transporte terrestre de carga' al Cap&iacute;tulo 2 del T&iacute;tulo 8 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria'', publicada en el Diario Oficial No. 53.440 de 26 de marzo de 2026. Rige a partir del 1 de abril de 2026.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_914504_2021.htm#INICIO' >914504</A> de 2021</p> </td></tr></tbody>";
 var z=document.getElementById('Table439').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table439').insertRow(0);
@@ -7025,7 +7025,7 @@ else {
 function insRow440()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Secci&oacute;n adicionada por el art&iacute;culo <A href='resolucion_dian_0008_2026.htm#1' >1</A> de la Resoluci&oacute;n 8 de 25 de marzo de 2026, 'por la cual se adiciona la Secci&oacute;n 5 'Procedimiento para el recaudo y pago de la tarifa del 0.1% establecida en el art&iacute;culo 21 de la Ley 2251 de 2022 sobre operaciones de transporte terrestre de carga' al Cap&iacute;tulo 2 del T&iacute;tulo 8 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria'', publicada en el Diario Oficial No. 53.440 de 26 de marzo de 2026. Rige a partir del 1 de abril de 2026.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Circular DIAN <A href='circular_dian_0003_2026.htm#0' >3</A> de 2026 </p> </td></tr></tbody>";
 var z=document.getElementById('Table440').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table440').insertRow(0);
@@ -7041,7 +7041,7 @@ else {
 function insRow441()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_12631_2026.htm#0' >12631</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_9593_2026.htm#0' >9593</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio Tributario DIAN <A href='oficio_dian_75762_2006.htm#1' >75762</A> de 2006</p> </td></tr></tbody>";
 var z=document.getElementById('Table441').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table441').insertRow(0);
@@ -7057,7 +7057,7 @@ else {
 function insRow442()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Secci&oacute;n adicionada por el art&iacute;culo <A href='resolucion_dian_0008_2026.htm#1' >1</A> de la Resoluci&oacute;n 8 de 25 de marzo de 2026, 'por la cual se adiciona la Secci&oacute;n 5 'Procedimiento para el recaudo y pago de la tarifa del 0.1% establecida en el art&iacute;culo 21 de la Ley 2251 de 2022 sobre operaciones de transporte terrestre de carga' al Cap&iacute;tulo 2 del T&iacute;tulo 8 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria'', publicada en el Diario Oficial No. 53.440 de 26 de marzo de 2026. Rige a partir del 1 de abril de 2026.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>La modificaci&oacute;n a la Resoluci&oacute;n de Minhacienda 8 de 2000 por el art&iacute;culo 8 de la Resoluci&oacute;n 1739 de 31 de julio de 2026, elimin&oacute; la obligaci&oacute;n de suministro de formularios y recibos oficiales.</p> </td></tr></tbody>";
 var z=document.getElementById('Table442').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table442').insertRow(0);
@@ -7105,7 +7105,7 @@ else {
 function insRow445()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Secci&oacute;n adicionada por el art&iacute;culo <A href='resolucion_dian_0008_2026.htm#1' >1</A> de la Resoluci&oacute;n 8 de 25 de marzo de 2026, 'por la cual se adiciona la Secci&oacute;n 5 'Procedimiento para el recaudo y pago de la tarifa del 0.1% establecida en el art&iacute;culo 21 de la Ley 2251 de 2022 sobre operaciones de transporte terrestre de carga' al Cap&iacute;tulo 2 del T&iacute;tulo 8 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria'', publicada en el Diario Oficial No. 53.440 de 26 de marzo de 2026. Rige a partir del 1 de abril de 2026.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_12631_2026.htm#0' >12631</A> de 2026</p><p>Concepto DIAN <A href='oficio_dian_9593_2026.htm#0' >9593</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table445').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table445').insertRow(0);
@@ -7169,7 +7169,7 @@ else {
 function insRow449()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_18024_2026.htm#0' >18024</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Secci&oacute;n adicionada por el art&iacute;culo <A href='resolucion_dian_0008_2026.htm#1' >1</A> de la Resoluci&oacute;n 8 de 25 de marzo de 2026, 'por la cual se adiciona la Secci&oacute;n 5 'Procedimiento para el recaudo y pago de la tarifa del 0.1% establecida en el art&iacute;culo 21 de la Ley 2251 de 2022 sobre operaciones de transporte terrestre de carga' al Cap&iacute;tulo 2 del T&iacute;tulo 8 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria'', publicada en el Diario Oficial No. 53.440 de 26 de marzo de 2026. Rige a partir del 1 de abril de 2026.</p> </td></tr></tbody>";
 var z=document.getElementById('Table449').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table449').insertRow(0);
@@ -7185,7 +7185,7 @@ else {
 function insRow450()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_18024_2026.htm#0' >18024</A> de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Secci&oacute;n adicionada por el art&iacute;culo <A href='resolucion_dian_0008_2026.htm#1' >1</A> de la Resoluci&oacute;n 8 de 25 de marzo de 2026, 'por la cual se adiciona la Secci&oacute;n 5 'Procedimiento para el recaudo y pago de la tarifa del 0.1% establecida en el art&iacute;culo 21 de la Ley 2251 de 2022 sobre operaciones de transporte terrestre de carga' al Cap&iacute;tulo 2 del T&iacute;tulo 8 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria'', publicada en el Diario Oficial No. 53.440 de 26 de marzo de 2026. Rige a partir del 1 de abril de 2026.</p> </td></tr></tbody>";
 var z=document.getElementById('Table450').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table450').insertRow(0);
@@ -7233,7 +7233,7 @@ else {
 function insRow453()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_16116_2025.htm#0' >16116</A> de 2025</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_18024_2026.htm#0' >18024</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table453').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table453').insertRow(0);
@@ -7249,7 +7249,7 @@ else {
 function insRow454()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_905868_2022.htm#INICIO' >905868</A> de 2022</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_18024_2026.htm#0' >18024</A> de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table454').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table454').insertRow(0);
@@ -7265,7 +7265,7 @@ else {
 function insRow455()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Formulario 445 adicionado por el art&iacute;culo <A href='resolucion_dian_0013_2026.htm#2' >2</A> de la Resoluci&oacute;n 13 de 7 de mayo de 2026, 'por la cual se adiciona el art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.2.2.40' >1.2.2.40</A> al Cap&iacute;tulo 2 del T&iacute;tulo 2 de la Parte 1 y un nuevo formulario al numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#3' >3o</A> de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria'', publicada en el Diario Oficial No. 53.487 de 11 de mayo de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>- Formulario 425 adicionado por el art&iacute;culo <A href='resolucion_dian_4285_2026.htm#2' >2</A> de la Resoluci&oacute;n 4285 de 26 de marzo de 2026, 'por la cual se adicionan el art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.2.2.39' >1.2.2.39</A> al Cap&iacute;tulo 2 del T&iacute;tulo 2 de la Parte 1 y un nuevo formulario al numeral 1. Tabla de Formularios del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#3' >3o</A> de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria', publicada en el Diario Oficial No. 53.441 de 27 de marzo de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Secci&oacute;n adicionada por el art&iacute;culo <A href='resolucion_dian_0008_2026.htm#1' >1</A> de la Resoluci&oacute;n 8 de 25 de marzo de 2026, 'por la cual se adiciona la Secci&oacute;n 5 'Procedimiento para el recaudo y pago de la tarifa del 0.1% establecida en el art&iacute;culo 21 de la Ley 2251 de 2022 sobre operaciones de transporte terrestre de carga' al Cap&iacute;tulo 2 del T&iacute;tulo 8 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria'', publicada en el Diario Oficial No. 53.440 de 26 de marzo de 2026. Rige a partir del 1 de abril de 2026.</p> </td></tr></tbody>";
 var z=document.getElementById('Table455').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table455').insertRow(0);
@@ -7281,7 +7281,7 @@ else {
 function insRow456()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>&lt;4&gt; &#160;Anexos 2839 y 2840 modificados por el art&iacute;culo <A href='resolucion_dian_0021_2026.htm#2' >2</A> de la Resoluci&oacute;n 21 de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>&lt;3&gt; Anexos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834 y 2835 por el art&iacute;culo <A href='resolucion_dian_0012_2026.htm#3' >3</A> de la Resoluci&oacute;n 12 de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>&lt;2&gt; Anexo T4.9 -1401- adicionado por el art&iacute;culo <A href='resolucion_dian_0234_2025.htm#3' >3</A> de la Resoluci&oacute;n 234 de 5 de noviembre de 2025, 'por la cual se adopta el Servicio Inform&aacute;tico R&eacute;gimen Zona Econ&oacute;mica y Social Especial (SI ZESE) y se corrige un yerro de la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0228_2025.htm#0' >0228</A> del 30 de septiembre de 2025', publicada en el Diario Oficial No. 53.296 de 6 de noviembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>&lt;1&gt; Anexos 1001, 1005, 1647, 5247, 5248, 5249, 5250, 5251, 5252, 1476, 2574, 2823, 2824, 2825, 2829, y 2840 modificados; y, anexos 2821, 2822, 2854 y 2856 adicionados por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Secci&oacute;n adicionada por el art&iacute;culo <A href='resolucion_dian_0008_2026.htm#1' >1</A> de la Resoluci&oacute;n 8 de 25 de marzo de 2026, 'por la cual se adiciona la Secci&oacute;n 5 'Procedimiento para el recaudo y pago de la tarifa del 0.1% establecida en el art&iacute;culo 21 de la Ley 2251 de 2022 sobre operaciones de transporte terrestre de carga' al Cap&iacute;tulo 2 del T&iacute;tulo 8 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria'', publicada en el Diario Oficial No. 53.440 de 26 de marzo de 2026. Rige a partir del 1 de abril de 2026.</p> </td></tr></tbody>";
 var z=document.getElementById('Table456').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table456').insertRow(0);
@@ -7297,7 +7297,7 @@ else {
 function insRow457()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.1 - Formato 1159- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Concepto DIAN <A href='oficio_dian_16116_2025.htm#0' >16116</A> de 2025</p> </td></tr></tbody>";
 var z=document.getElementById('Table457').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table457').insertRow(0);
@@ -7313,7 +7313,7 @@ else {
 function insRow458()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;- Versi&oacute;n 10</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.1.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>Oficio DIAN <A href='oficio_dian_905868_2022.htm#INICIO' >905868</A> de 2022</p> </td></tr></tbody>";
 var z=document.getElementById('Table458').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table458').insertRow(0);
@@ -7329,7 +7329,7 @@ else {
 function insRow459()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.4 - Formato 2273- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Formulario 445 adicionado por el art&iacute;culo <A href='resolucion_dian_0013_2026.htm#2' >2</A> de la Resoluci&oacute;n 13 de 7 de mayo de 2026, 'por la cual se adiciona el art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.2.2.40' >1.2.2.40</A> al Cap&iacute;tulo 2 del T&iacute;tulo 2 de la Parte 1 y un nuevo formulario al numeral 1 del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#3' >3o</A> de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria'', publicada en el Diario Oficial No. 53.487 de 11 de mayo de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>- Formulario 425 adicionado por el art&iacute;culo <A href='resolucion_dian_4285_2026.htm#2' >2</A> de la Resoluci&oacute;n 4285 de 26 de marzo de 2026, 'por la cual se adicionan el art&iacute;culo <A href='resolucion_dian_0227_2025.htm#1.2.2.39' >1.2.2.39</A> al Cap&iacute;tulo 2 del T&iacute;tulo 2 de la Parte 1 y un nuevo formulario al numeral 1. Tabla de Formularios del art&iacute;culo <A href='resolucion_dian_0227_2025.htm#3' >3o</A> de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria', publicada en el Diario Oficial No. 53.441 de 27 de marzo de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table459').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table459').insertRow(0);
@@ -7345,7 +7345,7 @@ else {
 function insRow460()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2273- Versi&oacute;n 2</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.4.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>&lt;4&gt; &#160;Anexos 2839 y 2840 modificados por el art&iacute;culo <A href='resolucion_dian_0021_2026.htm#2' >2</A> de la Resoluci&oacute;n 21 de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>&lt;3&gt; Anexos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834 y 2835 por el art&iacute;culo <A href='resolucion_dian_0012_2026.htm#3' >3</A> de la Resoluci&oacute;n 12 de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>&lt;2&gt; Anexo T4.9 -1401- adicionado por el art&iacute;culo <A href='resolucion_dian_0234_2025.htm#3' >3</A> de la Resoluci&oacute;n 234 de 5 de noviembre de 2025, 'por la cual se adopta el Servicio Inform&aacute;tico R&eacute;gimen Zona Econ&oacute;mica y Social Especial (SI ZESE) y se corrige un yerro de la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0228_2025.htm#0' >0228</A> del 30 de septiembre de 2025', publicada en el Diario Oficial No. 53.296 de 6 de noviembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>&lt;1&gt; Anexos 1001, 1005, 1647, 5247, 5248, 5249, 5250, 5251, 5252, 1476, 2574, 2823, 2824, 2825, 2829, y 2840 modificados; y, anexos 2821, 2822, 2854 y 2856 adicionados por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table460').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table460').insertRow(0);
@@ -7361,7 +7361,7 @@ else {
 function insRow461()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.5 - Formato 1023- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.1 - Formato 1159- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table461').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table461').insertRow(0);
@@ -7377,7 +7377,7 @@ else {
 function insRow462()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato 1023 - Versi&oacute;n 7</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.5.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;- Versi&oacute;n 10</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.1.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table462').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table462').insertRow(0);
@@ -7393,7 +7393,7 @@ else {
 function insRow463()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.7 - Formato 1026- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.4 - Formato 2273- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table463').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table463').insertRow(0);
@@ -7409,7 +7409,7 @@ else {
 function insRow464()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>ANEXO T3.7. </p><p>ESPECIFICACIONES T&Eacute;CNICAS PR&Eacute;STAMOS BANCARIOS OTROGADOS. </p><p>Formato &#160;1026- Versi&oacute;n 6</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.7.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2273- Versi&oacute;n 2</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.4.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table464').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table464').insertRow(0);
@@ -7425,7 +7425,7 @@ else {
 function insRow465()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.9 - Formato 2277- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.5 - Formato 1023- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table465').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table465').insertRow(0);
@@ -7441,7 +7441,7 @@ else {
 function insRow466()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2277- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.9.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato 1023 - Versi&oacute;n 7</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.5.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table466').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table466').insertRow(0);
@@ -7457,7 +7457,7 @@ else {
 function insRow467()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3. - Formato - modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.7 - Formato 1026- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table467').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table467').insertRow(0);
@@ -7473,7 +7473,7 @@ else {
 function insRow468()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;1022- Versi&oacute;n 9</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.10.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>ANEXO T3.7. </p><p>ESPECIFICACIONES T&Eacute;CNICAS PR&Eacute;STAMOS BANCARIOS OTROGADOS. </p><p>Formato &#160;1026- Versi&oacute;n 6</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.7.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table468').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table468').insertRow(0);
@@ -7489,7 +7489,7 @@ else {
 function insRow469()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.11 - Formato 2274- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.9 - Formato 2277- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table469').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table469').insertRow(0);
@@ -7505,7 +7505,7 @@ else {
 function insRow470()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2274- Versi&oacute;n 2</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.11.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2277- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.9.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table470').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table470').insertRow(0);
@@ -7521,7 +7521,7 @@ else {
 function insRow471()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.14 - Formato 1013- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3. - Formato - modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table471').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table471').insertRow(0);
@@ -7537,7 +7537,7 @@ else {
 function insRow472()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;- Versi&oacute;n 9</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.14.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;1022- Versi&oacute;n 9</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.10.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table472').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table472').insertRow(0);
@@ -7553,7 +7553,7 @@ else {
 function insRow473()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.18 - Formato 1001- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Versi&oacute;n 11.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.11 - Formato 2274- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table473').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table473').insertRow(0);
@@ -7569,7 +7569,7 @@ else {
 function insRow474()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;1001 - Versi&oacute;n 10</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.18.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2274- Versi&oacute;n 2</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.11.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table474').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table474').insertRow(0);
@@ -7585,7 +7585,7 @@ else {
 function insRow475()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.21 - Formato 1005- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p><p>- Anexo T3.21 -Formato 1005- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Versi&oacute;n 9. </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.14 - Formato 1013- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table475').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table475').insertRow(0);
@@ -7601,7 +7601,7 @@ else {
 function insRow476()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato &#160;1005- Versi&oacute;n 9</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.21.pdf</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;1005- Versi&oacute;n 8</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.21.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;- Versi&oacute;n 9</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.14.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table476').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table476').insertRow(0);
@@ -7617,7 +7617,7 @@ else {
 function insRow477()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.26 -Formato 1647- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Versi&oacute;n 3.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.18 - Formato 1001- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Versi&oacute;n 11.</p> </td></tr></tbody>";
 var z=document.getElementById('Table477').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table477').insertRow(0);
@@ -7633,7 +7633,7 @@ else {
 function insRow478()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>ANEXO T3.26. ESPECIFICACIONES T&Eacute;CNICAS INGRESOS RECIBIDOS PARA TERCEROS. &#160;</p><p>Formato &#160;1647 - Versi&oacute;n 2</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.26.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;1001 - Versi&oacute;n 10</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.18.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table478').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table478').insertRow(0);
@@ -7649,7 +7649,7 @@ else {
 function insRow479()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.29 - Formato 1004- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2027 y siguientes. &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.21 - Formato 1005- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p><p>- Anexo T3.21 -Formato 1005- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Versi&oacute;n 9. </p> </td></tr></tbody>";
 var z=document.getElementById('Table479').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table479').insertRow(0);
@@ -7665,7 +7665,7 @@ else {
 function insRow480()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;1004- Versi&oacute;n 8</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.29.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato &#160;1005- Versi&oacute;n 9</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.21.pdf</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;1005- Versi&oacute;n 8</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.21.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table480').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table480').insertRow(0);
@@ -7681,7 +7681,7 @@ else {
 function insRow481()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.30 - Formato 2275- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.26 -Formato 1647- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Versi&oacute;n 3.</p> </td></tr></tbody>";
 var z=document.getElementById('Table481').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table481').insertRow(0);
@@ -7697,7 +7697,7 @@ else {
 function insRow482()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;- Versi&oacute;n 2</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.30.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>ANEXO T3.26. ESPECIFICACIONES T&Eacute;CNICAS INGRESOS RECIBIDOS PARA TERCEROS. &#160;</p><p>Formato &#160;1647 - Versi&oacute;n 2</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.26.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table482').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table482').insertRow(0);
@@ -7713,7 +7713,7 @@ else {
 function insRow483()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.31 -Formato 5247- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Versi&oacute;n 2.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.29 - Formato 1004- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2027 y siguientes. &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table483').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table483').insertRow(0);
@@ -7729,7 +7729,7 @@ else {
 function insRow484()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;5247 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.31.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;1004- Versi&oacute;n 8</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.29.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table484').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table484').insertRow(0);
@@ -7745,7 +7745,7 @@ else {
 function insRow485()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.32 -Formato 5248- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Versi&oacute;n 2.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.30 - Formato 2275- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table485').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table485').insertRow(0);
@@ -7761,7 +7761,7 @@ else {
 function insRow486()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato 5248 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.32.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;- Versi&oacute;n 2</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.30.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table486').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table486').insertRow(0);
@@ -7777,7 +7777,7 @@ else {
 function insRow487()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.33 -Formato 5249- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Versi&oacute;n 2.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.31 -Formato 5247- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Versi&oacute;n 2.</p> </td></tr></tbody>";
 var z=document.getElementById('Table487').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table487').insertRow(0);
@@ -7793,7 +7793,7 @@ else {
 function insRow488()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;5249 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.33.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;5247 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.31.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table488').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table488').insertRow(0);
@@ -7809,7 +7809,7 @@ else {
 function insRow489()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.34 -Formato 5250- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Versi&oacute;n 2.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.32 -Formato 5248- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Versi&oacute;n 2.</p> </td></tr></tbody>";
 var z=document.getElementById('Table489').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table489').insertRow(0);
@@ -7825,7 +7825,7 @@ else {
 function insRow490()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;5250 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.34.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato 5248 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.32.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table490').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table490').insertRow(0);
@@ -7841,7 +7841,7 @@ else {
 function insRow491()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.35 -Formato 5251- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Versi&oacute;n 2.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.33 -Formato 5249- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Versi&oacute;n 2.</p> </td></tr></tbody>";
 var z=document.getElementById('Table491').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table491').insertRow(0);
@@ -7857,7 +7857,7 @@ else {
 function insRow492()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;5251 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.35.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;5249 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.33.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table492').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table492').insertRow(0);
@@ -7873,7 +7873,7 @@ else {
 function insRow493()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.36 -Formato 5252- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Versi&oacute;n 2.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.34 -Formato 5250- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Versi&oacute;n 2.</p> </td></tr></tbody>";
 var z=document.getElementById('Table493').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table493').insertRow(0);
@@ -7889,7 +7889,7 @@ else {
 function insRow494()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;5252 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.36.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;5250 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.34.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table494').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table494').insertRow(0);
@@ -7905,7 +7905,7 @@ else {
 function insRow495()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.45 - Formato 2276- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2027 y siguientes. &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.35 -Formato 5251- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Versi&oacute;n 2.</p> </td></tr></tbody>";
 var z=document.getElementById('Table495').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table495').insertRow(0);
@@ -7921,7 +7921,7 @@ else {
 function insRow496()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2276- Versi&oacute;n 4</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.45.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;5251 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.35.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table496').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table496').insertRow(0);
@@ -7937,7 +7937,7 @@ else {
 function insRow497()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.46 -Formato 1476- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Versi&oacute;n 13.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.36 -Formato 5252- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Versi&oacute;n 2.</p> </td></tr></tbody>";
 var z=document.getElementById('Table497').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table497').insertRow(0);
@@ -7953,7 +7953,7 @@ else {
 function insRow498()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;1476 - Versi&oacute;n 12</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.46.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;5252 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.36.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table498').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table498').insertRow(0);
@@ -7969,7 +7969,7 @@ else {
 function insRow499()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.48 - Formato 1481- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.45 - Formato 2276- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2027 y siguientes. &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table499').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table499').insertRow(0);
@@ -7985,7 +7985,7 @@ else {
 function insRow500()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;- Versi&oacute;n 10</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.48.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2276- Versi&oacute;n 4</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.45.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table500').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table500').insertRow(0);
@@ -8001,7 +8001,7 @@ else {
 function insRow501()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3. - Formato - modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.46 -Formato 1476- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Versi&oacute;n 13.</p> </td></tr></tbody>";
 var z=document.getElementById('Table501').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table501').insertRow(0);
@@ -8017,7 +8017,7 @@ else {
 function insRow502()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2631- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.49.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;1476 - Versi&oacute;n 12</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.46.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table502').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table502').insertRow(0);
@@ -8033,7 +8033,7 @@ else {
 function insRow503()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3. - Formato 2683- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.48 - Formato 1481- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table503').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table503').insertRow(0);
@@ -8049,7 +8049,7 @@ else {
 function insRow504()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2683- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.50.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;- Versi&oacute;n 10</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.48.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table504').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table504').insertRow(0);
@@ -8065,7 +8065,7 @@ else {
 function insRow505()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.54 - Formato 2279- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3. - Formato - modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table505').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table505').insertRow(0);
@@ -8081,7 +8081,7 @@ else {
 function insRow506()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2279- Versi&oacute;n 2</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.54.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2631- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.49.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table506').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table506').insertRow(0);
@@ -8097,7 +8097,7 @@ else {
 function insRow507()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.55 - Formato 2575- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2027 y siguientes. &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3. - Formato 2683- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table507').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table507').insertRow(0);
@@ -8113,7 +8113,7 @@ else {
 function insRow508()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2575- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.55.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2683- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.50.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table508').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table508').insertRow(0);
@@ -8129,7 +8129,7 @@ else {
 function insRow509()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.56 -Formato 2574- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Versi&oacute;n 3.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.54 - Formato 2279- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table509').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table509').insertRow(0);
@@ -8145,7 +8145,7 @@ else {
 function insRow510()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2574- Versi&oacute;n 2</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.56.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2279- Versi&oacute;n 2</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.54.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table510').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table510').insertRow(0);
@@ -8161,7 +8161,7 @@ else {
 function insRow511()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3. - Formato - publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Consultar:</p><p>- Formato modificado por la Resoluci&oacute;n <A href='resolucion_dian_0012_2026.htm#0' >12</A> de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>- Anexo T3. -Formato - modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.55 - Formato 2575- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2027 y siguientes. &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table511').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table511').insertRow(0);
@@ -8177,7 +8177,7 @@ else {
 function insRow512()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 12 de 2026:</span></p><p>Formato &#160;2820- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0012_2026-ANEXO T3.57.PDF</p><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato &#160;2820- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.57.pdf</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2820- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.57.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2575- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.55.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table512').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table512').insertRow(0);
@@ -8193,7 +8193,7 @@ else {
 function insRow513()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.58 -Formato 2823- &#160;publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Anexo T3.58 -Formato 2823- modificado por la Resoluci&oacute;n <A href='resolucion_dian_0012_2026.htm#0' >12</A> de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>- Anexo T3.58 -Formato 2823- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.56 -Formato 2574- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Versi&oacute;n 3.</p> </td></tr></tbody>";
 var z=document.getElementById('Table513').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table513').insertRow(0);
@@ -8209,7 +8209,7 @@ else {
 function insRow514()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 12 de 2026:</span></p><p>Formato &#160;2823- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0012_2026-ANEXO T3.58.PDF</p><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato &#160;2823- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.58.pdf</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2823- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.58.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2574- Versi&oacute;n 2</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.56.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table514').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table514').insertRow(0);
@@ -8225,7 +8225,7 @@ else {
 function insRow515()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.59 -Formato 2824- publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Anexo T3.59 -Formato 2824- modificado por la Resoluci&oacute;n <A href='resolucion_dian_0012_2026.htm#0' >12</A> de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>- Anexo T3.59 -Formato 2824- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3. - Formato - publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. Consultar:</p><p>- Formato modificado por la Resoluci&oacute;n <A href='resolucion_dian_0012_2026.htm#0' >12</A> de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>- Anexo T3. -Formato - modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
 var z=document.getElementById('Table515').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table515').insertRow(0);
@@ -8241,7 +8241,7 @@ else {
 function insRow516()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 12 de 2026:</span></p><p>Formato &#160;2824- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0012_2026-ANEXO T3.59.PDF</p><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato &#160;2824- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.59.pdf</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2824- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.59.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 12 de 2026:</span></p><p>Formato &#160;2820- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0012_2026-ANEXO T3.57.PDF</p><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato &#160;2820- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.57.pdf</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2820- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.57.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table516').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table516').insertRow(0);
@@ -8257,7 +8257,7 @@ else {
 function insRow517()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.60 -Formato 2825- publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Anexo T3.60 -Formato 2825- modificado por la Resoluci&oacute;n <A href='resolucion_dian_0012_2026.htm#0' >12</A> de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>- Anexo T3.60 -Formato 2825- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.58 -Formato 2823- &#160;publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Anexo T3.58 -Formato 2823- modificado por la Resoluci&oacute;n <A href='resolucion_dian_0012_2026.htm#0' >12</A> de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>- Anexo T3.58 -Formato 2823- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
 var z=document.getElementById('Table517').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table517').insertRow(0);
@@ -8273,7 +8273,7 @@ else {
 function insRow518()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 12 de 2026:</span></p><p>Formato 2825 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0012_2026-ANEXO T3.60.PDF</p><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato &#160;2825- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.60.pdf</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato 2825 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.60.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 12 de 2026:</span></p><p>Formato &#160;2823- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0012_2026-ANEXO T3.58.PDF</p><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato &#160;2823- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.58.pdf</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2823- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.58.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table518').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table518').insertRow(0);
@@ -8289,7 +8289,7 @@ else {
 function insRow519()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.61 -Formato 2826- publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Anexo T3.61 -Formato 2826- modificado por la Resoluci&oacute;n <A href='resolucion_dian_0012_2026.htm#0' >12</A> de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.59 -Formato 2824- publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Anexo T3.59 -Formato 2824- modificado por la Resoluci&oacute;n <A href='resolucion_dian_0012_2026.htm#0' >12</A> de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>- Anexo T3.59 -Formato 2824- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
 var z=document.getElementById('Table519').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table519').insertRow(0);
@@ -8305,7 +8305,7 @@ else {
 function insRow520()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 12 de 2026:</span></p><p>Formato &#160;2826- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0012_2026-ANEXO T3.61.PDF</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2826- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.61.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 12 de 2026:</span></p><p>Formato &#160;2824- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0012_2026-ANEXO T3.59.PDF</p><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato &#160;2824- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.59.pdf</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2824- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.59.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table520').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table520').insertRow(0);
@@ -8321,7 +8321,7 @@ else {
 function insRow521()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3. - Formato - publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Formato modificado por la Resoluci&oacute;n <A href='resolucion_dian_0012_2026.htm#0' >12</A> de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.60 -Formato 2825- publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Anexo T3.60 -Formato 2825- modificado por la Resoluci&oacute;n <A href='resolucion_dian_0012_2026.htm#0' >12</A> de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>- Anexo T3.60 -Formato 2825- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
 var z=document.getElementById('Table521').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table521').insertRow(0);
@@ -8337,7 +8337,7 @@ else {
 function insRow522()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 12 de 2026:</span></p><p>Formato &#160;2827- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0012_2026-ANEXO T3.62.PDF</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2827- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.62.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 12 de 2026:</span></p><p>Formato 2825 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0012_2026-ANEXO T3.60.PDF</p><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato &#160;2825- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.60.pdf</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato 2825 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.60.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table522').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table522').insertRow(0);
@@ -8353,7 +8353,7 @@ else {
 function insRow523()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.63 - Formato 2828- publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Anexo T3.63 - Formato 2828- modificado por la Resoluci&oacute;n <A href='resolucion_dian_0012_2026.htm#0' >12</A> de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.61 -Formato 2826- publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Anexo T3.61 -Formato 2826- modificado por la Resoluci&oacute;n <A href='resolucion_dian_0012_2026.htm#0' >12</A> de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table523').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table523').insertRow(0);
@@ -8369,7 +8369,7 @@ else {
 function insRow524()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 12 de 2026:</span></p><p>Formato &#160;2828- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0012_2026-ANEXO T3.63.PDF</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2828- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.63.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 12 de 2026:</span></p><p>Formato &#160;2826- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0012_2026-ANEXO T3.61.PDF</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2826- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.61.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table524').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table524').insertRow(0);
@@ -8385,7 +8385,7 @@ else {
 function insRow525()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.64 - Formato 2829- publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Anexo T3.64 - Formato 2829- modificado por la Resoluci&oacute;n <A href='resolucion_dian_0012_2026.htm#0' >12</A> de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>- Anexo T3.64 - Formato 2829- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3. - Formato - publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Formato modificado por la Resoluci&oacute;n <A href='resolucion_dian_0012_2026.htm#0' >12</A> de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table525').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table525').insertRow(0);
@@ -8401,7 +8401,7 @@ else {
 function insRow526()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 12 de 2026:</span></p><p>Formato &#160;2829- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0012_2026-ANEXO T3.64.PDF</p><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato &#160;2829- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.64.pdf</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2829- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.64.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 12 de 2026:</span></p><p>Formato &#160;2827- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0012_2026-ANEXO T3.62.PDF</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2827- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.62.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table526').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table526').insertRow(0);
@@ -8417,7 +8417,7 @@ else {
 function insRow527()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.65 - Formato 2853- publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Anexo T3.65 - Formato 2853- modificado por la Resoluci&oacute;n <A href='resolucion_dian_0012_2026.htm#0' >12</A> de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.63 - Formato 2828- publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Anexo T3.63 - Formato 2828- modificado por la Resoluci&oacute;n <A href='resolucion_dian_0012_2026.htm#0' >12</A> de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table527').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table527').insertRow(0);
@@ -8433,7 +8433,7 @@ else {
 function insRow528()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 12 de 2026:</span></p><p>Formato 2853 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0012_2026-ANEXO T3.65.PDF</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato 2853- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.65.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 12 de 2026:</span></p><p>Formato &#160;2828- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0012_2026-ANEXO T3.63.PDF</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2828- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.63.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table528').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table528').insertRow(0);
@@ -8449,7 +8449,7 @@ else {
 function insRow529()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.66 - Formato 2834- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2027 y siguientes. &#160;</p><p>- Anexo T3.66 - Formato 2834- publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Anexo T3.66 - Formato 2834- modificado por la Resoluci&oacute;n <A href='resolucion_dian_0012_2026.htm#0' >12</A> de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.64 - Formato 2829- publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Anexo T3.64 - Formato 2829- modificado por la Resoluci&oacute;n <A href='resolucion_dian_0012_2026.htm#0' >12</A> de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>- Anexo T3.64 - Formato 2829- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
 var z=document.getElementById('Table529').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table529').insertRow(0);
@@ -8465,7 +8465,7 @@ else {
 function insRow530()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 21 de 2026:</span></p><p>Formato 2834 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0021_2026-ANEXO T3.66.pdf</p><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 12 de 2026:</span></p><p>Formato 2834 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0012_2026-ANEXO T3.66.PDF</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2834 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.66.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 12 de 2026:</span></p><p>Formato &#160;2829- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0012_2026-ANEXO T3.64.PDF</p><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato &#160;2829- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.64.pdf</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2829- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.64.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table530').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table530').insertRow(0);
@@ -8481,7 +8481,7 @@ else {
 function insRow531()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.67 - Formato 2835- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2027 y siguientes. </p><p>- Anexo T3.67 - Formato 2835- publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Anexo T3.67 - Formato 2835- modificado por la Resoluci&oacute;n <A href='resolucion_dian_0012_2026.htm#0' >12</A> de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.65 - Formato 2853- publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Anexo T3.65 - Formato 2853- modificado por la Resoluci&oacute;n <A href='resolucion_dian_0012_2026.htm#0' >12</A> de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table531').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table531').insertRow(0);
@@ -8497,7 +8497,7 @@ else {
 function insRow532()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 21 de 2026:</span></p><p>Formato 2835 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0021_2026-ANEXO T3.67.pdf</p><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 12 de 2026:</span></p><p>Formato 2835 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0012_2026-ANEXO T3.67.PDF</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato 2835 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.67.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 12 de 2026:</span></p><p>Formato 2853 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0012_2026-ANEXO T3.65.PDF</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato 2853- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.65.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table532').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table532').insertRow(0);
@@ -8513,7 +8513,7 @@ else {
 function insRow533()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.68 - Formato 2839- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. </p><p>- Anexo T3.68 -Formato 2839- publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Anexo T3.68 -Formato 2839- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.66 - Formato 2834- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2027 y siguientes. &#160;</p><p>- Anexo T3.66 - Formato 2834- publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Anexo T3.66 - Formato 2834- modificado por la Resoluci&oacute;n <A href='resolucion_dian_0012_2026.htm#0' >12</A> de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
 var z=document.getElementById('Table533').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table533').insertRow(0);
@@ -8529,7 +8529,7 @@ else {
 function insRow534()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 21 de 2026:</span></p><p>Formato 2839 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0021_2026-ANEXO T3.68.pdf</p><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato 2839 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.68.pdf</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato 2839 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.68.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 21 de 2026:</span></p><p>Formato 2834 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0021_2026-ANEXO T3.66.pdf</p><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 12 de 2026:</span></p><p>Formato 2834 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0012_2026-ANEXO T3.66.PDF</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2834 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.66.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table534').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table534').insertRow(0);
@@ -8545,7 +8545,7 @@ else {
 function insRow535()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.68 - Formato 2840- publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Anexo T3.68 - Formato 2840- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.67 - Formato 2835- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2027 y siguientes. </p><p>- Anexo T3.67 - Formato 2835- publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Anexo T3.67 - Formato 2835- modificado por la Resoluci&oacute;n <A href='resolucion_dian_0012_2026.htm#0' >12</A> de 29 de abril de 2026, 'por la cual se modifica parcialmente la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.477 de 30 de abril de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
 var z=document.getElementById('Table535').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table535').insertRow(0);
@@ -8561,7 +8561,7 @@ else {
 function insRow536()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato &#160;2840 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.69.pdf</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2840 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.69.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 21 de 2026:</span></p><p>Formato 2835 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0021_2026-ANEXO T3.67.pdf</p><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 12 de 2026:</span></p><p>Formato 2835 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0012_2026-ANEXO T3.67.PDF</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato 2835 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.67.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table536').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table536').insertRow(0);
@@ -8577,7 +8577,7 @@ else {
 function insRow537()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.70 - Formato 2821- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p><p>- Anexo T3.70 - Formato 2821- adicionado por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.68 - Formato 2839- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. </p><p>- Anexo T3.68 -Formato 2839- publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Anexo T3.68 -Formato 2839- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
 var z=document.getElementById('Table537').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table537').insertRow(0);
@@ -8593,7 +8593,7 @@ else {
 function insRow538()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto adicionado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato &#160;2821- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.70.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 21 de 2026:</span></p><p>Formato 2839 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0021_2026-ANEXO T3.68.pdf</p><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato 2839 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.68.pdf</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato 2839 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.68.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table538').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table538').insertRow(0);
@@ -8609,7 +8609,7 @@ else {
 function insRow539()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.71 - Formato 2822- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p><p>- Anexo T3.71 - Formato 2822- adicionado por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.68 - Formato 2840- publicado como anexo con las modificaciones introducidas por la Resoluci&oacute;n <A href='resolucion_dian_0021_2026.htm#10' >21</A> de 17 de julio de 2026, 'por la cual se modifican los art&iacute;culos <A href='resolucion_dian_0227_2025.htm#1.3.10.1' >1.3.10.1</A>, <A href='resolucion_dian_0227_2025.htm#1.3.2.1' >1.3.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.4.7.3' >1.3.4.7.3</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.2.1' >1.3.5.2.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.8.1' >1.3.5.8.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.5.12.1' >1.3.5.12.1</A>., <A href='resolucion_dian_0227_2025.htm#1.3.12.17' >1.3.12.17</A>. y <A href='resolucion_dian_0227_2025.htm#3' >3</A> parcialmente de la Resoluci&oacute;n n&uacute;mero 000227 del 23 de septiembre 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se establecen plazos extraordinarios para la presentaci&oacute;n de la informaci&oacute;n ex&oacute;gena tributaria correspondiente a los formatos 2820, 2823, 2824, 2825, 2826, 2827, 2828, 2829, 2833, 2834, 2835, 2839 y 2840', publicada en el Diario Oficial No. 53.560 de 21 de julio de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p><p>- Anexo T3.68 - Formato 2840- modificado por los art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
 var z=document.getElementById('Table539').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table539').insertRow(0);
@@ -8625,7 +8625,7 @@ else {
 function insRow540()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto adicionado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato &#160;2822- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.71.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto modificado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato &#160;2840 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.69.pdf</p><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>Formato &#160;2840 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT3.69.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table540').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table540').insertRow(0);
@@ -8641,7 +8641,7 @@ else {
 function insRow541()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.72 - Formato 2854- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p><p>- Anexo T3.72 - Formato 2854- adicionado por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.70 - Formato 2821- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p><p>- Anexo T3.70 - Formato 2821- adicionado por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
 var z=document.getElementById('Table541').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table541').insertRow(0);
@@ -8657,7 +8657,7 @@ else {
 function insRow542()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto adicionado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato 2854 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.72.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto adicionado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato &#160;2821- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.70.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table542').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table542').insertRow(0);
@@ -8673,7 +8673,7 @@ else {
 function insRow543()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.73 - Formato 2856- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p><p>- Anexo T3.73 - Formato 2856- adicionado por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.71 - Formato 2822- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p><p>- Anexo T3.71 - Formato 2822- adicionado por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
 var z=document.getElementById('Table543').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table543').insertRow(0);
@@ -8689,7 +8689,7 @@ else {
 function insRow544()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto adicionado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato &#160;- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.73.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto adicionado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato &#160;2822- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.71.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table544').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table544').insertRow(0);
@@ -8705,7 +8705,7 @@ else {
 function insRow545()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo T3.74 - Formato 2624- adicionado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2028 y siguientes. &#160;</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.72 - Formato 2854- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p><p>- Anexo T3.72 - Formato 2854- adicionado por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
 var z=document.getElementById('Table545').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table545').insertRow(0);
@@ -8721,7 +8721,7 @@ else {
 function insRow546()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo adicionado por el art&iacute;culo <A href='resolucion_dian_0234_2025.htm#3' >3</A> de la Resoluci&oacute;n 234 de 5 de noviembre de 2025, 'por la cual se adopta el Servicio Inform&aacute;tico R&eacute;gimen Zona Econ&oacute;mica y Social Especial (SI ZESE) y se corrige un yerro de la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0228_2025.htm#0' >0228</A> del 30 de septiembre de 2025', publicada en el Diario Oficial No. 53.296 de 6 de noviembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Contenido del anexo no publicado en el Diario Oficial. </p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto adicionado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato 2854 - Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.72.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table546').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table546').insertRow(0);
@@ -8737,7 +8737,7 @@ else {
 function insRow547()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo sustituido con la versi&oacute;n 2 publicada en la Resoluci&oacute;n 241 de 24 de diciembre de 2025, 'por la cual se sustituye el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.9' >9</A> del T&iacute;tulo 6, de la Parte 1 y el numeral 2 del art&iacute;culo 3o de Anexos de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 000<A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir del 1o de enero de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.73 - Formato 2856- modificado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2026 y siguientes. &#160;</p><p>- Anexo T3.73 - Formato 2856- adicionado por el art&iacute;culo <A href='resolucion_dian_0233_2025.htm#23' >23</A> y <A href='resolucion_dian_0233_2025.htm#29' >29</A> de la Resoluci&oacute;n 233 de 30 de octubre de 2025, 'por la cual se modifica y adiciona parcialmente la resoluci&oacute;n 00<A href='resolucion_dian_0227_2025.htm#0' >0227</A> de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria respecto a temas asociados al reporte de informaci&oacute;n tributaria', publicada en el Diario Oficial No. 53.290 de 31 de octubre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial. </p> </td></tr></tbody>";
 var z=document.getElementById('Table547').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table547').insertRow(0);
@@ -8753,7 +8753,7 @@ else {
 function insRow548()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Anexo publicado en el Diario Oficial&gt;</p><p>&lt;Consultar PDF del Diario Oficial directamente en el siguiente enlace:</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT6.11.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto adicionado por la Resoluci&oacute;n 233 de 2025:</span></p><p>Formato &#160;- Versi&oacute;n 1</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0233_2025_ANEXO_T3.73.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table548').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table548').insertRow(0);
@@ -8769,7 +8769,7 @@ else {
 function insRow549()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo sustituido con la versi&oacute;n 3 publicada en la Resoluci&oacute;n 241 de 24 de diciembre de 2025, 'por la cual se sustituye el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.9' >9</A> del T&iacute;tulo 6, de la Parte 1 y el numeral 2 del art&iacute;culo 3o de Anexos de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 000<A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir del 1o de enero de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo T3.74 - Formato 2624- adicionado por el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#30' >30</A> de la Resoluci&oacute;n 33 de 30 de octubre de 2026, 'por la cual se modifica el t&iacute;tulo <A href='resolucion_dian_0227_2025.htm#T&Iacute;TULO 1.3' >3</A> de la Resoluci&oacute;n 000227 del 23 de septiembre de 2025, &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y art&iacute;culos al mencionado t&iacute;tulo', publicada en el Diario Oficial No. 53.674 de 30 de octubre de 2026. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Seg&uacute;n lo dispuesto en el art&iacute;culo <A href='resolucion_dian_0033_2026.htm#29' >29</A>, la modificaci&oacute;n introducida por la Resoluci&oacute;n 33 de 2026 tendr&aacute; aplicaci&oacute;n a partir del a&ntilde;o gravable 2028 y siguientes. &#160;</p> </td></tr></tbody>";
 var z=document.getElementById('Table549').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table549').insertRow(0);
@@ -8785,7 +8785,7 @@ else {
 function insRow550()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Anexo publicado en el Diario Oficial&gt;</p><p>&lt;Consultar PDF del Diario Oficial directamente en el siguiente enlace:</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT6.12.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo adicionado por el art&iacute;culo <A href='resolucion_dian_0234_2025.htm#3' >3</A> de la Resoluci&oacute;n 234 de 5 de noviembre de 2025, 'por la cual se adopta el Servicio Inform&aacute;tico R&eacute;gimen Zona Econ&oacute;mica y Social Especial (SI ZESE) y se corrige un yerro de la Resoluci&oacute;n n&uacute;mero 00<A href='resolucion_dian_0228_2025.htm#0' >0228</A> del 30 de septiembre de 2025', publicada en el Diario Oficial No. 53.296 de 6 de noviembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p><p>Contenido del anexo no publicado en el Diario Oficial. </p> </td></tr></tbody>";
 var z=document.getElementById('Table550').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table550').insertRow(0);
@@ -8801,7 +8801,7 @@ else {
 function insRow551()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo sustituido por el anexo publicado en la Resoluci&oacute;n 241 de 24 de diciembre de 2025, 'por la cual se sustituye el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.9' >9</A> del T&iacute;tulo 6, de la Parte 1 y el numeral 2 del art&iacute;culo 3o de Anexos de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 000<A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir del 1o de enero de 2026</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo sustituido con la versi&oacute;n 2 publicada en la Resoluci&oacute;n 241 de 24 de diciembre de 2025, 'por la cual se sustituye el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.9' >9</A> del T&iacute;tulo 6, de la Parte 1 y el numeral 2 del art&iacute;culo 3o de Anexos de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 000<A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir del 1o de enero de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table551').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table551').insertRow(0);
@@ -8817,7 +8817,7 @@ else {
 function insRow552()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Anexo publicado en el Diario Oficial&gt;</p><p>&lt;Consultar PDF del Diario Oficial directamente en el siguiente enlace:</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT6.13.pdf</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Anexo publicado en el Diario Oficial&gt;</p><p>&lt;Consultar PDF del Diario Oficial directamente en el siguiente enlace:</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT6.11.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table552').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table552').insertRow(0);
@@ -8833,7 +8833,7 @@ else {
 function insRow553()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo adicionado por la Resoluci&oacute;n 240 de 24 de diciembre de 2025, 'por la cual se adiciona el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.11' >11</A> 'Intercambio de Informaci&oacute;n de Proveedores de Servicios de Criptoactivos' al T&iacute;tulo 6 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p>- Anexo sustituido con la versi&oacute;n 3 publicada en la Resoluci&oacute;n 241 de 24 de diciembre de 2025, 'por la cual se sustituye el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.9' >9</A> del T&iacute;tulo 6, de la Parte 1 y el numeral 2 del art&iacute;culo 3o de Anexos de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 000<A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir del 1o de enero de 2026</p> </td></tr></tbody>";
 var z=document.getElementById('Table553').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table553').insertRow(0);
@@ -8849,7 +8849,7 @@ else {
 function insRow554()
 {
 var description = new Array();
-description[0] = "<tbody><tr><td><p>- Anexo adicionado por la Resoluci&oacute;n 240 de 24 de diciembre de 2025, 'por la cual se adiciona el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.11' >11</A> 'Intercambio de Informaci&oacute;n de Proveedores de Servicios de Criptoactivos' al T&iacute;tulo 6 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Anexo publicado en el Diario Oficial&gt;</p><p>&lt;Consultar PDF del Diario Oficial directamente en el siguiente enlace:</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT6.12.pdf</p> </td></tr></tbody>";
 var z=document.getElementById('Table554').rows[0];
 if (z==null) {
 	var x=document.getElementById('Table554').insertRow(0);
@@ -8860,5 +8860,69 @@ if (z==null) {
 else {
 	document.getElementById('Table554').deleteRow(0);
 	document.getElementById('Table554').style.display = "none";
+	}
+}
+function insRow555()
+{
+var description = new Array();
+description[0] = "<tbody><tr><td><p>- Anexo sustituido por el anexo publicado en la Resoluci&oacute;n 241 de 24 de diciembre de 2025, 'por la cual se sustituye el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.9' >9</A> del T&iacute;tulo 6, de la Parte 1 y el numeral 2 del art&iacute;culo 3o de Anexos de la Parte 1 de la Resoluci&oacute;n n&uacute;mero 000<A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &Uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir del 1o de enero de 2026</p> </td></tr></tbody>";
+var z=document.getElementById('Table555').rows[0];
+if (z==null) {
+	var x=document.getElementById('Table555').insertRow(0);
+	var y=x.insertCell(0);
+	y.innerHTML=description;
+	document.getElementById('Table555').style.display = "block";
+	}
+else {
+	document.getElementById('Table555').deleteRow(0);
+	document.getElementById('Table555').style.display = "none";
+	}
+}
+function insRow556()
+{
+var description = new Array();
+description[0] = "<tbody><tr><td><p><span class='b_aj'>Texto original de la Resoluci&oacute;n 227 de 2025:</span></p><p>&lt;Anexo publicado en el Diario Oficial&gt;</p><p>&lt;Consultar PDF del Diario Oficial directamente en el siguiente enlace:</p><p>https://normograma.com/documentospdf/PDF/R_DIAN_0227_2025_ANEXOT6.13.pdf</p> </td></tr></tbody>";
+var z=document.getElementById('Table556').rows[0];
+if (z==null) {
+	var x=document.getElementById('Table556').insertRow(0);
+	var y=x.insertCell(0);
+	y.innerHTML=description;
+	document.getElementById('Table556').style.display = "block";
+	}
+else {
+	document.getElementById('Table556').deleteRow(0);
+	document.getElementById('Table556').style.display = "none";
+	}
+}
+function insRow557()
+{
+var description = new Array();
+description[0] = "<tbody><tr><td><p>- Anexo adicionado por la Resoluci&oacute;n 240 de 24 de diciembre de 2025, 'por la cual se adiciona el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.11' >11</A> 'Intercambio de Informaci&oacute;n de Proveedores de Servicios de Criptoactivos' al T&iacute;tulo 6 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+var z=document.getElementById('Table557').rows[0];
+if (z==null) {
+	var x=document.getElementById('Table557').insertRow(0);
+	var y=x.insertCell(0);
+	y.innerHTML=description;
+	document.getElementById('Table557').style.display = "block";
+	}
+else {
+	document.getElementById('Table557').deleteRow(0);
+	document.getElementById('Table557').style.display = "none";
+	}
+}
+function insRow558()
+{
+var description = new Array();
+description[0] = "<tbody><tr><td><p>- Anexo adicionado por la Resoluci&oacute;n 240 de 24 de diciembre de 2025, 'por la cual se adiciona el Cap&iacute;tulo <A href='resolucion_dian_0227_2025.htm#CAP&Iacute;TULO 1.6.11' >11</A> 'Intercambio de Informaci&oacute;n de Proveedores de Servicios de Criptoactivos' al T&iacute;tulo 6 de la Parte 1 de la Resoluci&oacute;n n&uacute;mero <A href='resolucion_dian_0227_2025.htm#0' >227</A> del 23 de septiembre de 2025 'Resoluci&oacute;n &uacute;nica en Materia Tributaria, Aduanera y Cambiaria en lo de competencia de la Unidad Administrativa Especial Direcci&oacute;n de Impuestos y Aduanas Nacionales (DIAN)', publicada en el Diario Oficial No. 53.347 de 26 de diciembre de 2025. Rige a partir de su publicaci&oacute;n en el Diario Oficial.</p> </td></tr></tbody>";
+var z=document.getElementById('Table558').rows[0];
+if (z==null) {
+	var x=document.getElementById('Table558').insertRow(0);
+	var y=x.insertCell(0);
+	y.innerHTML=description;
+	document.getElementById('Table558').style.display = "block";
+	}
+else {
+	document.getElementById('Table558').deleteRow(0);
+	document.getElementById('Table558').style.display = "none";
 	}
 }
