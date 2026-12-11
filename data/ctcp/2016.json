@@ -1,4 +1,25 @@
 {
+"t-2016-981": {
+"id": "t-2016-981",
+"anio": 2016,
+"num": "981",
+"fecha": "2017-02-22",
+"tema": "DOCUMENTOS DE SOPORTE DEVOLUCIÓN DE COBROS INDEBIDOS",
+"resumen": "",
+"consulta": "Uno de mis clientes recibió una devolución de valores cobrados en exceso por parte de una empresa de servicios de telefonía local, estos valores representaron exceso de cobro de periodos anteriores, por lo que se solicitó explicación de los valores reembolsados y soporte (Nota Crédito), para efectuar el registro contable. La respuesta escrita del proveedor del servicio es: ”...evidenciamos que no se presentó nota crédito por trece millones setecientos cinco mil ciento ochenta y cinco ($13.705.185) IVA incluido, sino que dicho valor fue devuelto a través de transferencia bancaria;...\" La pregunta concreta es: puede mi cliente registrar el valor como un ingreso y declarar el IVA correspondiente sin la existencia de soporte alguno?, en caso de no emitir la compañía prestadora del servicio, cuál debe ser el soporte contable del mismo? Le asiste alguna responsabilidad al proveedor del servicio de emitir de forma obligatoria algún",
+"respuesta": "En orden a los planteamientos e inquietudes del consultante, nos permitimos señalar: ¿Puede mi cliente declarar el [VA correspondiente sin la existencia de soporte alguno? De acuerdo con lo establecido en las normas técnicas sobre libros, los hechos económicos deben documentarse mediante soportes, de origen interno o extemo, debidamente fechados y autorizados por quienes intervengan en ellos o los elabore. Además, las partidas asentadas en los libros de resumen y en aquel donde se asienten en orden cronológico las operaciones, deben estar respaldadas en comprobantes de contabilidad elaborados previamente. Dichos comprobantes deben prepararse con fundamento en los soportes, por cualquier medio y en idioma castellano. De acuerdo con lo anterior, para efectos contables si la nota crédito emitida por la empresa de servicios de telefonía local no detalla el importe del IVA que fue cobrado a la entidad, no sería procedente realizar un registro contable para registrar la devolución del IVA, salvo que la entidad pueda demostrar por otros medios u otros documentos soporte de la transacción originalmente registrada, que dicho valor se encuentra incorporado en el monto total de la nota crédito. En conclusión, si la entidad puede demostrar ante la autoridad tributaria, mediante otros documentos que el ¡VA cancelado en las facturas forma parte de la nota crédito remitida por el banco, este Consejo considera que este soporte podría soportar la reversión del IVA para efectos contables. ¿Puede mi cliente registrar el valor como un ingreso? Para la corrección de un error derivado del cobro en exceso del banco, una entidad del Grupo 1 considerará lo establecido en los párrafos 41 a 49 de la NIC 8, y las consideraciones sobre importancia relativa contenidas en esta norma (Ver párrafos …",
+"ponente": "Wilmar Franco F",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=8b65f1ad-fa6b-4192-b9b0-df922eefcaf7",
+"menciones": [],
+"otras": [
+"Ley 43 de 1990",
+"Normas de aseguramiento (NIA)",
+"NIC 8"
+],
+"traslado": false,
+"trib": 11,
+"con_texto": true
+},
 "t-2016-984": {
 "id": "t-2016-984",
 "anio": 2016,
@@ -16,6 +37,27 @@
 ],
 "traslado": false,
 "trib": 5,
+"con_texto": true
+},
+"t-2016-950": {
+"id": "t-2016-950",
+"anio": 2016,
+"num": "950",
+"fecha": "2017-02-08",
+"tema": "INVERSIONES - CONTABILIZACIÓN Y PRESENTACIÓN",
+"resumen": "",
+"consulta": "Una persona natural comerciante no obligada a llevar libros de contabilidad es declarante de renta compra unas inversiones en una sociedad anónima las compra por un valor superior al valor nominal. 1 ¿Cómo se contabiliza dicha compra? 2 ¿Cómo se presenta en los Estados Financieros? 3 ¿Cómo se denuncia en la declaración de renta?",
+"respuesta": "En orden a los planteamientos e inquietudes del consultante, nos permitimos señalar: El CTCP es el organismo encargado de dar orientación técnica sobre las normas de contabilidad, información financiera y aseguramiento de la información emitidas en Colombia; por lo tanto se entiende que sus pronunciamientos son aplicables para las personas naturales y jurídicas obligadas a llevar contabilidad o para quienes sin estar obligados pretenda haceria valer como medio de prueba. Dado que en su consulta se informa que la persona natural no está obligada a llevar contabilidad, probablemente porque no cumple lo establecido en los artículos 10, 19 y 23 del Código de Comercio o en otras normas legales, y tampoco se indica que la persona natural aplica el parágrafo del Art. 2? de la Ley 1314 de 2009, que establece que deben sujetarse a esta Ley y a las normas que se expidan con base en ellas, quienes sin estar obligados a observarlas pretendan hacerla valor como medio de prueba, el CTCP no sería el organismo competente para pronunciarse sobre su consulta. En consecuencia, para el reconocimiento y medición de las inversiones en una sociedad anónima la entidad deberá tener en cuenta lo establecido en las normas tributarias, asunto sobre el cual es la Dirección de Impuestos y Aduanas Nacionales “DIAN”, es el organismo competente para pronunciarse sobre este tema. En la consulta 2015-799, este Consejo ha determinado que las personas naturales deben llevar contabilidad cuando son comerciantes o cuando ejercen otras actividades cuya regulación establezca la obligación de llevar contabilidad. Este 2-2017-001642 REF 1-2017-0900030 . 2017-02-09 08 20-03 AM FOL: Bogotá, D.C, MEDIO Mensajero ANE : REM: NILMAR FRANCO FRANCO DES:DIRECCIÓN DE JESTION JURIDIC JACQUELINE CAMELO MORENO ' No. …",
+"ponente": "Wilmar Franco F",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=c1d0db39-0b3d-4e60-8b83-0e2654f04b7b",
+"menciones": [],
+"otras": [
+"Ley 1314 de 2009",
+"Ley 43 de 1990",
+"Código de Comercio"
+],
+"traslado": false,
+"trib": 7,
 "con_texto": true
 },
 "t-2016-901": {
@@ -39,6 +81,113 @@
 "trib": 11,
 "con_texto": true
 },
+"t-2016-983": {
+"id": "t-2016-983",
+"anio": 2016,
+"num": "983",
+"fecha": "2017-01-26",
+"tema": "CRONOGRAMA - BALANCE DE APERTURA- CLASIFICACIÓN",
+"resumen": "",
+"consulta": "“Les agradezco de antemano me resuelvan las siguientes consultas: Las empresas vigiladas por la SUPERSALUD, cuando deben o debieron de realizar el Balance de Apertura, año transición y remitir Estados Financieros para los 3 Grupos? (sic) Para los Activos Fijos el estudio técnico para su depreciación bajo NIIF se debe realizar desde que se compraron o desde el momento que se realiza el Balance de Apertura o en que (sic) momento y con que (sic) valores por que (sic) contablemente en local viene un costo histórico? (sic) Las microempresas según NIF que no cumplan con todos los requisitos del artículo 499 del Estatuto Tributario se pueden manejar como tal o en que grupo se podrían clasificar?(sic) ”. Consejo Téenizo dela Contaduria Pública Organismo adscrto al instar de Comercio, lndustia y Tuisero.",
+"respuesta": "1. El cronograma de aplicación del marco técnico normativo para los preparadores de información financiera de los Grupos 1, 2 y 3 del Sector Salud lo encontrará en los siguientes articulados: 1 Artículo 1.1.1.3 del Decreto Unico 2420 de 2015. 2 Artículo 1.1.2.3 del Decreto Único 2420 de 2015 modificado por el artículo 2 del Decreto Unico 2496 de 2015. 3 Artículo 1.1.3.3 del Decreto Único 2420 de 2015. 2. El estado de situación financiera de apertura es el punto de partida para la contabilización según las NIF, es decir, que por primera vez se miden de acuerdo con el nuevo marco técnico normativo los activos, pasivos y patrimonio de las entidades, por lo cual, en la fecha de transición a las NIIF, la medición de una partida de propiedad, planta y equipo se podrá hacer por su valor razonable, y utilizar este valor razonable como el costo atribuido en esa fecha. 3. El numeral 1.2 del Capítulo 1 del Anexo 3 del Decreto 2420 de 2015 establece: \"1.2 Aplicarán esta NIF las microempresas que cumplan la totalidad de los siguientes requisitos: (a) contar con una planta de personal no superior a diez (10) trabajadores; (b) poseer activos totales, excluida la vivienda, por valor inferior a quinientos (500) Salarios Mínimos Mensuales Legales Vigentes (SMMLV) (c) Tener ingresos brutos anuales inferiores a 6.000 SMMLV, * Adicionalmente, el numeral 1.3 del Capítulo 1 del Anexo 3 del Decreto 2420 de 2015 dice: “1.3 También deben aplicar el presente marco técnico normativo las personas naturales y. entidades formalizadas o en proceso de formalización que cumplan con la totalidad de los requisitos establecidos en el artículo 499 del Estatuto Tributario y las normas que lo modifiquen o adicionen,” Con base en los párrafos trascritos, para conocer si una entidad pertenece al Grupo 3 se …",
+"ponente": "Daniel Sarmiento P",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=68a980c7-97cf-4d6b-a71f-61d1f5f3c6d4",
+"menciones": [
+"et:499"
+],
+"otras": [
+"Decreto 2420 de 2015 (DUR normas contables)",
+"Ley 43 de 1990",
+"Marco técnico microempresas (Grupo 3)"
+],
+"traslado": false,
+"trib": 2,
+"con_texto": true
+},
+"t-2016-883": {
+"id": "t-2016-883",
+"anio": 2016,
+"num": "883",
+"fecha": "2017-01-24",
+"tema": "TRATAMIENTO CONTABLE - COMPRAS A TRAVÉS DEL PORTAL WEB",
+"resumen": "",
+"consulta": "“Somos una empresa que se dedica al Comercio Electrónico, el siguiente es el ciclo del negocio. Nos liamaos Comercializamos WEB S.A.S y hemos diseñado una plataforma que presta el servicio de alojamiento de Tienda Virtual alojamos comercios, los clientes realizan compras en estas tiendas virtuales a través de nuestra plataforma y realízan los pagos a través de una pasarela de pagos que sirve para nosotros como proveedor, la pasarela de pagos nos genera una retenciones por concepto de Rele fuente a tífulo de renta, rete fuente a título de Iva y rete fuente a Título de Ica por las transacciones con tarjetas crédito. Nuestra inquietud radica en cómo se debe manejar la contabilización de esta transferencia comercial, teniendo en cuenta que los ingresos son para terceros ya que Comercializamos WEB S,A.S debe consignar al comercio el valor de la compra, menos nuestra comisión la cual incluye un % para cubrir esos gastos financieros. Si el certificado de refenciones lo genera la pasarela de pagos a nombre de Comercializamos, pero si esas retenciones son parte de los ingresos para terceros, en este caso para los comercios. Puedo Utilizar un % de esas retenciones equivalente a mi ingreso …",
+"respuesta": "Dando respuesta a su segunda y tercera pregunta, haremos uso de un ejemplo ilustrativo para exponer la posición de este Consejo sobre este particular: Al final de la transacción quedará un Venta 1.000,0 remanente ($30) en el saldo de la IVA 160,0 cuenta por cobrar y cuenta por —_ pagos, que se cruzaran (eliminoran) 1.160,09 en la medido que se emita la Retención - 30,0 certificación para que el mandante Neto 1.130,0 pueda deducir de la hase impositiva . ——— las retenciones efectuados al Comisión 50 imandantario. Neto 1.1250 Cuenta por Cobrar Cuentas por pagar El numeral 23.4 de la Sección 23: Ingresos de Actividades Ordinarias, contenido en la Sección 2 del Decreto 2420 de 2015, establece: *23.4 Una entidad incluirá en los ingresos de actividades ordinarias solamente las entradas brutas de beneficios económicos recibidos y por recibir por parte de la entidad, por su cuenta propia. Una entidad excluirá de los ingresos de actividades ordinarias todos los importes recibidos por cuenta de terceras partes tales como impuestos sobre las ventas, impuestos sobre productos o servicios o impuestos sobre el Consejo Técnico dela Contadurta Pública Organismo adserto al Rinisteno de Comercio, Industria y Turismo. valor añadido. En una relación de agencia, una entidad incluirá en los ingresos de actividades ordinarias solo el importe de su comisión. Los importes recibidos por cuenta del principal no son ingresos de actividades ordinarias de la entidad.\" En conclusión, dando respuesta a su primera pregunta, en nuestra opinión, solamente se debe reconocer como ingreso, la proporción correspondiente a la comisión que recibe la compañía, tal como lo expone el articulado antes citado. Consejéro del Consejo Toon de la Contaduría Pública (0) pinicomencio z TODOSPORUN 0 NUEVO Pais RESPUESTA …",
+"ponente": "Luis Henry Moya Moreno",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=23c443a4-c41e-4ab8-8f92-ff2e1ffaaf9b",
+"menciones": [],
+"otras": [
+"Decreto 2420 de 2015 (DUR normas contables)",
+"Ley 43 de 1990"
+],
+"traslado": false,
+"trib": 6,
+"con_texto": true
+},
+"t-2016-874": {
+"id": "t-2016-874",
+"anio": 2016,
+"num": "874",
+"fecha": "2017-01-24",
+"tema": "REGISTRO DE RETENCIONES EN LA FUENTE - UNIÓN TEMPORAL",
+"resumen": "",
+"consulta": "“La empresa para la cual trabajo hace parte de una UNION TEMPORAL, en desarrollo de un contrato de venta de bienes, el cliente le practico a la UT, retenciones en la fuente, como las UT no son responsables del impuesto a la renta y como tal no presentan declaración de renta, las normas tributarias dicen que la retención que le practican a la UT, debe ser descontada por los miembros de la UT en proporción la participación que cada uno de ellos tenga en la UT, la pregunta es cómo ingreso o contabilizo esa retención en los miembros de la UT para que puede ser tenida en cuenta en la renta de los miembros de la UT.”",
+"respuesta": "El artículo 7* de la ley 80 de 1993 - Estatuto General de Contratación de la Administración Pública, definió tas uniones temporales de la siguiente manera: \"Unión Temporal: Cuando dos o más personas en forma conjunta presentan una misma propuesta para la adjudicación, celebración y ejecución de un contrato, respondiendo solidariamente por el cumplimiento total de la propuesta y del objeto contratado, pero las sanciones por el incumplimiento de las obligaciones derivadas de la propuesta y del contrato se impondrán de acuerdo con la participación en la ejecución de cada uno de los miembros de fa unión temporal. PARAGRAFO 1o. Los proponentes indicarán si su participación es a título de consorcio o unión temporal y, en este último caso, señalarán los términos y extensión de la participación en la propuesta y en su ejecución, los cuales no podrán ser modificados sin el consentimiento previo de la entidad estatal contratante. Los miembros del consorcio y de la unión temporal deberán designar la persona que, para todos los efectos, representará el consorcio o unión temporal y señalarán las reglas básicas que regulen las relaciones entre ellos y su responsabilidad”, Asi las cosas, las uniones temporales como contrato, no están reguladas por la ley, pero podría enmarcarse dentro de lo que se denomina “contrato de cotaboración empresaria”. Lo anterior, porque es un acuerdo de voluntades destinado a producir derechos y obligaciones (contrato) por medio de! cual sus partes buscan mutua ayuda para obtener un fin común. El CTCP na tiene competencia para pronunciarse sobre los efectos fiscales que se generan por la retención en la fuente en un contrato de ventas a través de una Unión Temporal. Porlo anterior, la respuesta de este Consejo a su consulta solo puede ser utilizada para …",
+"ponente": "Luis Henry Maya Moreno",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=961e93e5-0848-49a4-b0df-3c9fb169c245",
+"menciones": [],
+"otras": [
+"Ley 43 de 1990"
+],
+"traslado": false,
+"trib": 9,
+"con_texto": true
+},
+"t-2016-729": {
+"id": "t-2016-729",
+"anio": 2016,
+"num": "729",
+"fecha": "2017-01-24",
+"tema": "PAGO DE HONORARIOS - ABOGADOS - CENTRO DE CONCILIACI�N",
+"resumen": "",
+"consulta": "“Por medio del presente me permito solicitar de Ja manera más cordial se sirvan a(sic) aclarar sobre las siguientes dudas: Con la expedición del Decreto 1829 de 2013 el cual Que de conformidad con los establecido en los artículos 91 de la Ley 446 de 1996, 10 y 11 de la Ley 640 de 2001 y 50 de la Ley 1563 de 2012, Le compete al Ministerio de Justicia y del Derecho autorizar la creación de los Centros de Conciliación o Arbitraje. SU PAZ EQUIDAD EDUCACIÓN Consejo Téenico dela Contadesta Pública Orgarismo adscrito al Misistaro de Comercio, Industria y Turismo, 1. ¿Cuál debe ser el tratamiento contable para el pago de los abogados quienes prestan el servicio de conciliación y Arbitraje en el entendido que estos no son empleados del Centro de conciliación sino que pertenecen a una lista? 2. ¿Es correcto considerar que es un ingreso recibido para terceros la parte que le corresponde af ahogado, es correcto que se entienda que el servicio se presta a las partes (Convocante y Parte Convocada) y no al Centro de Conciliación? 3. Cual sería el manejo de los impuestos IVA, y retenciones en la fuente si existe el caso?",
+"respuesta": "En primer término, habiéndose emitido los decretos que ponen en vigencia los estándares de información financiera en Colombia, el tratamiento contable debe efectuarse teniendo en cuenta el marco técnico normativo que le corresponda a la entidad. Como no se indica en la consulta el grupo al que pertenece el consultante, este concepto se elabora teniendo como referente el Marco Técnico Normativo correspondiente al Grupo 2, contenido en el Decreto Único 2420 de 2015 y sus modificaciones, es decir, la NIIF para PYMES. El CTCP no tiene competencia para pronunciarse sobre los efectos fiscales que se generan por la retención en la fuente y el impuesio a las ventas en un contrato de prestación de servicios profesionales. Por lo anterior, la respuesta de este Consejo a su consulta solo puede ser utilizada para determinar los efectos contables. Cualquier pronunciamiento sobre los efectos fiscales debe ser dado por la Unidad Administrativa de la Dirección de Impuestos y Aduanas Nacionales (Dian). El párrafo 23.4 acerca de los Ingresos de Actividades Ordinarias, establece: “23.4 Una entidad incluirá en los ingresos de actividades ordinarias solamente las entradas brutas de beneficios económicos recibidos y por recibir por parte de la entidad, por su cuenta propia. Una entidad excluirá de los ingresos de actividades ordinarias todos los importes recibidos por cuenta de terceras partes tales como impuestos sobre las ventas, impuestos sobre productos o servicios o impuestos sobre el valor añadido. En una relación de agencia, una entidad incluirá en los ingresos de actividades ordinarias solo el importe de su comisión. Los importes recibidos por cuenta del principal no son ingresos de actividades ordinarias de la entidad.” Consejo Técnico dela Contaduria Pública Organismo adseno …",
+"ponente": "Luis Henry Moya Moreno",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=1a6ee4c7-6016-44b6-a3a7-4f8a2ff6c7c3",
+"menciones": [],
+"otras": [
+"Ley 43 de 1990"
+],
+"traslado": false,
+"trib": 10,
+"con_texto": true
+},
+"t-2016-749": {
+"id": "t-2016-749",
+"anio": 2016,
+"num": "749",
+"fecha": "2017-01-20",
+"tema": "CRONOGRAMA Y SANCIONES",
+"resumen": "",
+"consulta": "“En la empresa que trabajo actualmente la cual pertenece según las caracteristicas al grupo 2 en NIF, empresa que fue constituida en el año 2009, tienen las siguientes inquietudes las cuales agradezco generen un concepto: \"Si soy grupo 2 y según el decreto 2420 indica que la fecha de corte para el ESFA debe ser 1 de enero de 2015 pero teniendo en cuenta que la obligatoriedad de una contabilidad NIF se genera hasta el 1 de enero de 2016, no podría generar mi ESFA para el 1 de enero de 2016 y ahorrarme el trabajo de los cortes previos, si esto no se pudiere agradezco indicar el porque (sic) y cuales serían (sic) las sanciones que acarrea el hacer el corte para el ESFA a 1 de enero de 2016 para el grupo 2; o si en verdad es necesario generar un ESFA no podría tan solo generar un ESF para 1 de enero de 2016.\"",
+"respuesta": "Debe tenerse en cuenta que los primeros estados financieros de acuerdo con el marco técnico normativo para el Grupo 2 establecido en el artículo 1.1.2.3 del Decreto 2420 de 2015, modificado por el Decreto 2496 de 2015, son con corte al 31 de diciembre de 2018. Llevar a cabo un cronograma diferente al establecido en el artículo 3 del mencionado Decreto es una violación directa de una norma legal. Adicionalmente, debe recordarse que a partir del 1? de enero de 2016, el Decreto 2649 de 1993 queda sin efecto con excepción de lo establecido en el párrafo 2 del numeral 3 del artículo 2.1.1. del Decreto 2420 de 2015, modificado por el Decreto 2498 de 2015, por lo cual la contabilidad debe llevarse con base en el nuevo marco técnico normativo, excepto las entidades del Grupo 2 pertenecientes al Sector Salud y subsidio familiar para las cuales esta derogatoria será a partir del 1 de enero de 2017. Con base en lo anterior, si la entidad no ha preparado su información de acuerdo con la nueva normatividad, al margen de los efectos legales que se puedan generar, debe establecer los efectos retroactivos surgidos del nuevo marco técnico normativo y tratar los ajustes como corrección de errores, afectando la información comparativa del año 2016, esto incluye haber efectuado el estado de situación financiera de apertura — ESFA, con corte al 31 de diciembre de 2015. Se deberá tener en cuenta que los primeros estados financieros preparados al cierre de Diciembre 31 de 2016, si el período de presentación es anual, deberán incluir tres estados de situación financiera (el del inicio del período de transición, el del final del período de transición, y el de la fecha de cierre) y dos de los otros estados (el del periodo de transición y el del período para el cual se presentan los primeros …",
+"ponente": "Luis Henry Moya Moreno",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=0196bd81-2943-4cd8-b6b1-2cf1e53a57db",
+"menciones": [
+"et:655"
+],
+"otras": [
+"Ley 1314 de 2009",
+"Decreto 2420 de 2015 (DUR normas contables)",
+"Decreto 2496 de 2015",
+"Decreto 2649 de 1993",
+"Ley 43 de 1990",
+"Código de Comercio"
+],
+"traslado": false,
+"trib": 0,
+"con_texto": true
+},
 "t-2016-921": {
 "id": "t-2016-921",
 "anio": 2016,
@@ -59,6 +208,84 @@
 ],
 "traslado": false,
 "trib": 8,
+"con_texto": true
+},
+"t-2016-929": {
+"id": "t-2016-929",
+"anio": 2016,
+"num": "929",
+"fecha": "2017-01-19",
+"tema": "MICROEMPRESAS",
+"resumen": "",
+"consulta": "“Por medio de la presente, me dirijo a ustedes para hacerles las siguientes consultas relacionadas con las normas NIF; Cuál es la definición de estas normas y porque deben ser implementadas por las empresas colombianas? (sic) Las microempresas deben adoptar esta normas? (sic) Que características deben cumplir las empresas para estar obligadas a cumplir con estas normas? A partir de que fecha? (sic) Si una microempresa tiene su contabilidad al dia, (sic) pero no esta (sic) haciendo uso de estas normas, puede tener sanciones? (sic) Cuales? (sic) Cuales (sic) son las principales diferencias entre la contabilidad actual y la que se rige por normas NIF? Como puede capacitarse un microempresarios en este tema? (sic) A quien debe acudir para obtener sporte? (sicy”",
+"respuesta": "1, El Documento de Orientación Técnica 001, Contabilidad bajo los nuevos marcos técnicos normativos, emitido por este Consejo, indica: “Las normas de información financiera son un conjunto de estándares técnicos que establecen los criterios para reconocer, medir, presentar y revelar información financiera en los estados financieros de propósito general de una entidad que se encuentra bajo la hipótesis de negocio en marcha\" 2. Las microempresas no aplican las NIF sino una norma local desarrollada especificamente para ellas. Estas entidades, con algunas excepciones, pertenecen al Grupo 3, para lo cual deben cumplir todas las condiciones señaladas en el decreto 2420 de 2015, así: y Microempresas con activos de menos de 500 SMMLV, excluida la vivienda y no superior a 10 trabajadores y cuyos ingresos brutos anuales sean inferiores a 6.000 SMMLV. y Las personas naturales y entidades formalizadas o en proceso de formalización que cumplan con la totalidad de los requisitos del artículo 499 del Estatuto Tributario. Por otro lado, el artículo 1.1.3.3. Del Decreto 2420 de 2015 establece: “Cronograma de aplicación del marco técnico normativo de información financiera para las microempresas. Para efectos de la aplicación del marco técnico normativo de información financiera para las microempresas deberán observarse los siguientes períodos: (...) 5, Últimos estados financieros conforme a los Decretos números 2649 y 2650 de 1993 y normatividad vigente: Se refiere a los estados financieros preparados al 31 de diciembre de 2014 inmediatamente anterior a la fecha de aplicación. Para todos los efectos legales, esta preparación se hará de acuerdo con lo previsto en los Decretos números 2649 y 2650 de 1993 y las normas que los modifiquen o adicionen y la demás normatividad contable vigente …",
+"ponente": "Daniel Sarmiento",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=04897d57-0302-4b37-9f75-7f62a0b283f7",
+"menciones": [
+"et:499",
+"et:655"
+],
+"otras": [
+"Decreto 2420 de 2015 (DUR normas contables)",
+"Decreto 2496 de 2015",
+"Decreto 2649 de 1993",
+"Ley 43 de 1990",
+"Código de Comercio",
+"Marco técnico microempresas (Grupo 3)"
+],
+"traslado": false,
+"trib": 1,
+"con_texto": true
+},
+"t-2016-936": {
+"id": "t-2016-936",
+"anio": 2016,
+"num": "936",
+"fecha": "2016-12-27",
+"tema": "PREGUNTAS VARIAS APLICACIÓN DE NIIF",
+"resumen": "",
+"consulta": "Consulta sobre Persona Natural comerciante Grupo 2 — NIF para PYMES 1) Fondos - Disponible La PN tiene un crédito vigente con una Cooperativa, la cual, al momento de aprobación del respectivo préstamo le solicito al prestatario que debía dejar cierta cantidad de dinero en la Cooperativa como garantía de dicho préstamo, dicho importe fue registrado en contabilidad como un Fondo en moneda nacional en Cooperativas. En base al anterior enunciado se tomó la decisión de reconocer dicho importe en el ESFA a 1 de Enero de 2015 como efectivo restringido dentro del Efectivo y equivalentes al efectivo, dado que son dineros de la PN con una destinación específica y de carácter contractual, los cuales serán reembolsados en la fecha de cancelación del préstamo. ¿Es correcto ese manejo? EA PAZ EQUIDAD EDUCACIÓN Consejo Técnico dela Contaduría Pública Organismo adscato al Miristaro de Comercio, Industra y Turismo. Al momento de realizar la implementación se encontraron, en la cuenta de fondos del disponible, registrados valores por concepto de las pensiones y cesantías del comerciante persona natural independiente, los cuales según los conceptos y principios del Decreto 3022 no son reconocidos …",
+"respuesta": "En orden a los planteamientos e inquietudes del consultante, nos permitimos señalar: No es función de este Consejo resolver problemas especificos que correspondan a un caso particular. Las directrices para la contabilización de instrumentos financieros están contenidas en la Sección 11 de la NIF para las Pymes. La Sección 7 de esta norma (Estado de Flujos de Efectivo) también proporciona lineamientos sobre la forma de presentar información sobre el efectivo y los equivalentes de efectivo de una entidad. Dependiendo de las circunstancias un depósito en garantia puede cumplir los requisitos para ser considerado como un efectivo restringido. 2) Fondos del disponible relacionados con Pensiones y Cesantias No es función de este Consejo resolver problemas específicos que correspondan a un caso particular. Las directrices para la contabilización de instrumentos financieros están contenidas en la Sección 11 de la NIIF para las Pymes. La Sección 7 de esta norma (Estado de Flujos de Efectivo) también proporciona lineamientos sobre la forma de presentar información sobre el efectivo y los equivalentes de efectivo de una entidad. Las directrices para la contabilización de los beneficios post-empleo están contenidas en la sección 28 de la NIIF para las Pymes. Dada la naturaleza de los aportes en cooperativas, estas transacciones cumplen la definición de los instrumentos financieros, razón por la cual para su contabilización deberá tenerse en cuenta lo establecido en la sección 11 de la NIF para las Pymes. El Concepto No. 2016-201, emitido por este consejo, y que puede consultar en el enlace de Conceptos de la página www.cicp.gov.co también se refiere a la forma de contabilizar la revalorización de los aportes en las cooperativas. La sección 19 de la NIF para las Pymes, se aplica en …",
+"ponente": "",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=1c15bc67-5d27-4d65-9159-bb2268bd1f15",
+"menciones": [
+"et:64"
+],
+"otras": [
+"Decreto 2496 de 2015",
+"Decreto 2649 de 1993",
+"Ley 43 de 1990",
+"Marco técnico NIIF para las Pymes (Grupo 2)",
+"Sección 11 NIIF para las Pymes"
+],
+"traslado": false,
+"trib": 32,
+"con_texto": true
+},
+"t-2016-917": {
+"id": "t-2016-917",
+"anio": 2016,
+"num": "917",
+"fecha": "2016-12-23",
+"tema": "REGISTROS DE DIFERENCIAS DE EXCEDENTES ENTRE COLGAAP Y NIIF",
+"resumen": "",
+"consulta": "Teniendo en cuenta que ustedes son la entidad encargada de dar orientación técnica frente a los principios de contabilidad y normas de general aceptación, presento las siguientes consideraciones y elevo consulta de una Corporación ONG, entidad sin ánimo de lucro del régimen tributario especial, pyme grupo ll, que obtuvo a diciembre 31 de 2015 un excedente contable bajo norma local de $ 56.000.000; donde la asamblea decretó para la utilización de éstos recursos y de acuerdo con lo preceptuado en el artículo 357 y 358 del E.T la compra de un activo para el desarrollo de su objeto social por valor de $56.000.000. No obstante y exponiendo lo anterior, ¿Cuál sería el tratamiento contable bajo NIF al momento del registro del activo comprado por los $ 56.000.000 hecho ocurrido en mayo del 2016, teniendo en cuenta que el beneficio neto o excedente a diciembre 31 de 2015 bajo norma internacional disminuyó en comparación al presentado en Colgaap a $8.600.000? ¿Entonces cuáles serían los registros contables que se deben realizar bajo Norma intemacional NUF? Sm PAZ EQUIDAD EDUCACIÓN Consejo Técnico dela Contaduria Pública",
+"respuesta": "En orden a los planteamientos e inquietudes del consultante, nos permitimos señalar: Teniendo en cuenta que en su consulta no se suministra información sobre la estructura del patrimonio o activo neto de la entidad (aportes, efecto conversión al nuevo marco normativo, excedentes de otros períodos, valorizaciones, entre otros), la respuesta a su consulta será dada considerando que en la fecha de inicio de la aplicación de los nuevos marcos normativos (1 de Enero de 2016, para una entidad del Grupo 2) se efectúo un ajuste en los libros oficiales por $47.400.000, que corresponde a la diferencia entre las utilidades bajo el marco normativo anterior ($56.000.000) y las utilidades del nuevo marco técnico normativo ($8.600.000). La existencia de otras partidas en el activo neto o el patrimonio de la entidad, podría generar tratamientos distintos frente a su pregunta. Cuando el excedente obtenido en el_año de transición, que resulta de la aplicación de las normas anteriores, sea superior al que se obtiene al aplicar el nuevo marco normativo en este período, en primer lugar la entidad deberá establecer el origen de tales diferencias, y evaluar si los principios de contabilidad anteriores fueron aplicados en forma adecuada, dado que esto podría afectar el monto de los excedentes reflejados en los últimos estados financieros preparados sobre la base contable anterior, Para tal fin se tendrán en cuenta las conciliaciones que deben realizarse entre el marco contable anterior y el nuevo marco técnico normativo, en la fecha de elaboración del estado de situación financiera de apertura y al final del primer período no comparado al final del período de transición. Bajo el supuesto que los últimos estados financieros preparados bajo el marco normativo anterior son idóneos para efectuar …",
+"ponente": "Wilmar Franco F",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=a6b433fd-21f9-48c2-8739-e619aa808ef6",
+"menciones": [
+"et:357",
+"et:358"
+],
+"otras": [
+"Ley 1314 de 2009",
+"Decreto 2420 de 2015 (DUR normas contables)",
+"Decreto 2496 de 2015",
+"Ley 43 de 1990",
+"Código de Comercio"
+],
+"traslado": false,
+"trib": 1,
 "con_texto": true
 },
 "t-2016-842": {
@@ -86,6 +313,76 @@
 "trib": 17,
 "con_texto": true
 },
+"t-2016-939": {
+"id": "t-2016-939",
+"anio": 2016,
+"num": "939",
+"fecha": "2016-12-23",
+"tema": "ES OBLIGATORIO APLICAR NIIF A ENTIDADES SIN ÁNIMO DE LUCRO",
+"resumen": "",
+"consulta": "Yo, ROQUE DE JESUS GOMEZ ROBAYO, identificado con la cédula de ciudadanía No 19.192.651 de Bogotá, haciendo uso del derecho de petición consagrado en el Artículo 23 de la Constitución Política de Colombia y lo dispuesto en la Ley 1755 de 2015 y el parágrafo 2 del Artículo 3 del Decreto 3022 de 2013, por medio del presente escrito solicito comedidamente, ordenar a quien corresponda absolver POR ESCRITO la siguiente pregunta: Si es obligatoria la Aplicación (adopción) de las Normas Internacionales de Información Financiera NIIF, ordenadas mediante los decretos 3022; 3023 y 3024 de 2013, por parte de las Entidades (asociaciones, corporaciones, fundaciones y comunidades) sin ánimo de lucro. Consejo Técnico deja Contaduria Pública Organismo adscilo al Miristerio de Comercio, Industria y Tuismo. La duda nace por lo expresado en el numeral 5 del alcance de las NIJF para el grupo 1, anexo al Decreto 3023 de 2013 y el P7 del prólogo de las NIF para Pymes, en el anexo al Decreto 3022 de 2013.",
+"respuesta": "En orden a los planteamientos e inquietudes del consultante, nos permitimos señalar: El CTCP ha respondido las consultas 2015-103, 2015-109, 2015-131, y 2015-448, sobre temas similares, por lo tanto, lo invitamos a revisar la página www.ctc.gov.co., enlace conceptos, año 2015. La Ley 1314 de 2009, en su artículo 2”, estableció el ámbito de aplicación de la Ley, y en ella no se establece ninguna excepción para las entidades sin ánimo de lucro, por lo que estas entidades deberán clasificarse en alguno de los Grupos referidos en el Decreto 2420 de 2015 (que compiló las normas vigentes), y aplicar la base de principios que resulte pertinente al elaborar sus estados financieros de propósito general. “ARTÍCULO 20. AMBITO DE APLICACIÓN. La presente ley aplica a todas las personas naturales y jurídicas que, de acuerdo con la normatividad vigente, estén obligadas a llevar contabilidad, así como a los contadores públicos, funcionarios y demás personas encargadas de la preparación de estados financieros y otra información financiera, de su promulgación y aseguramiento. En desarrollo de esta ley y en atención al volumen de sus activos, de sus ingresos, al número de sus empleados, a su forma de organización jurídica o de sus circunstancias socioeconómicas, el Gobierno autorizará de manera general que ciertos obligados lleven contabilidad simplificada, emitan estados financieros y revelaciones abreviados o que estos sean objeto de aseguramiento de información de nivel moderado. En desarrollo de programas de formalización empresarial o por razones de política de desarrollo empresarial, el Gobierno establecerá normas de contabilidad y de información financiera para las microempresas, sean personas jurídicas o naturales, que cumplan los requisitos establecidos en los numerales del …",
+"ponente": "Wilmar Franco F",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=508347ce-cacd-4108-91cd-1d9c11f5d90a",
+"menciones": [
+"et:499"
+],
+"otras": [
+"Ley 1314 de 2009",
+"Decreto 2420 de 2015 (DUR normas contables)",
+"Decreto 2496 de 2015",
+"Ley 43 de 1990"
+],
+"traslado": false,
+"trib": 1,
+"con_texto": true
+},
+"t-2016-887": {
+"id": "t-2016-887",
+"anio": 2016,
+"num": "887",
+"fecha": "2016-12-22",
+"tema": "DIFERENCIAS TEMPORALES POR GASTOS PARAFISCALES",
+"resumen": "",
+"consulta": "Tengo una inquietud con respecto al tema de impuesto diferido: ¿Los gastos fuente de deducción en la declaración de renta, como ejemplo; los gastos parafiscales deducidos en la declaración de renta, que difieren del valor del pasivo reconocido por los mismos, en la fecha de medición genera diferencias temporarias bajo NUF? PAZ EQUIDAD EDUCACIÓN Consejo Técnico dela Contaduría Pública",
+"respuesta": "En orden a los planteamientos e inquietudes del consultante, nos permitimos señalar: Si los gastos causados para efectos contables no son reconocidos como gastos deducibles en las declaraciones tributarias durante el mismo periodo, se generaría una diferencia temporal que sería revertida en períodos futuros, Por esta razón, si los gastos son deducibles en otros periodos si procede el reconocimiento de los impuestos diferidos. Los criterios para el reconocimiento de activos y pasivos por impuestos diferidos, para una entidad que aplique el marco técnico del Grupo 2 están contenidos en los párrafos 29.15 a 29.17 del anexo 2” del Decreto 2420 de 2015.",
+"ponente": "Wilmar Franco F",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=c1e312aa-fc84-45a5-af76-da879dc5175f",
+"menciones": [],
+"otras": [
+"Decreto 2420 de 2015 (DUR normas contables)",
+"Decreto 2496 de 2015",
+"Ley 43 de 1990",
+"Marco técnico NIIF para las Pymes (Grupo 2)"
+],
+"traslado": false,
+"trib": 6,
+"con_texto": true
+},
+"t-2016-922": {
+"id": "t-2016-922",
+"anio": 2016,
+"num": "922",
+"fecha": "2016-12-21",
+"tema": "CLASIFICACIÓN SEGÚN DR DE LA LEY 1314 DE 2009/ ESTADOS FINANCIEROS CORPORATIVOS/ EFECTIVO Y EQUIVALENTES DE EFECTIVO",
+"resumen": "",
+"consulta": "“1. En el caso del grupo 3 (Microempresas), se deben hacer Estados Financieros comparativos? 2. Es aplicable a empresas jurídicas con hasta 10 empleados y activo menores de 500 SMLMV? 3. Las nuevas cuentas como EFECTIVO Y EQUIVALENTES AL EFECTIVO, llevan subcuentas como CAJA, BANCOS, CAJA MENOR?”.",
+"respuesta": "1. El párrafo 3.6 del Anexo 3 del Decreto 2420 es claro al mencionar: Consejo Técnico deta Contaduria Pública Organisrro adsento al imistero de Comercio, Industria y Turismo, “Una microempresa revelará información comparativa respecto periodo comparable anterior para todos los montos presentados en tos estados financieros del periodo corriente. Adicionalmente, incluirá información comparativa para la información de tipo descriptivo y narrativo, cuando esto sea relevante para la comprensión de los estados financieros del periodo corriente.” (Subrayado fuera de texto) 2. El numeral 1.2 del Capítulo 1 del Anexo 3 del Decreto 2420 de 2015 establece: *1.2 Aplicarán esta NIF las microempresas que cumplan la totalidad de los siguientes requisitos: (a) contar con una planta de personal no superior a diez (10) trabajadores; (b) poseer activos totales, excluida la vivienda, por valor inferior a quinientos (500) Salarios Mínimos Mensuales Legales Vigentes (SMMLV) (c) Tener ingresos brutos anuales inferiores a 6.000 SMMLV.* Adicionalmente, el numeral 1.3 del Capitulo 1 del Anexo 3 del Decreto 2420 de 2015 dice: *1.3 También deben aplicar el presente marco técnico normativo las personas naturales y. entidades formalizadas o en proceso de formalización que cumplan con la totalidad de los requisitos establecidos en el artículo 499 del Estatuto Tributario y las normas que lo modifiquen o adicionen.” Con base en los párrafos trascritos, para conocer si una entidad pertenece al Grupo 3 se debe evaluar si cumple con todos los requisitos señalados en el numeral 1.2 del Capítulo 1 del Anexo 3 del Decreto 2420 de 2015, en términos de empleados, activos e ingresos. Si no los cumple, tendría que cumplir los requisitos del numeral 1.3 del citado decreto. 3. Según el glosario de términos de la …",
+"ponente": "Daniel Sarmiento P",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=b8f841b9-bc00-412d-8b46-8beb99f1e3d5",
+"menciones": [
+"et:499"
+],
+"otras": [
+"Decreto 2420 de 2015 (DUR normas contables)",
+"Decreto 2496 de 2015",
+"Ley 43 de 1990",
+"Marco técnico microempresas (Grupo 3)"
+],
+"traslado": false,
+"trib": 1,
+"con_texto": true
+},
 "t-2016-705": {
 "id": "t-2016-705",
 "anio": 2016,
@@ -107,6 +404,30 @@
 ],
 "traslado": false,
 "trib": 14,
+"con_texto": true
+},
+"t-2016-897": {
+"id": "t-2016-897",
+"anio": 2016,
+"num": "897",
+"fecha": "2016-12-16",
+"tema": "REGISTROS CONTABLES EN UN FIDEICOMISO",
+"resumen": "",
+"consulta": "Solicito muy atentamente su valioso concepto sobre el siguiente tema: La empresa XYZ del grupo 2 PYMES, posee un lote (inmueble). En el ESFA y a dic 31de 2015 el lote se reconoció y está registrado contablemente al costo de adquisición por valor de $100. En el año 2016, ese lote se transfirió a una fiducia mercantil, con transferencia de dominio de conformidad con el art, 1226 del Código de Comercio. La empresa xyz es la fideicomitente y beneficiario, la tenencia del bien continuará en cabeza de la empresa como fideicomitente, quien lo recibió a título de comodato precario. El valor comercial del bien es de $1200. Para efectos tributarios, en el libro tributario, su costo fiscal es de $180. 1. ¿Para efectos tributarios, de conformidad con el Art .102 del Estatuto tributario. Si el fideicomiso se transfiere por su costo fiscal, no se considera enajenación y por tanto no se genera utilidad fiscal, ni ganancia ocasional? 2. ¿Para efectos contables y mercantiles, el fideicomiso se transfiere por su valor comercial de $1200, generando una utilidad contable de $1.100. como sería su registro contable? 3. ¿Alfinal del año 2016 como quedaría el saldo en libros con el fideicomiso? 4. ¿La …",
+"respuesta": "En orden a los planteamientos e inquietudes del consultante, nos permitimos señalar: Dada que en ta consulta no se indica el tipo de contrato de fiducia mercantil realizada por la entidad, es necesario precisar lo que este Consejo entiende por el contrato de Fiducia Mercantil, así como las modalidades de estos contratos. Este Consejo entiende que la fiducia mercantiles un negocio jurídico en virtud del cual una persona llamada fiduciante o fideicomitente transfiere uno o más bienes especificados a otra llamado fiduciario, quien se obliga a administrarlos o enajenarlos, para cumplir una finalidad determinada por el constituyente, en provecho de éste o un tercero llamado beneficiario o fideicomisario. Ahora bien, el contrato de fiducia mercantil puede clasificarse en tres grandes grupos: a) la fiducia de inversión; b) la fiducia inmobiliaria, y c) la fiducia de administración. En los fideicomisos de inversión, como los fondos comunes ordinarios o los fondos comunes especiales, el bien entregado a la fiduciaria es una suma de dinero, por lo general con el fin principal de que la fiduciaria la invierta rentablemente en titulo u otros activos. En los fideicomisos inmobiliarios, como la fiducia para titularización de inmuebles o de proyectos de construcción, a la sociedad fiduciaria se le entregado un bien inmueble con el fin principal de desarrollar un proyecto de construcción inmobiliaria. En los fideicomisos de administración, como la fiducia en garantía y la fiducia de titularización de inmuebles, se agrupan aquellos negocios o productos fiduciarios en los cuales el fideicomitente entrega a la fiduciaria un bien diferente de dinero, con el fin de que ésta lo administre en la forma prevista en el contrato. Por lo anterior, de acuerdo con la información suministrada en su …",
+"ponente": "Wilmar Franco F",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=f7999d4e-ea8d-44c3-a2e5-3cdc6bb38535",
+"menciones": [],
+"otras": [
+"Ley 1314 de 2009",
+"Decreto 2420 de 2015 (DUR normas contables)",
+"Decreto 2496 de 2015",
+"Ley 43 de 1990",
+"Código de Comercio",
+"Marco técnico NIIF para las Pymes (Grupo 2)"
+],
+"traslado": false,
+"trib": 9,
 "con_texto": true
 },
 "t-2016-814": {
@@ -156,6 +477,32 @@
 "trib": 4,
 "con_texto": true
 },
+"t-2016-695": {
+"id": "t-2016-695",
+"anio": 2016,
+"num": "695",
+"fecha": "2016-12-14",
+"tema": "REDONDEO DE CIFRAS",
+"resumen": "",
+"consulta": "“En Colombia ya o tenemos monedas de 10, 20, 5, 2 y 1 peso por lo cual la Superintendencia de Industria y Comercio reglamentó que al dar cambios debe redondear el valor a pagar de las facturas por debajo del valor para que el usuario nunca siga perdiendo. 1. Que decreto o ley de la DIAN reglamenta si se pueden redondear las cuentas y si el valor del redondeo se puede mostrar en la factura de venta o los documentos equivalentes? 2. ¿se debe mostrar el valor del redondeo en la factura? 3. En el reporte fiscal de ventas o el comprobante de informe diario que se emite en los sistemas POS debe ir discriminado el valor por redondeo en el apartado de medios de pago? 4. Si debe ir en el comprobante de informe diario... ¿cómo debe aparecer el total de redondeos? Ajuste al peso? Total redondeo?",
+"respuesta": "El CTCP no es el organismo competente para pronunciarse sobre temas de orden fiscal. Las funciones de este organismo son las señaladas en el Art. 33 de la Ley 43 de 1990, en la Ley 1314 de 2009 y en el artículo 1* del Decreto 3567 de 2011. En lo relacionado con los soportes contables se tendrá en cuenta lo establecido en el Art. 123 del Decreto 2649 de 1993, que indica lo siguiente: ARTICULO 123. SOPORTES. Tenjendo en cuenta los requisitos legales que sean aplicables según el tipo de acto de que se trate, los hechos económicos deben documentarse mediante soportes, de origen interno o externo, debidamente fechados y autorizados por quienes intervengan en ellos o los elaboren. Los soportes deben adherirse a los comprobantes de contabilidad respectivos o, dejando constancia en estos de tal circunstancia, conservarse archivados en orden cronológico y de tal manera que sea posible su verificación. Los soportes pueden conservarse en el idioma en el cual se hayan otorgado, así como ser utilizados para registrar las operaciones en los libros auxiliares o de detalle. Ahora bien, en los artículos 577, 802 y 868 del E.T., puede encontrar normas emitidas por la autoridad tributaria sobre la aproximación de valores en las declaraciones tributarias y en los recibos de pago. ALBA LUCIA ROJAS OROZCO 2016-12-05 08:04:33 PM Fotos e MEDIO: Mensajero ANE. 1 Abogada Delgada Coordinación de Relatoría REN NILOAR FRANCO FRANCO Subdirección de Gestión Normativa y Doctrina DE Dirección de Gestión Juridica 3 DIAN 1, Recicado oooezo1s04274s Dirección de Impuestos y Aduanas Nacionales DIAN Remitente” MINCOMERCIO NoLSTRA Y TUMO Carrera 7 No 6-54 Edificio Sendas Destinatano Sede NIVEL CENTRAL Depen COO RELATORIA Anexos Folios 2 Asinto: Consulta a [ 1] AN. Origen. 10 RECORENO] daa: A EAN EN Fecha de …",
+"ponente": "Wilmar Franco F",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=eec92288-be79-4081-98ce-740e26e2dd60",
+"menciones": [
+"et:577",
+"et:802",
+"et:868"
+],
+"otras": [
+"Ley 1314 de 2009",
+"Decreto 2496 de 2015",
+"Decreto 2649 de 1993",
+"Ley 43 de 1990"
+],
+"traslado": false,
+"trib": 7,
+"con_texto": true
+},
 "t-2016-804": {
 "id": "t-2016-804",
 "anio": 2016,
@@ -181,6 +528,76 @@
 "trib": 6,
 "con_texto": true
 },
+"t-2016-846": {
+"id": "t-2016-846",
+"anio": 2016,
+"num": "846",
+"fecha": "2016-12-02",
+"tema": "DOCUMENTOS PROCESO DE CONVERGENCIA",
+"resumen": "",
+"consulta": "Be estado revisando la página del Consejo Técnico de la Contaduria Pública (CTCP) y observo que en la misma no siempre se encuentran todos los documentos relacionados con los proyectos que se expusieron a discusión pública, en particular: 1) comentarios recibidos a las propuestas expuestas a discusión pública; 2) los análisis de impactos realizados por la Dirección de Impuestos y Aduanas Nacionales, por los organismos responsables del diseño y manejo de la politica económica y por les entidades estatales que ejercen funciones de inspección, vigilancia o control; 3) las bases de conclusiones de las propuestas definitivas del CTCF; o 4) la propuesta del CTCP a los ministerios Considerando que la Ley 1314 de 2009, en aras de garantizar que el proceso de convergencia hacia estándares internacionales de información financiera sea abierto, transparente y de público conocimiento, diia] PAZ EQUIDAD EGUCACIÓN Consejo Feanivo dela Contaduría Pública Organiseno adscrio al Mimslgno de Comarca, industnay Turismo. exige que estos documentos sean publicados, me dirijo a ustedes con el fin de solicitarles que la información que solicito a continuación me sea remitida por medio electrónico (vía …",
+"respuesta": "A continuación se da respuesta a sus inquietudes, en lo que corresponde a las competencias de este consejo, de acuerdo con lo establecido en el Decreto 3567 del 26 de septiembre de 2011, en concordancia con fa Ley 1314 de 2009, 1, En relación con la pregunta 1, 2, y 3, este Consejo hace las siguientes precisiones: Consejo Técnico de la Contaduria Pública Orgarssmo adsenlo aliMinistero de Comeccio, Industña y Tunsmo +» Respecto de la Propuesta para el Direccionamiento Estratégico del Consejo Técnico de la Contaduria Pública (CTCP) y el entendimiento común del proceso de convergencia de las normas de contabilidad, de información financiera y de aseguramiento de la información, con estándares internacionales , le informamos que la Superintendencia Financiera de Colombia fue la única entidad que presentó este informe; este documento que se encuentra disponible en la página web de este anexamos el documento al CD solicitado. + Es importante mencionar que el Direccionamiento Estratégico no tiene documento de bases de conclusiones ya que el mismo documento en sus modificaciones ha incluido los comentarios recibidos y la posición del CTCP sobre cada uno. Sin embargo, en el documento denominado \"Propuesta de modificación a la conformación de los grupos de entidades para aplicación de NIIF (IFRS)\" sí se presentó un documento de bases de conclusiones en la cual se incluyeron 24 comentarios realizados por los interesados. Dicho documento se encuentra disponible en la página web de este Consejo desde la fecha en que se efectuó la recomendación. Anexamos el documento al CD solicitado, » En cuanto la “Propuesta de modificación a la conformación de los grupos de entidades para aplicación de NIIF (IFRS)\" debemos señalar que ninguna de las entidades estatales que ejercen funciones de …",
+"ponente": "",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=fa85bc62-e096-4ac3-a835-2318ce98bcb9",
+"menciones": [],
+"otras": [
+"Ley 1314 de 2009",
+"Decreto 2496 de 2015",
+"Ley 43 de 1990"
+],
+"traslado": false,
+"trib": 18,
+"con_texto": true
+},
+"t-2016-759": {
+"id": "t-2016-759",
+"anio": 2016,
+"num": "759",
+"fecha": "2016-12-01",
+"tema": "OBLIGACIÓN DE LLEVAR CONTABILIDAD",
+"resumen": "",
+"consulta": "En mi calidad de representante legal de L8L FINCA RAIZ con NIT 900.370.045-2 les solicito conceptos sobre las administradoras provisionales de propiedad horizontal de los siguientes conceptos: Y” Como empresa Administradora Provisional debemos llevar o no contabilidad del conjunto residencial? Ya que en el momento no se cuenta con la personería jurídica de los conjuntos residenciales (NIT) Y” Dentro del proceso de administradoras provisional Ley 675 de 2001, la contabilidad que se debe realizar de los conjuntos residenciales es bajo Normas NIIIF o Norma Local decreto 2649? Consejo Técnico de la Contaduria Pública Organismo adscrilo al Ministerio de Comsrcio, tndusta y Turismo y” Como empresa Administradora Provisional como debemos presentar los estados financieros, si bajo Normas Internacionales de Información Financiera o Norma Local decreto 2649? vw Como se debe aplicar los impuestos como empresa administradora provisional ya que los conjuntos no tienen personería jurídica?",
+"respuesta": "A continuación damos respuesta a su consulta en los siguientes términos 1. El artículo 51 de la Ley 675 de 2001, establece entre las funciones del administrador, en el numeral 5: “Llevar bajo su dependencia y responsabilidad, la contabilidad del edificio o conjunto.” Por consiguiente, el conjunto debe llevar contabilidad desde su creación. El no tener personería juridica no es una razón para no hacerlo, puesto que es un asunto de trámite y se dan los supuestos para la existencia de la copropiedad. Además de lo anterior, la Ley 1314 de 2009, por la cual se regulan fos principios y normas de contabilidad e información financiera y de aseguramiento de información aceptados en Colombia, señala los obligados a llevar contabilidad así: “Artículo 2*. Ámbito de aplicación. La presente ley aplica a todas las personas naturales y jurídicas que, de acuerdo con la normatividad vigente, estén obligadas a llevar contabilidad, así como a los contadores públicos, funcionarios y demás personas encargadas de la preparación de estados financieros y otra información financiera, de su promulgación y aseguramiento, (...) En desarrollo de programas de formalización empresarial o por razones de política de desarrollo empresarial, el Gobierno establecerá normas de contabilidad y de información financiera para las microempresas, sean personas jurídicas o naturales, que cumplan los requisitos establecidos en los numerales del artículo 499 del Estatuto Tributario, Parágrafo. Deberán sujetarse a esta ley y a las normas que se expidan con base en ella, quienes sin estar obligados a observarla pretendan hacer valer su información como prueba.” (Negrilla fuera de texto) De acuerdo con lo anterior, la contabilidad debe llevarse con los requerimientos de la Ley 1314, lo cual implica el cumplimiento de …",
+"ponente": "Daniel Sarmiento Pavas",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=57f207a3-7030-490b-9af8-be32a6b77960",
+"menciones": [
+"et:499"
+],
+"otras": [
+"Ley 1314 de 2009",
+"Decreto 2496 de 2015",
+"Ley 43 de 1990",
+"Ley 675 de 2001 (propiedad horizontal)"
+],
+"traslado": false,
+"trib": 3,
+"con_texto": true
+},
+"t-2016-803": {
+"id": "t-2016-803",
+"anio": 2016,
+"num": "803",
+"fecha": "2016-11-30",
+"tema": "CLASIFICACIÓN SEGÚN DECRETOS REGLAMENTARIOS LEY 1314 DE 2009",
+"resumen": "",
+"consulta": "“El Decreto 3019 especifica que la micorempresas (sic) que cumplan con los siguiente requisitos aplicaran el decreto 2706 que es para el grupo 3: (a) contar con una planta de personal no superior a diez (10) trabajadores; (b) poseer activos totales, excluida la vivienda, por valor inferior a quinientos (500) Salarios Mínimos Mensuales Legales Vigentes (SMML V) (e) Tener ingresos brutos anuales inferiores a 6.000 SMMLV. Sin embargo en varios documentos de internet encuentro que estas pertecen (sic) al grupo 2....”.",
+"respuesta": "El numeral 1.2 del Capítulo 1 del Anexo 3 del Decreto 2420 de 2015 establece: \"1.2 Aplicarán esta NIF las microempresas que cumplan la totalidad de los siguientes requisitos: (a) contar con una planta de personal no superior a diez (10) trabajadores; (b) poseer activos totales, excluida la vivienda, por valor inferior a quinientos (500) Salarios Mínimos Mensuales Legales Vigentes (SMMLV) (c) Tener ingresos brutos anuales inferiores a 6.000 SMMLV. * Adicionalmente, el numeral 1.3 del Capítulo 1 del Anexo 3 del Decreto 2420 de 2015 dice: “1.3 También deben aplicar el presente marco técnico normativo las personas naturales y. entidades formalizadas o en proceso de formalización que cumplan con la totalidad de los requisitos establecidos en el artículo 499 del Estatuto Tributario y las normas que lo modifiquen o adicionen,” Con base en los párrafos trascritos, para conocer si una entidad pertenece al Grupo 3 se debe evaluar si cumple con todos los requisitos señalados en el numeral 1.2 del Capítulo 1 del Anexo 3 del Decreto 2420 de 2015, en términos de empleados, activos e ingresos. Si no los cumple, tendrá que cumplir con los requisitos del numeral 1.3 del citado decreto, Si y solo si, la entidad no cumple las condiciones de los numerales 1.2 6 1.3 del Capitulo 1 del Anexo 3 del Decreto 2420 de 2015, debe revisar las condiciones del Grupo 2. Sin embargo, debe recordarse que la entidad que pertenezca al Grupo 3 puede voluntariamente acogerse al marco técnico normativo del Grupo 2, si así lo desea. SARMIENTO PAVAS Conselgro del Cbnsejo Técnico de la Contaduria Pública RESPUESTA COMUNICACIÓN ENVIADA POR CORREO ELECTRÓNICO INFOGMINCIT.GOV.CO Bogotá D.C., 30 de Noviembre del 2016 1-INFO-16-015403 Para: lina_clemenciai5G hotmail.com 2-INFO-16-011643 Adjunto la respuesta del …",
+"ponente": "Daniel Sarmiento P",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=be9c0e2e-e80a-46ed-b0fb-b2c9c89021bc",
+"menciones": [
+"et:499"
+],
+"otras": [
+"Ley 1314 de 2009",
+"Decreto 2420 de 2015 (DUR normas contables)",
+"Decreto 2496 de 2015",
+"Ley 43 de 1990",
+"Marco técnico microempresas (Grupo 3)"
+],
+"traslado": false,
+"trib": 1,
+"con_texto": true
+},
 "t-2016-774": {
 "id": "t-2016-774",
 "anio": 2016,
@@ -202,6 +619,147 @@
 ],
 "traslado": false,
 "trib": 4,
+"con_texto": true
+},
+"t-2016-657": {
+"id": "t-2016-657",
+"anio": 2016,
+"num": "657",
+"fecha": "2016-11-10",
+"tema": "QUÉ REGISTROS CONTABLES SE DEBEN HACER PARA CANCELAR UN DEPÓSITO DE GARANTÍA Y CUENTA POR COBRAR EN MONEDA EXTRANJERA",
+"resumen": "",
+"consulta": "Con el debido respeto la empresa METALES Y CONCEPTOS S.A NIT 900.159.003-0 se dirige a ustedes con el ánimo y propósito de elevar la siguiente consulta en aras de conocer su apreciable criterio y valiosa orientación teniendo en cuenta la siguiente posición: Consejo Tecnico dela Contaduria Pública O con En los años 2008 y 2009 la empresa realizo exportaciones al país vecino de Venezuela; como es ya de conocimiento público este país en los últimos años viene pasando por un momento político que afecta nuestra economía y nuestras relaciones comerciales, por lo anterior desde el año 2009 la empresa METALES Y CONCEPTOS S.A se acoge a la figura del depósito en garantía que el Banco de la República crea para manejar las divisas recibidas de nuestros clientes mientras CADIVI liberaba los recursos que ya el cliente había entregado para que nos fueran consignadas como pago de las exportaciones realizadas. De tal manera que en nuestra contabilidad se presente una cuenta por pagar al exterior (Deposito en garantia) y una cuenta por cobrar al exterior (Registrada como endeudamiento externo ante el Banco de la República), a la fecha estas cuentas se han ajustado a la TRM del cierre de cada mes y …",
+"respuesta": "En orden a los planteamientos e inquietudes del consultante, nos permitimos señalar: En primer lugar debemos anotar que la respuesta emitida por este Consejo sobre su consulta solo genera efectos contables, y no tiene el efecto de modificar disposiciones de carácter fiscal o cambiario emitidas por otras autoridades. En materia fiscal o de cambios, la entidad deberá aplicar lo establecido en las normas legales que hayan sido emitidas por estas autoridades. Por otra parte, le indicamos que la base de principios utilizada para resolver su consulta son las normas técnicas aplicables para las entidades del Grupo 1. La NIC1.22 indica que una entidad no puede compensar activos con pasivos o ingresos con gastos a menos que asi lo requiera o permita otra norma. Por tal razón, una entidad debe informar por separado sobre sus activos y pasivos e ingresos y gastos. La compensación en el estado (o estados) del resultado del periodo y otro resultado integral o de situación financiera, excepto cuando la compensación refleja la sustancia de la transacción u otro suceso, limita la capacidad de los usuarios para comprender las transacciones y otros sucesos y condiciones que se hayan producido, así como para evaluar los flujos futuros de efectivo de la entidad, La NIIF 9 en su capítulo 3 (apartados 3.2. y 3.3.), también contiene las directrices que deben ser aplicadas para determinar si procede la baja en cuenta de los activos o pasivos financieros. Ahora bien, para determinar el adecuado tratamiento contable de esta transacción se tendrá en cuenta que un depósito de dinero en garantía cumple la función de proteger el pago de la obligación debida al depositario y constituye una modalidad de garantía pues se trata de un mecanismo que asegura el pago o cumplimiento de una obligación …",
+"ponente": ", Wilmar Franco F h",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=d54f29fc-ffea-42f5-aac1-b9e92d963263",
+"menciones": [
+"et:145"
+],
+"otras": [
+"Decreto 2496 de 2015",
+"Ley 43 de 1990",
+"Código de Comercio",
+"NIIF 9"
+],
+"traslado": false,
+"trib": 24,
+"con_texto": true
+},
+"t-2016-669": {
+"id": "t-2016-669",
+"anio": 2016,
+"num": "669",
+"fecha": "2016-10-27",
+"tema": "REGISTROS PARALELOS BAJO DR 2649 Y BAJO NIIF",
+"resumen": "",
+"consulta": "Soy asistente contable y una de las dudas que nos han surgido a mis compañeras y a mí es la siguiente: En la compañía donde trabajamos (grupo 2) no estamos al día en la digitación de la contabilidad NIF Y PCGA en paralelo, la contadora ha realizado los ajustes para el año 2015, y estamos realizando los ajustes mensuales durante el año 2016. Consejo Técnico dela Contaduria Pública Organismo ade el Miristeio de Comercio, Industria y Turismo ¿Es necesario que se realicen diariamente los registros con la reclasificación de NIF y los ajustes correspondientes, o se pueden dejar para ajustar una vez al mes o una vez al año?",
+"respuesta": "En orden a los planteamientos e inquietudes del consultante, nos permitimos señalar: Según lo establecido en el numeral 3 del Art. 2.1.1 del Decreto 2420 de 2015, este consejo ha concluido que el Art. 56 del Decreto 2649 de 1993 aún se encuentra vigente. En consecuencia, los asientos en los libros deben efectuarse a más tardar en el mes siguiente a aquel en el cuál las operaciones se hubieren realizado. ARTÍCULO 56. ASIENTOS, Con fundamento en comprobantes debidamente soportados, los hechos económicos se deben registrar en libros, en idioma castellano, por el sistema de partida doble. Pueden registrarse varias operaciones homogéneas en forma global, siempre que su resumen no supere las operaciones de un mes. Las operaciones deben registrarse cronológicamente. Sin perjuicio de lo dispuesto en normas especiales, los asientos respectivos deben hacerse en los libros a más tardar en el mes siguiente a aquél en el cual las operaciones se hubieren realizado. Dentro del término previsto en el inciso anterior, se deben resumir los movimientos débito y crédito de cada cuenta y establecer su saldo. Cualquier error u omisión se debe salvar con un nuevo asiento en la fecha en que se advirtiere. (Negrilla por fuera del texto original). Lo anterior es consistente con lo establecido en el Art. 50 del Código de Comercio que indica que la contabilidad solo podrá llevarse en idioma castellano, por el sistema de partida doble, en libros registrados, de manera que suministre una historia clara, completa y fidedigna de los negocios del comerciante, con sujeción a las reglamentaciones que expida el Gobierno. Por lo anterior, una entidad del Grupo 2, que está obligada a aplicar los nuevos marcos normativos a partir del 1 de enero de 2016, deberá efectuar a más tardar dentro del mes siguiente …",
+"ponente": "Wilmar Franco F,",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=1d2a6925-d5d1-42d6-8328-dab73d88aad1",
+"menciones": [
+"et:654"
+],
+"otras": [
+"Decreto 2420 de 2015 (DUR normas contables)",
+"Decreto 2496 de 2015",
+"Decreto 2649 de 1993",
+"Ley 43 de 1990",
+"Código de Comercio"
+],
+"traslado": false,
+"trib": 3,
+"con_texto": true
+},
+"t-2016-756": {
+"id": "t-2016-756",
+"anio": 2016,
+"num": "756",
+"fecha": "2016-10-26",
+"tema": "FUNCIÓN DEL REVISOR FISCAL - COPROPIEDAD",
+"resumen": "",
+"consulta": "Solicito a esta dependencia y teniendo presente el Artículo 207 del CÓDIGO DE COMERICAL (SIC) y la Orientación Profesional No. 07 emitida por el Consejo Técnico de Contaduria Pública, conceptualizar sobre: 1. Cuáles son las funciones de un REVISOR FISCAL en una PROPIEDAD HORIZONTAL y su fundamento jurídico. 2. Determinar si dentro de estas funciones se da una revisión o auditoria y su correspondiente diferenciación y su fundamento jurídico. PAZ EQUIDAD EDUCACIÓN Consejo Técnico de la Contadurta Pública Organismo adscrto al Ministerio de Comerc, Industria y Turismo. 3. Cuáles son las responsabilidades de La REVISORIA FISCAL en una PROPIEDAD HORIZONTAL y su fundamento jurídico. 4. Para el tema concreto y teniendo presente que la DECLRACIÓN DE RENTA, (sic) es firmada por el REPRESENTANTE LEGAL Y REVISORIA FISCAL, y que la ley 675 en su artículo 51, establece que la responsabilidad de la CONTABILIDAD esta en cabeza del ADMINISTRADOR, cual es la responsabilidad que genera dicha firma, para el caso especifico del REVISOR FISCAL y ADMINISTRADOR. 5. Sobre el tema anterior, cual es la responsabilidad que genera dicha fima, para el caso específico del REVISOR FISCAL respecto a …",
+"respuesta": "En primer lugar debemos anotar que para facilitar la comprensión y aplicación de los nuevos marcos técnicos normativos, el CTCP emitió el pasado 20 de octubre de 2015, la Orientación Técnica No. 15 “Copropiedades de uso residencial o mixto”, la cual está disponible en la página http://www.ctep.gov.co/ , enlace publicaciones - orientaciones técnicas. (Enlace consultado el 25 de octubre de 2016). En esta orientación se da respuesta a varias de las inquietudes incorporadas en su consulta. 1, Elarticulo 57 de la Ley 675 de 2001, acerca de las funciones del revisor fiscal, establece: “Del Revisor Fiscal del edificio o conjunto ARTÍCULO 57. Funciones. Al Revisor Fiscal como encargado del control de las distintas operaciones de la persona jurídica, le corresponde ejercer las funciones previstas en la Ley 43 de 1990 o en las disposiciones que la modifiquen, adicionen o complementen, así como las previstas en la presente ley.\" Dado que la Ley 43 de 1990 no establece funciones específicas para el Revisor Fiscal, habría que recurrir de manera supletoria al artículo 207 del Código de Comercio (C. Cio.), el cual dispone: “ARTÍCULO 207. <FUNCIONES DEL REVISOR FISCAL>. Son funciones de! revisor fiscal: 1) Cerciorarse de que las operaciones que se celebren o cumplan por cuenta de la sociedad se ajustan a las prescripciones de los estatutos, a las decisiones de la asamblea general y de la junta directiva; 2) Dar oportuna cuenta, por escrito, a la asamblea o junta de socios, a la junta directiva o al gerente, según los casos, de las irregularidades que ocurran en el funcionamiento de la sociedad y en el desarrollo de sus negocios; 3) Colaborar con las entidades gubernamentales que ejerzan la inspección y vigilancia de las compañías, y rendirtes los informes a que haya lugar o le sean …",
+"ponente": "Luis Henry Moya Moreno",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=7d942912-ff6f-4c05-b907-990b520f905f",
+"menciones": [
+"et:581"
+],
+"otras": [
+"Decreto 2496 de 2015",
+"Ley 43 de 1990",
+"Código de Comercio",
+"Ley 222 de 1995",
+"Ley 675 de 2001 (propiedad horizontal)"
+],
+"traslado": false,
+"trib": 13,
+"con_texto": true
+},
+"t-2016-681": {
+"id": "t-2016-681",
+"anio": 2016,
+"num": "681",
+"fecha": "2016-10-24",
+"tema": "ESTADOS FINANCIEROS PARA REGISTRO ÚNICO DE PROPONENTES, CONTABILIDAD PARA PERSONAS NATURALES",
+"resumen": "",
+"consulta": "1. ¿Una persona natural perteneciente al régimen simplificado que se encuentra matriculada en el registro mercantil, debe o está obligado a presentar información financiera o estaos financieros bajo NIF con corte al 31 de diciembre de 2015, con destino a una cámara para solicitar el registro único de proponentes? 2. ¿A qué grupo pertenece y qué tipo de contabilidad las personas pertenecientes al régimen simplificado según la convergencia de normas internacionales NIF adoptadas por Colombia? 3. ¿Cuál es la clasificación de los grupos según la norma y qué tipo de contabilidad deben llevar cada uno, para la implementación de las normas internacionales de información financiera en Colombia?",
+"respuesta": "En orden a los planteamientos e inquietudes del consultante, nos permitimos señalar: 1. ¿Una persona natural perteneciente al régimen simplificado que se encuentra matriculada en el registro mercantil, debe o está obligado a presentar información financiera o estados financieros bajo NIIF con corte al 31 de diciembre de 2015, con destino a una cámara para solicitar el registro único de proponentes? La respuesta a esta pregunta se hará en dos partes así: a) Información financiera a entregar para el registro de proponentes: para efectos del registro de proponentes ante las cámaras de comercio, el CTCP concluyó que los estados financieros a los que hace referencia el Decreto 1082 del 26/05/2015, son los estados financieros preparados de acuerdo con los principios de contabilidad generalmente aceptados en Colombia, que fueron recopilados en el Decreto 2420 de 2015. Para mayor b) Obligación de llevar contabilidad para personas del régimen simplificado: las personas naturales que ejerzan actividades de comercio y cumplan los requisitos del artículo 499 del E.T., deberán llevar contabilidad. c) EL CTCP se ha pronunciado sobre este tema en varias consultas (Ver: 2015-223, 2015-799, 2016-344), las El artículo 10% del Código de Comercio, señala que son comerciantes las personas que profesionalmente se ocupan en alguna de las actividades que la ley considera mercantiles y que la calidad de comerciante se adquiere aunque la actividad mercantil se ejerza por medio de apoderado, intermediano o interpuesta persona. Así mismo, el numeral 3\" del artículo 19 del Código de Comercio, actualmente vigente, señala que es obligación de todo comerciante, entre otros aspectos, no solo matricularse en el registro mercantil, sino llevar contabilidad regular de sus negocios conforme a las …",
+"ponente": "Wilmar Franco F",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=d07d7b5c-86b8-48a8-8423-9bf2f2c997a9",
+"menciones": [
+"et:499"
+],
+"otras": [
+"Ley 1314 de 2009",
+"Decreto 2420 de 2015 (DUR normas contables)",
+"Decreto 2496 de 2015",
+"Ley 43 de 1990",
+"Código de Comercio",
+"Marco técnico microempresas (Grupo 3)"
+],
+"traslado": false,
+"trib": 1,
+"con_texto": true
+},
+"t-2016-713": {
+"id": "t-2016-713",
+"anio": 2016,
+"num": "713",
+"fecha": "2016-10-24",
+"tema": "CÓMO SE REGISTRAN LAS DONACIONES RECIBIDAS EN UNA FUNDACIÓN",
+"resumen": "",
+"consulta": "¿Qué contabilidad tributaria o financiera debe llevar una fundación protectora de animales, cuando ha recibido la mayor parte de las donaciones en especie por parte de personas naturales para el cumplimiento del objeto social?",
+"respuesta": "En orden a los planteamientos e inquietudes del consultante, nos permitimos señalar: El CTCP es el organismo encargado de dar orientación sobre las normas de contabilidad, información financiera y aseguramiento de la información, y no tiene competencia para pronunciarse sobre asuntos tributarios. Las dudas sobre el tema tributario deberán ser dirigidas a la Dirección de Impuestos y Aduanas Nacionales DIAN. En lo relacionado con las normas de información financiera que deben ser aplicadas por una entidad sin ánimo de lucro, debe aplicar los requerimientos contenidos en el Decreto 2420 de 2015 y su modificatorio 2496 del mismo año. Ahora bien, el CTCP emitió en el año 2015 la orientación No. 14, en donde podrá encontrar elementos de juicio para construir la política contable en estas entidades. En la página 48 de esta orientación, literal c) se trata el tema de las donaciones. Jefe de Coordinación de Relatoria 2-2016. 10 h Mincry Subdirección de Gestión de Normativa y Doctrina boto 10 20 19. NE EEN -2i7es Dirección de Gestión Jurídica DEAL TN ASA] DIAN 1 Freno 12 Asunto: Consulta 1-2016-017629 Destino Externo Origen: 10 > Radicado 19 de 09 de 2018 Entidad de Origen Consejo Técnico de la Contaduria Pública ¡ N? de Radicación CTCP 2016-713 -CONSULTA Tema Cómo se registran las donaciones recibidas en una fundación Respetada doctora: Me permito adjuntar la respuesta a la consulta formulada por el señor CESAR JAIMES MARTINEZ, de la FUNDACION HUELLITAS DEL LLANO, trasladada por ustedes con número de radicado 00082016025585 del 15/09/2016 No. Radicado 000E2016906004 Cordialmente, a DIAN Fecha 20 Molt + a Remitente Hu OMELUO OSMA TOA Destnatam llos SEN . Lonilmar Htuco",
+"ponente": "Wilmar Franco F,",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=80add7ea-22bb-4cd6-98ae-e04d6469a414",
+"menciones": [],
+"otras": [
+"Decreto 2420 de 2015 (DUR normas contables)",
+"Decreto 2496 de 2015",
+"Ley 43 de 1990"
+],
+"traslado": false,
+"trib": 7,
+"con_texto": true
+},
+"t-2016-716": {
+"id": "t-2016-716",
+"anio": 2016,
+"num": "716",
+"fecha": "2016-10-21",
+"tema": "COPIA CONCEPTO",
+"resumen": "",
+"consulta": "“Respetedos Señores, Después de realizar consulta ante la Junta Central de Contadores, donde estos me enviaron ante ustedes a fin de buscar el concepto número 201 del 04 de octubre de 2003, hoy me veo en la necesidad de acudir a ustedes a fin de solicitar copía vía por este medio del enunciado concepto, puesto que lo busque dentro de su archivo y no lo encontré, lo anterior obedece a una Respuesta emitida por la Junta Central de Contadores, (y",
+"respuesta": "Con base en la información suministrada por el peticionario, le informamos que no contamos con el concepto 021 del 04 de octubre de 2005, debido a que el Plan Nacional de Desarrollo de 2007 modificó la adscripción del CTCP del Ministerio de Educación al Ministerio de Comercio, Industria y Turismo, por tal razón, no contamos con algunos de los archivos del anterior Consejo incluyendo el concepto solicitado. Sin embargo, para efectos de conocimiento del contenido de dicha consulta, adiuntamos el siguiente enlace en el cual el consultante podrá acceder a esta información: htto://www.cijuf ora.co/normatividad/concepto/2005/concepto-201.html, sobre el cual, el actual Consejo Técnico de la Contaduría Pública no certifica la integridad del mismo. Sin embargo, en opinión de este Consejo, todas las consultas concernientes a funciones de contadores en el sector público deben ser direccionadas al Departamento Administrativo de la Función Pública, quien es el organismo competente para pronunciarse sobre este particular. A continuación relacionamos algunas consultas, trasladadas a este Organismo, para la resolución de este tipo de consultas: 2016-044 y 2016-053. Dichas consultas puede consultalas en el siguiente enlace: htto://wvww.ctep.gov.co/conceptos.php?concept id=2016, Adjuntamos respuesta emitida por el Departamento Administrativo de la Función Pública sobre este particular. nm 1-2016-009488 _ANE:S FOL:4 NUEVO PAS cceoicia ronmeriva * 162046105921 Al contestar por favor cite estos datos: Radicado No.: 20162040105941 Fecha: 17/05/2016 12:00:05 p.m. REF. Respuesta a su solicitud con radicado número 20162060132942 del 6 de mayo de 2016 En atención a su solicitud radicada en nuestra entidad, en la que solicita copia de las respuestas emitidas a los trastados por no competencia …",
+"ponente": "Luís Henry Moya Moreno",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=5dfb2f4f-989d-428c-8b8b-f99065951888",
+"menciones": [],
+"otras": [
+"Decreto 2496 de 2015",
+"Ley 43 de 1990"
+],
+"traslado": false,
+"trib": 6,
 "con_texto": true
 },
 "t-2016-668": {
@@ -273,6 +831,73 @@
 "trib": 13,
 "con_texto": true
 },
+"t-2016-577": {
+"id": "t-2016-577",
+"anio": 2016,
+"num": "577",
+"fecha": "2016-09-21",
+"tema": "INGRESOS-SUBVENCIONES",
+"resumen": "",
+"consulta": "“Mediante el presente escrito y con base en el artículo 23 de la Constitución Política presento a ustedes Derecho de Petición teniendo en cuenta los siguientes HECHOS: Tengo un cliente con las siguientes caracteristicas: Para evitar caer en errores contables, fiscales y aduaneros solicito su colaboración en la siguiente orientación o concepto profesional de una entidad de reconocido criterio técnico profesional. 1. Es una entidad cooperativa sin ánimo de lucro 2. Esta cooperativa gestiona proyectos con recursos del exterior en específico son del Gobierno de Canadá, pero girados a través de una entidad cooperativa de este país. 3. Es una empresa pequeña con no más de 13 empleados 4. Estos ingresos recibidos son para ser utilizados en proyectos en el sector agropecuario en apoyo a los campesinos colombianos, estos recursos van a ser consignados en una fiducia la cual va ser (sic) la garantía también para los créditos que le otorgaran a los profesionales del campo que tengan ya una estructura mínima para recibir los créditos o apoyos para su desarrollo empresarial. 5. La empresa Canadiense se constituyó como sucursal Extranjera en Colombia entidad sin ánimo de lucro, pero a la fecha …",
+"respuesta": "En primer término, debemos aclarar que habiéndose emitido los decretos que ponen en vigencia los estándares de información financiera en Colombia, el tratamiento contable debe efectuarse teniendo en cuenta el marco técnico normativo que le corresponda a la entidad. Como no se indica en la consulta el grupo al que pertenece el consultante, este concepto se elabora teniendo como referente el marco técnico normativo del anexo 2 del Decreto 2420 de 2015, es decir, la NIIF para PYMES. Sobre su pregunta nos permitimos informarle que la sección 24 del anexo 2 del Decreto 2420 de 2015, contiene las directrices para la contabilización de subvenciones del Gobierno, y particularmente lo indicado en los párrafos 24,4 a 24.5: 24.4 Una entidad reconocerá las subvenciones del gobierno como sigue: (a) Una subvención que no impone condiciones de rendimiento futuras específicas sobre los receptores se reconocerá coro ingreso cuando los importes obtenidos por la subvención sean exigibles. (6) Una subvención que impone condiciones de rendimiento futuras específicas sobre los receptores se reconocerá como ingreso solo cuando se cumplan las condiciones de rendimiento, (c) Las subvenciones recibidas antes de que se satisfagan los criterios de reconocimiento de ingresos de actividades ordinarias se reconocerán como pasivo. 24.5 Una entidad medirá las subvenciones al valor razonable del activo recibido o por recibir. Ahora bien, si la cooperativa realiza únicamente una labor de intermediación, tendrá en cuenta lo establecido en la sección 23, particularmente lo señalado en el párrafo 23,4 que indica lo siguiente: “23.4. Una entidad incluirá en los ingresos de actividades ordinarias solamente las entradas brutas de beneficios económicos recibidos y por recibir por parte de la entidad, por su …",
+"ponente": "Wilmar Franco F",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=de98c16e-8b4e-4293-a550-e614091287be",
+"menciones": [],
+"otras": [
+"Decreto 2420 de 2015 (DUR normas contables)",
+"Decreto 2496 de 2015",
+"Ley 43 de 1990",
+"Marco técnico NIIF para las Pymes (Grupo 2)"
+],
+"traslado": false,
+"trib": 9,
+"con_texto": true
+},
+"t-2016-645": {
+"id": "t-2016-645",
+"anio": 2016,
+"num": "645",
+"fecha": "2016-09-14",
+"tema": "CLASIFICACIÓN DE GRUPO",
+"resumen": "",
+"consulta": "“Las Entidades sin Ánimo de Lucro - ESAL son personas jurídicas obligadas a llevar contabilidad y por tanto deben cumplir con la aplicación de las NIF, debiendo para ello clasificare en uno de los tres marcos normativos definidos por el Consejo Tecnico de la Contaduría Publica. (sic) Somos una ESAL que al cierre del año 2012 termino (sic) con activos por 2.200 SMMLV, en el año 2013 tuvo activos por 800SMMLV y en el año 2014 finalizo (sic) con un total de 290 SMMLV, en este caso y teniendo en cuenta que el Decreto 3022 de 2013 definió que: “el cálculo para determinar los activos totales que permitan establecer la pertenencia al Grupo 2, se hará con base al año inmediatamente anterior al periodo en el cual se determine la obligación de aplicar el Marco Tecnico Normativo”; solicito su colaboración en informamos si la compañía debe clasificarse en el Grupo 2 de las NUF, dado que al cierre de 2013 cumplio (sic) con los requisitos establecidos para pertenecer al mismo,”",
+"respuesta": "A continuación damos respuesta a su consulta en los siguientes términos: g PAZ EQUIDAD EDUCACIÓN Consejo Téenico dela Contaduría Pública Osganismo adscrito el Ministerio de Comarca, Industria y Turismo De acuerdo con lo establecido en el Decreto 2420 de 2015 pertenecen al Grupo 2: Y” Las entidades que cuenten con una planta de personal entre 11 y hasta 200 trabajadores o con activos totales superiores a 500 y hasta 30.000 salarios mínimos mensuales legales vigentes (SMMLV), lo que equivale en pesos tomando como base el salario mínimo mensual vigente en 2013 a $294,500.000 y hasta $17.685.000.000, y que no sean emisores de valores ni entidades de interés público. y” Los portafolios de terceros, los negocios fiduciarios y cualquier otro vehículo de propósito especial administrados por entidades vigiladas por la Superintendencia Financiera de Colombia, que no pertenezcan o no establezcan aplicar el Entidades con activos superiores a 30.000 SMMLV o con más de 200 empleados que no pertenezcan al Grupo 1 y Microempresas con activos de menos de 500 SMMLV, excluida la vivienda y no superior a 10 trabajadores y cuyos ingresos brutos anuales sean iguales o superiores a 6.000 SMMLV. De otra parte, pertenecen al Grupo 3 las entidades que cumplan todas las condiciones señaladas en el decreto 2420 de 2015, asi: Y Microempresas con activos de menos de 500 SMMLV, excluida la vivienda y no superior a 10 trabajadores y cuyos ingresos brutos anuales sean inferiores a 6.000 SMMLV. y” Las personas naturales y entidades formalizadas o en proceso de formalización que cumplan con la totalidad de los requisitos del articulo 499 del Estatuto Tributario. Si se tiene en cuenta lo anterior, la entidad de la consulta pertenecería al Grupo 2, considerando su nivel de activos, y sin tener en cuenta …",
+"ponente": "Daniel Sarmiento Pavas",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=77a21a2b-0237-4cb8-b66d-dc33daae96ef",
+"menciones": [
+"et:499"
+],
+"otras": [
+"Decreto 2420 de 2015 (DUR normas contables)",
+"Decreto 2496 de 2015",
+"Ley 43 de 1990"
+],
+"traslado": false,
+"trib": 1,
+"con_texto": true
+},
+"t-2016-537": {
+"id": "t-2016-537",
+"anio": 2016,
+"num": "537",
+"fecha": "2016-09-14",
+"tema": "PASIVOS Y DEDUCCIONES",
+"resumen": "",
+"consulta": "NELSON EDUARDO BOLAÑO SANCHEZ, identificado como aparece al pie de mi firma, en ejercicio del derecho fundamental de petición consagrado en el artículo 23. de la Constitución Nacional, en el Articulo 13 y siguientes de la Ley 1437 de 2011 del Código Contencioso Administrativo, comedidamente solicito que se acare y complemente el Concepto emitido en respuesta a la consulte con numero de radicación 2016-448 del 26 de mayo de 2016. En primer lugar, agradezco su valiosa colaboración al responder oportunamente la citada consulta. Sn embargo, respetuosamente solicito que se aclaren las respuestas a los interrogantes 1 y 2 relacionados con la causación de la 4% cuota del Seguro de depósito FOGAFIN, en el sentido de indicar expresamente que además de reconocer el gasto en el año 2010, también se entiende causado el pasivo como cierto, en el año 2010. En segundo lugar, solicito que se complemente el concepto dando respuesta al último interrogante planteado, la cual no se hizo referencia y que me permito transcribir nuevamente: “Las anteriores inquietudes se trasladan al CTCP como organismo competente teniendo en cuenta que las normas fiscales sobre realización y reconocimiento d ingresos, …",
+"respuesta": "Precisamos que las funciones del Consejo Técnico de la Contaduría Pública fueron establecidas en la Ley 1314 de 2009 y reglamentadas en el decreto 3567 de septiembre de 2011. Dentro de las once (11) funciones mencionadas en el artículo 1* del decreto en mención, se observa que no es función del Consejo Técnico de la Contaduría Pública pronunciarse sobre remisiones y omisiones, ya que estas versan sobre temas fiscales. Ahora bien, la respuesta a su inquietud se encuentra resuelta en el numeral 3 del concepto No 2016-448 emitido el 28 de junio de 2016 por este consejo. En el cual se indica: “Si la entidad recibió los bienes o le prestaron los servicios durante el año 2010 los gastos se reconoce en el resultado del año 2010. Ahora bien, de acuerdo con lo establecido en el artículo 52 del Decreto 2649 de 1993 las “Provisiones y contingencias. Se deben contabilizar provisiones para cubrir pasivos estimados, contingencias de pérdidas probables, así como para disminuir el valor, reexpresado si fuere el caso, de los activos, cuando sea necesario de acuerdo con las normas técnicas. Las provisiones deben ser justificadas, cuantificables y confiables (subrayado fuera de texto). Es decir, que dado que la entidad ya conoce el valor exacto, y no se considera una estimación, se reconocerá como pasivo real.”",
+"ponente": "Luis Henry Moya Moreno",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=7202197e-7890-4d08-9a0c-851dfca96eb1",
+"menciones": [],
+"otras": [
+"Ley 1314 de 2009",
+"Decreto 2496 de 2015",
+"Decreto 2649 de 1993",
+"Ley 43 de 1990"
+],
+"traslado": false,
+"trib": 6,
+"con_texto": true
+},
 "t-2016-648": {
 "id": "t-2016-648",
 "anio": 2016,
@@ -298,6 +923,27 @@
 "trib": 7,
 "con_texto": true
 },
+"t-2016-365": {
+"id": "t-2016-365",
+"anio": 2016,
+"num": "365",
+"fecha": "2016-09-06",
+"tema": "CONTRATOS DE INTERMEDIACIÓN AEREA",
+"resumen": "",
+"consulta": "“Cuál es la manera más adecuada de hacer los registros contables e impuestos de las facturas recibidas por la agencia de viajes como intermediario de las aerolíneas y los hoteles cuando recibimos el servicio para nuestros colaboradores. Hay opción de tener sanciones por hacerlo directamente a nombre de la aerolínea y del hotel no a nombre de la Agencia.”",
+"respuesta": "En primer término, debemos aclarar que habiéndose emitido los decretos que ponen en vigencia los estándares de información financiera en Colombia, el tratamiento contable debe efectuarse teniendo en cuenta el marco técnico normativo que le corresponda a la entidad, Como no se indica en la consulta el grupo al que pertenece el consultante, este concepto se elabora teniendo como referente el Marco Técnico Normativo correspondiente al Grupo 2, contenido en el Decreto Único 2420 de 2015 y sus modificaciones, es decir, la NIIF para PYMES. Para la contabilización de los ingresos la entidad aplicará lo establecido en el párrafo 23.4 de la NIIF para pymes, el cual establece: “23.4. Una entidad incluirá en los ingresos de actividades ordinarias solamente las entradas brutas de beneficios económicos recibidos y por recibir por parte de la entidad, por su cuenta propia. Una entidad excluirá de los ingresos de actividades ordinarias todos los importes recibidos por cuenta de terceras partes tales como impuestos sobre las ventas, impuestos sobre productos o servicios o impuestos sobre el valor añadido. En una relación de agencia, una entidad incluirá en los ingresos de actividades ordinarias solo el importe de su comisión. Los importes recibidos por cuenta del principal no son ingresos de actividades ordinarias de la entidad.” De otra parte en la NIIF 15, aplicable a entidades del grupo N* 1, establece \"B36 Una entidad es un agente si la obligación de desempeño de la entidad consiste en organizar el suministro de bienes o servicios para otra entidad. Cuando una entidad que es un agente satisface una obligación de desempeño, la entidad reconoce ingresos de actividades ordinarias por el importe de cualquier pago o comisión a la que espere tener derecho a cambio de organizar para la …",
+"ponente": "Luís Henry Moya Moreno",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=14ab11bc-bbe4-4045-b1d4-2be8131ac498",
+"menciones": [],
+"otras": [
+"Decreto 2496 de 2015",
+"Ley 43 de 1990",
+"NIIF 15"
+],
+"traslado": false,
+"trib": 13,
+"con_texto": true
+},
 "t-2016-639": {
 "id": "t-2016-639",
 "anio": 2016,
@@ -318,6 +964,77 @@
 ],
 "traslado": false,
 "trib": 26,
+"con_texto": true
+},
+"t-2016-619": {
+"id": "t-2016-619",
+"anio": 2016,
+"num": "619",
+"fecha": "2016-08-17",
+"tema": "MANEJO DE CARGOS DIFERIDOS Y DE ANTICIPOS ENTREGADOS BAJO NIIF",
+"resumen": "",
+"consulta": "Existe una confusión que radica en el manejo de los Diferidos bajo NIF Pymes; las diferencias para esta partida radican en los cargos diferidos que corresponden a los gastos en que se incurre en la constitución de empresas, también conocidos como “de montaje” o “preoperativos” y que según lo dispuesto en el Decreto 2649 se amortizaban (llevaban gradualmente al gasto), a fin de no afectar negativamente los resultados en un solo periodo, de modo que su efecto se “diferia”, llevándolo al gasto en un determinado número de meses, tratamiento que se permite también en la Norma fiscal, ART. 142 Estatuto Tributario “Son deducibles, en la proporción que se indica en el artículo siguiente, las inversiones necesarias realizadas para los fines del negocio o actividad. En cuanto a los gastos diferidos, como es el caso de: arrendamientos, intereses y seguros pagados por anticipado, las NIF si permiten su clasificación como activo sí cumplen con las condiciones para su reconocimiento, las cuales son: la probabilidad de generar un beneficio económico futuro y la determinación de su valor fiablemente; bajo esta premisa se genera la inquietud sí las NIF aceptan o no el manejo de los diferidos por …",
+"respuesta": "En orden a los planteamientos e inquietudes del consultante, nos permitimos señalar: En primer lugar debemos indicar que el CTCP no tiene competencia para pronunciarse sobre el tratamiento que deben darse a los diferidos para efectos fiscales; este es un tema que debe ser resuelto por la Dirección de Impuestos y Aduanas Nacionales Dian. Por tal razón, la orientación dada en este concepto solo genera efectos contables, teniendo en cuenta lo establecido en la Ley 1314 de 2009, que al respecto señala lo siguiente: Art. 4”. Independencia y autonomía de las normas tributarias frente a las de contabilidad y de información financiera. Las normas expedidas en desarrollo de esta ley, únicamente tendrán efecto impositivo cuando las leyes tributaries remitan expresamente a ellas o cuando estas no requien la matería. (Subrayado por fuera del texto - Ver sentencia C-1018-12 del 28 de noviembre de 2012). A su vez, las disposiciones tributarias únicamente producen efectos fiscales. Las declaraciones tributarias y sus soportes deberán ser preparados según lo determina la legislación fiscal. Únicamente para fines fiscales, cuando se presente incompatibilidad entre las normas contables y de información financiera y las de carácter tributario, prevalecerán estas últimas. . En su contabilidad y en sus estados financieros, los entes económicos harán los reconocimientos, las revelaciones y conciliaciones previstas en las normas de contabilidad y de información financiera. 1) ¿Las NIF aceptan o no el manejo de los diferidos por concepto de preoperativos o reconocimiento parcial de entregables? El marco técnico que deben aplicar las empresas del Grupo 2, contenido en el anexo 2” del Decreto 2420 de 2015, establece las directrices para el reconocimiento de los gastos preoperativos (actividades …",
+"ponente": "Wilmar Franco F",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=392f0482-2f2e-4547-8649-1b69e3fc9914",
+"menciones": [
+"et:142"
+],
+"otras": [
+"Ley 1314 de 2009",
+"Decreto 2420 de 2015 (DUR normas contables)",
+"Decreto 2496 de 2015",
+"Ley 43 de 1990",
+"Marco técnico NIIF plenas (Grupo 1)",
+"Marco técnico NIIF para las Pymes (Grupo 2)",
+"NIC 1",
+"NIC 38"
+],
+"traslado": false,
+"trib": 8,
+"con_texto": true
+},
+"t-2016-565": {
+"id": "t-2016-565",
+"anio": 2016,
+"num": "565",
+"fecha": "2016-08-08",
+"tema": "PERSONA NATURAL CON ACTIVIDADES MERCANTILES",
+"resumen": "",
+"consulta": "“Por medio de la presente, solicito a Ustedes (sic) respetuosamente y con base al derecho de posición para Consulta Tributaria me sean absueltas las siguientes dudas respecto a la aplicación de las normas tributarias de los beneficios de la Ley 1429 de 2010 y sus Decretos Reglamentarios con relación a las personas naturales. 1) Actualmente mis ingresos proceden de la actividad económica de rentista de capital, 2) Es mi interés iniciar operación de actividades mercantiles como persona natural abriendo para ello una oficina y realizando mi inscripción en el registro de Cámara de Comercio como comerciante persona natural. 3) Para esos efectos destinare una parte de mis activos. 4) Deseo que esa nueva actividad este cobijada por los beneficios de la Ley 1429 de 2010. Con base en los anteriores hechos tengo las siguientes preguntas acerca la (sic) interpretación y aplicación en forma general de las normas tributarias respecto de los benéficos de la ley 1429 de 2010. CAS Sa Consejo Técnico de la Contadarta Pública Organismo adscato al Mixisterio de Comercio, Industria y Turismo. 1) Es viable desde el punto de vista de la legislación y doctrina tributaria, que una persona natural …",
+"respuesta": "Dado que la consulta fue traslada por la Dirección de Impuestos y Aduanas Nacionales - DIAN asumimos que las preguntas 1, 2, 4 y 5 fueron resultas por esta entidad. Con respecto a la pregunta 3, nos permitimos señalar que se encuentra resuelta en el concepto del Consejo Técnico de la Periodo 2015. EL SARMIENTO PAVAS Consejero del Consejo Técnico de la Contaduría Pública",
+"ponente": "Daniel Sarmiento P",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=141e9f70-6800-49db-ac07-7b1183db49c0",
+"menciones": [],
+"otras": [
+"Decreto 2496 de 2015",
+"Ley 43 de 1990"
+],
+"traslado": false,
+"trib": 8,
+"con_texto": true
+},
+"t-2016-614": {
+"id": "t-2016-614",
+"anio": 2016,
+"num": "614",
+"fecha": "2016-08-05",
+"tema": "MONEDA FUNCIONAL",
+"resumen": "",
+"consulta": "“Algunos de nuestros clientes que definieron una moneda diferente del peso colombiano como su moneda funcional, han recibido una comunicación formal de la Superintendencia de Sociedades en fa cual se les requiriere la retransmisión de la información financiera de los años 2015 y 2014, considerando cifras en pesos colombianos que sean definidas con base en tasas históricas, sin considerar el proceso de conversión de moneda funcional a moneda de presentación, y que se sustenta en una posición de la Superintendencia de Sociedades que esta (sic)alineada con el concepto CTCP-2015-00036 del mes de diciembre de 2015. En relación con este asunto me permito hacer algunos comentarios: 1. De acuerdo con las Normas de Contabilidad y de Información Financiera aceptadas en Colombia, que incorporan a la Norma Internacional de Contabilidad No. 21 \"Efectos de las Variaciones en las Tasas de Cambio de la Moneda Extranjera\", la moneda funcional debe ser determinada para cada entidad con base en las premisas de esta norma, y con base en eso existen Compañías o Sucursales en Colombia que definieron como moneda funcional el dólar de los Estados Unidos de América u otras monedas diferentes del peso …",
+"respuesta": "En primer término, queremos indicar que el CTCP se ha referido a este tema en distintas ocasiones como se observa en los conceptos 2013-150, 2014-040, 2014-648, 2015-468 y 2015-808. PAZ EQUIDAD EDUCACIÓN Consejo Técnico de la Contaduría Pública Procedemos a dar respuesta a su consulta en el orden en que fueron efectuadas las preguntas. 1. Como ya lo ha indicado en otras ocasiones este Consejo, el Código de Comercio no establece la obligación de llevar la contabilidad en moneda colombiana, pero las exigencias y necesidades del Estado asi lo imponen. Las instituciones estatales que requieren información financiera (como la DIAN, los supervisores, la Contaduría General de la Nación u otros organismos), necesitan contar con las cifras en la moneda de curso legal, puesto que de otra manera su gestión podría afectarse se afectaría significativamente. Por tal razón, una empresa domiciliada en Colombia debe llevar sus registros contables en pesos, aun cuando para efectos de presentación sus estados financieros puedan ser expresados en otra u otras monedas. Debe recordarse lo dispuesto en el artículo 6? de la Ley 31 de 1992: “Unidad monetaria. La unidad monetaria y unidad de cuenta del país es el peso emitido por el Banco de la República.” El término “unidad de cuenta” se define como el valor establecido en la ley, en función del cual se fija el precio de los bienes y servicios del país en la que se utiliza esa unidad de cuenta. Lo anterior implica que, independientemente de la moneda funcional, se requiere la información contable en la unidad de cuenta, que en nuestro caso es el peso colombiano, También este Consejo ha expresado que la solución ideal, si la moneda funcional es una moneda extranjera, es llevar una contabilidad \"multi-moneda”, cuidando en todo caso de contar con …",
+"ponente": "Daniel Sarmiento P",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=b9530cc6-9156-46b6-a750-1681a59f47b4",
+"menciones": [],
+"otras": [
+"Decreto 2496 de 2015",
+"Ley 43 de 1990",
+"Código de Comercio",
+"Ley 1607 de 2012",
+"NIC 21"
+],
+"traslado": false,
+"trib": 6,
 "con_texto": true
 },
 "t-2016-372": {
@@ -401,6 +1118,49 @@
 "trib": 11,
 "con_texto": true
 },
+"t-2016-452": {
+"id": "t-2016-452",
+"anio": 2016,
+"num": "452",
+"fecha": "2016-05-26",
+"tema": "FORMA DE REGISTRAR VENTAS EN TEXTOS CIENTIFICOS A CUOTAS",
+"resumen": "",
+"consulta": "Me dirijo a ustedes con el fin de solicitar un concepto sobre un ejercicio comercial, y concepto tributario con respecto a: + Se pretende realizar una actividad de venta de textos científicos y culturales (libros) que lo conforman 17 títulos o referencias cada una con un contenido cultural. e Esto se realiza a través de un contrato de venta de este bien y máximo se otorgará un plazo de 15 cuotas mensuales. e Entendiendo que el registro contable que debo hacer para reconocer ventas diferidas que no generan IVA, se debe realizar como pasivos diferidos y mensualmente causar el valor que corresponda a la cuota pactada en el momento de realizar la venta, aclarando que los bienes vendidos son excluidos de IVA. Por lo anterior quiero conocer si la apreciación expuesta sobre el registro contable, tributario y fiscal se puede aplicar en Colombia, o de lo contrario indicar el procedimiento que se ajuste al modelo que pretendo manejar.",
+"respuesta": "En orden a los planteamientos e inquietudes del consultante, nos permitimos señalar: Si se trata de una entidad del Grupo 2, al contabilizar la venta de los libros se aplicará lo establecido en la sección 23 contenido en el anexo 2” del Decreto 2420 de 2015, Algunos párrafos, que se refieren al reconocimiento y medición de los ingresos por venta de bienes son los siguientes: Descripción Párrafo Medición de los ingresos de actividades ordinarias 23.33 Pago diferido 23.4 Venta de Bienes 23.10 Información a revelar 23,30 De acuerdo con lo anterior, este Consejo ha concluido que no es adecuado reconocer la venta como un ingreso diferido, debido a que en la norma claramente se indica que cuando se difieren las entradas de efectivo o equivalentes al efectivo, y el acuerdo constituye efectivamente una transacción financiera, el valor razonable de la contraprestación es el valor presente de todos los cobros futuros determinados utilizando una tasa de interés imputada en la transacción. No obstante lo anterior, el tratamiento contable podría diferir de lo requerido para efectos fiscales, tema sobre el cual este Consejo no tiene competencia para pronunciarse. Daremos traslado de su Consulta a la DIAN, para que se pronuncie sobre los temas fiscales. Consejo Técnico dela Contadurta Pública Organismo adscto al Miristeio de Comercio, (ndustia y Turismo, 2-2016-011610 REF -1-2016-011061 2016-06-30 04.08:29 PM FOL:1 Señora REN RILNOR ERANCO Franco JACQUELINE CAMELO MORENO DES: DIAN BOGOTA Jefe Coordinación de Relatoría Subdirección de Gestión de Normativa y Doctrina Dirección de Gestión Jurídica U.A.E. Dirección de Impuestos y Aduanas Nacionales DIAN AL DIAN Fecha, 201847. 115004 AM, Riamitente” MINCOMERCIO INDUS Carrera 8 No. 6038 Destinatarlo Sede NIVEL CENTRAL Bogotá Depen GOO …",
+"ponente": "Wilmar Franco F",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=7ed99d04-7bef-418d-bf2c-287bd9962415",
+"menciones": [],
+"otras": [
+"Decreto 2420 de 2015 (DUR normas contables)",
+"Decreto 2496 de 2015",
+"Ley 43 de 1990",
+"Marco técnico NIIF para las Pymes (Grupo 2)"
+],
+"traslado": false,
+"trib": 9,
+"con_texto": true
+},
+"t-2016-448": {
+"id": "t-2016-448",
+"anio": 2016,
+"num": "448",
+"fecha": "2016-05-26",
+"tema": "PASIVOS Y DEDUCCIONES",
+"resumen": "",
+"consulta": "Referencia: CAUSACIÓN Y RECONOCIMIENTO DE PASIVOS Y DEDUCCIONES Asunto: Obligaciones originadas a finales de un año fiscal, pero facturadas o con plazo de pago para el periodo siguiente. NELSON EDUARDO BOLAÑO SÁNCHEZ, identificado como aparece al pié de mi fima, en ejercicio del derecho fundamental de petición consagrado en el artículo 23 de la Constitución Nacional, en el Artículo 13 y siguientes de la Ley 1437 de 2011 del Código Contencioso Administrativo, solicito que de manera clara, puntual y precisa se me resuelva la siguiente inquietud sobre el asunto de la referencia. 1) ¿La obligación dineraria por la 4? cuota trimestral del Seguro de Depósito FOGAFIN foctubre-diciembre de 2010) a cargo de la entidades financieras, la cual se consolidó el 31 de diciembre de 2010 según voces por el artículo 10 de la Ley 117 de 1985 reglamentada por el artículo quinto (5%) de la Resolución 004 de 2010 de la Junta Directiva de FOGAFIN*, se entiende causada para efectos contables en el año 2010 conforme los principios y las reglas aplicables del Decreto 2649 de 19932 2) ¿Dicha cuota debe considerarse como una obligación causada y, por ende, como un gasto y pasivo vigente del año 2010? o, por …",
+"respuesta": "En primer término, debemos aclarar que habiéndose emitido los decretos que ponen en vigencia los estándares de información financiera en Colombia, el tratamiento contable debe efectuarse teniendo en cuenta el marco técnico normativo que le corresponda a la entidad. Ahora bien, como la consulta versa sobre el tratamiento contables para el año 2010, se tomara como marco de referencia el Decreto 2649 de 1993. Damos respuesta a continuación a sus interrogantes: 1. De acuerdo con las dinámicas de las cuentas establecidas en el Articulo 15 del Decreto 2650 de 1993 para la cuenta 1705 “Gastos Pagados por anticipados se indica: “Registra el valor de los gastos pagados por anticipado que realiza el ente económico en el desarrollo de su actividad, los cuales se deben amortizar durante el período en que se reciben los servicios o se causen los costos o gastos. Así, los intereses se causarán durante el período prepagado a medida que transcurra el tiempo; los seguros durante la vigencia de la póliza; los arrendamientos durante el período prepagado; el mantenimiento de equipos durante la vigencia del contrato. Las comisiones, así como los demás conceptos enunciados en esta cuenta, son susceptibles de diferir y, por ende, de amortizar en el período correspondiente, cuando por efectos de la operación que las origina se pacte reintegro en función del servicio contratado, salvo que se trate de conceptos incluidos taxativamente en el código 1710 - Cargos Diferidos.(...)” Por lo anterior, el pago de los seguros de depósitos FOGAFIN podrán ser reconocidos como un gasto pagado por anticipado y amortizado por el tiempo de su vigencia. 2. En lineamiento con el ¡tem anterior, el artículo 48 del Decreto 2649 de 1993 establece “Contabilidad de causación o por acumulación. Los hechos económicos …",
+"ponente": "Luis Henry Moya",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=acc62ba7-fb49-49a0-99f3-0b93399b4fe0",
+"menciones": [],
+"otras": [
+"Decreto 2649 de 1993",
+"Decreto 2650 de 1993 (PUC)",
+"Ley 43 de 1990"
+],
+"traslado": false,
+"trib": 6,
+"con_texto": true
+},
 "t-2016-130": {
 "id": "t-2016-130",
 "anio": 2016,
@@ -451,6 +1211,51 @@
 "trib": 6,
 "con_texto": true
 },
+"t-2016-379": {
+"id": "t-2016-379",
+"anio": 2016,
+"num": "379",
+"fecha": "2016-05-20",
+"tema": "CLASIFICACIÓN SEGÚN DECRETOS REGLAMENTARIOS DE LA LEY 1314 DE 2009 -TRABAJADORES",
+"resumen": "",
+"consulta": "“Trabajo como Contador Público en Propiedad Horizontal y en razón a las múltiples definiciones acerca de los requisitos de las copropiedades para pertenecer al grupo 2 y 3 de convergencia a las NIF, tengo esta inquietud. En decreto 3019 de 2013 en el artículo 1 Modifíquese el numeral 1.2 del Capítulo 1 del Marco Tecnico Normativo de Información Financiera para las Microempresas, anexo al Decreto 2706 de 2012, el cual quedará así: “1.2 Aplicarán esta NIF las microempresas que cumplan la totalidad de los siguientes requisitos: (a) contar con una planta de personal no superior a diez (10) trabajadores Para efectos del cálculo de número de trabajadores, se consideran como tales aquellas personas que presten de manera personal y directa servicios a la entidad a cambio de una remuneración, independientemente de la naturaleza DMBS PAZ EQUIDAD EDUCACIÓN Consejo Téenico dela Centadurta Pública jurídica del contrato; se excluyen de esta consideración las personas que presten servidos de consultoría y asesoría externa. Consulta: ¿Los empleados de la empresa de vigilancia y de aseo hacen parte de los trabajadores de la copropiedad?, cuando se fiene un contrato con la empresa de vigilancia y …",
+"respuesta": "1, El término trabajadores al que se refiere el Decreto 2706 compilado en el Decreto Único 2420 de 2015, que indica que se entienden como tales quienes prestan de manera directa y personal servicios a la entidad a cambio de una remuneración, independientemente de la naturaleza jurídica del contrato, debe entenderse como aquellas personas que efectúan una labor para la entidad en razón a sus condiciones personales, Los servicios “tercerizados”, por consiguiente, no cumplen esta definición, en opinión de este Consejo, por cuanto son contratados con otra entidad que es libre de efectuar los cambios de personal que considere convenientes. Si el servicio “tercerizado' incluyera una condición de prestación por personas especificas, sería una situación distinta y en ese caso, esas personas sí se contarían como trabajadores. Con respecto a la segunda inquietud planteada por el consultante, nos permitimos señalar que se encuentra resuelta n los conceptos del Consejo Técnico de la Contaduría Pública con número de radicación 2015-673 y 2015-791, los vevew.mincit.gov.co dt 7 NE Wa 505 GD-FiM-009.v11 DANIEL SARMIENTO PAVAS Conskijero del Consejo Técnico de la Contaduría Pública",
+"ponente": "Daniel Sarmiento P",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=f3aaef2e-c744-44f2-a93a-2cffef7bcac7",
+"menciones": [
+"et:499"
+],
+"otras": [
+"Ley 1314 de 2009",
+"Decreto 2496 de 2015",
+"Ley 43 de 1990"
+],
+"traslado": false,
+"trib": 2,
+"con_texto": true
+},
+"t-2016-380": {
+"id": "t-2016-380",
+"anio": 2016,
+"num": "380",
+"fecha": "2016-05-18",
+"tema": "UTILIDADES, INGRESOS Y GASTOS EN UNA ESAL",
+"resumen": "",
+"consulta": "1. ¿Cuél sería el manejo contable de los excedentes de las Entidades Sin ánimo de lucro, especificamente una corporación, como se debe manejar contablemente si es Reinversión de Excedentes o Asignación permanente para NUF- Grupo 1? Consejo Téenico dela Contaduría Pública Organismo adserío el Ministro de Comarca, Industria y Turismo. 2. ¿Los ingresos generados por ajuste contables de una inversión, en el tema de valorización o manejo por participación patrimonial, deben afectar el resultado del ejercicio o se debe manejar por ORI? 3. ¿Para poder tomar el beneficio de Renta Exenta de una Entidad sin ánimo de lucro, debo reinvertir mis excedentes contables bajo NIF o Bajo 2649, para Entidades Grupo 1 en NIF, teniendo en cuenta el tema fiscal? 4. ¿Los gastos por reinversión de excedentes son egresos no procedentes al año siguiente o año de ejecución? De ser así, ¿Entraría a pagar renta del 20%?, si es así, ¿Cuál sería el beneficio para las Entidades sin Ánimo de Lucro. Grupo 1 en NIF? 5. En una Entidad sin Ánimo de Lucro - Corporación, ¿Para determinar mi excedente del año gravable debo descontar los gastos por Reinversión de Excedentes, que haya ejecutado en el ejercicio?",
+"respuesta": "En orden a los planteamientos e inquietudes del consultante, nos permitimos señalar: 1. ¿Cuál sería el manejo contable de los excedentes de las Entidades Sin ánimo de lucro, específicamente una corporación, como se debe manejar contablemente si es Reinversión de Excedentes o Asignación permanente para NIIF - Grupo 1? 2. ¿Los ingresos generados por ajuste contables de una inversión, en el tema de valorización o manejo por participación patrimonial, deben afectar el resultado del ejercicio o se debe manejar por ORI? La participación del inversor en el otro resultado integral de la participada deben ser reconocidos en el otro resultado integral de la matriz o controlante, inversionista en una asociada o participe en un negocio conjunto, Los párrafos 3 y 10 de la NIC 28 se refieren a este tema en los siguientes términos: “3. El método de la participación es un método de contabilización según el cual la inversión se registra inicialmente al costo, y es ajustada posteriormente por los cambios posteriores a la adquisición en la parte del inversor de los activos netos de la participada. El resultado del periodo del inversor incluye su participación en el resultado del periodo de la participada y el otro resultado integral del inversor incluye su participación en el otro resultado integral de la participada. 10 Según el método de la participación, en el reconocimiento inicial la inversión en una asociada o negocio conjunto se registrará al costo, y el importe en libros se incrementará o disminuirá para reconocer la parte del inversor en el resultado del periodo de Ja participada, después de la fecha de adquisición. La parte del inversor en el resultado del periodo de la participada se reconocerá en el resultado del periodo del inversor. Las distribuciones recibidas de la …",
+"ponente": "Wilmar Franco F",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=379a0e7d-5251-4824-ae21-cb464500a8e7",
+"menciones": [],
+"otras": [
+"Decreto 2496 de 2015",
+"Ley 43 de 1990",
+"NIC 1",
+"NIC 28"
+],
+"traslado": false,
+"trib": 7,
+"con_texto": true
+},
 "t-2016-211": {
 "id": "t-2016-211",
 "anio": 2016,
@@ -475,6 +1280,32 @@
 "trib": 5,
 "con_texto": true
 },
+"t-2016-302": {
+"id": "t-2016-302",
+"anio": 2016,
+"num": "302",
+"fecha": "2016-05-18",
+"tema": "APLICACIÓN DE NIIF PARA UNA PYME",
+"resumen": "",
+"consulta": "Por medio del presente correo solicito cordialmente la aclaración de las siguientes dudas referentes a la aplicación de las NIF PYMES en Colombia: 1. ¿Bajo qué criterios se evalúa si una compañía se encuentra bajo NIF para Pymes o no? ¿Qué requisitos O condiciones debe cumplir para ser considerada como tal y aplicar en el año en vigencia la adopción de las NIF? 2, ¿Qué implicaciones tendría para una compañía el no cumplir con las fechas establecidas para la presentación de ¿Qué requisitos se necesitan cumplir, en cuanto a software se refiere, para presentar información bajo NIF Pymes? ¿Qué implicación tributaria tendría la adopción de las NNF pymes a la hora de presentar información frente a la 5. ¿La NIF para Pymes se encuentran aplicadas en su totalidad o existe algún tipo de excepción como en las NIIF plenas en el caso de las entidades bancarias (Acuerdo de Basilea)? Consejo Técnico dela Contaduria Pública Organismo adsarto al Ministerio de Comario, industria y Turismo.",
+"respuesta": "En orden a los planteamientos e inquietudes del consultante, nos permitimos señalar: 1. ¿Bajo qué criterios se evalúa si una compañía se encuentra bajo NIIF para pymes o no? ¿Qué requisitos o condiciones debe cumplir para ser considerada como tal y aplicar en el año en vigencia la adopción de las NIF? A continuación se especifica la normatividad aplicable a cada grupo y el cronograma de aplicación de la normatividad para cada grupo, con base en el cual el consultante podrá establecer las características para saber si fa compañía pertenece al grupo 2. Según el artículo 1.1.1.1. del Decreto 2420/2015 que recogió los Decretos 2784 de 2012 y 3024 de 2013, pertenecen al grupo No, 1: los Emisores de valores, las Entidades y negocios de interés público y las Entidades que no estén en los literales anteriores que cumplan con características de planta de personal o activos totales y otros conceptos. “ARTICULO 1.1.1.1 Ámbito de aplicación. El presente decreto será aplicable a los preparadores de información financiera que conforman el Grupo 1, así: 1. Emisores de valores: Entidades y negocios fiduciarios que tengan valores inscritos en el Registro Nacional de Valores y Emisores — RNVE en los términos del artículo 1.1. 1. 1. 1. del Decreto 2595 de 2010; 2. Entidades y negocios de interés público; Y. Entidades que no estén en los literales anteriores, que cuenten con una planta de personal mayor a 200 trabajadores o con activos totales superiores a 30.000 salarios mínimos mensuales fegales vigentes (SMMLV) y que, adicionalmente, cumplan con cualquiera de los siguientes parámetros: 3.1. Ser subordinada o sucursal de una compañía extranjera que aplique NIF plenas; 3.2. Ser subordinada o matriz de una compañía nacional que deba aplicar NNF plenas; 3.3. Ser matriz, asociada o negocio …",
+"ponente": "",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=0733161b-aec9-4c18-8d20-ca79bd6fbc53",
+"menciones": [
+"et:499"
+],
+"otras": [
+"Ley 1314 de 2009",
+"Decreto 2420 de 2015 (DUR normas contables)",
+"Decreto 2496 de 2015",
+"Ley 43 de 1990",
+"Marco técnico NIIF para las Pymes (Grupo 2)",
+"Marco técnico microempresas (Grupo 3)"
+],
+"traslado": false,
+"trib": 3,
+"con_texto": true
+},
 "t-2016-229": {
 "id": "t-2016-229",
 "anio": 2016,
@@ -496,6 +1327,23 @@
 ],
 "traslado": false,
 "trib": 11,
+"con_texto": true
+},
+"t-2016-324": {
+"id": "t-2016-324",
+"anio": 2016,
+"num": "324",
+"fecha": "2016-04-25",
+"tema": "TRASLADO POR COMPETENCIA",
+"resumen": "",
+"consulta": "",
+"respuesta": "Asunto: Consulta Destino: Externo Origen: 10 2016-04-25 11:06:22 AM PO: 1 MEDIO :Email E:2 REM:LUIS HENRY MOYA MORENO. ón OES:ELKIN HORACIO JURADO BELTRAN Consejo Técnico de la Contaduría Pública 2016 - 324 - CONSULTA nsejero del Consejo Técnico de la Contaduria Pública Conseje Tecnico dela Contaduría Pública Caganismo aserto al Miniteno de Comerco, dust y Turismo DD ISS Doctora 2-2016-005990 : ALBA LUCIA ROJAS OROZCO 2016-04-19 09:25:17 AM FOL:1 MEDIO :Mensajero ANE:3 REM:LUIS HENRY MOYA MORENO_ cont Abogada Delegada Coordinación de Relatoría DES:DIAN BOGOTA . Subdirección de Gestión Normativa y Doctrina Dirección de Gestión Jurídica anne : No. Radicado 000E2016011875 Dirección de Impuestos y Aduanas Nacionales DIAN Po) DIAN Fecha 2016-04-21 12:27:23 PM Carrera 7 No 6-54 Edificio Sendas temitente — MINCOMERCIO INDUSTRIA Y TURISMO a- 1 Destinatario Sede NIVEL CENTRAL Bogotá - Colombia Depen COO RELATORIA Ínexos 0 Folios 4 Asunto: Consulta Destino: Externo Origen: 10 COROQÓE2016011875 Entidad de Origen Consejo Técnico de la Contaduría Pública | N? de Radicación CTCP 2016- 324 - CONSULTA Tema Traslado por falta de competencia Por considerarlo de su competencia, nos permitimos trasladar la pregunta no. 1 de la consulta recibida del Señor ELKIN HORACIO JURADO BELTRAN, de acuerdo con lo previsto en el artículo 21 del Código de Procedimiento Administrativo y de lo Contencioso Administrativa. : Sabremos apreciar que para efectos de nuestros controles, una vez resuelta la referida consulta, nos aporten copia de ella, nsejero del Consejo Técnico de la Contaduria Pública Cansejero Ponente: Luis Henry Moya Moreno Ravisó y agrobó: Danel Sanmenlo Pavas / Luis Henry Moya Mgrena",
+"ponente": "Luis Henry Moya Moreno",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=0eea871b-2ac6-4e09-b9be-923adf85f165",
+"menciones": [],
+"otras": [],
+"traslado": false,
+"trib": 6,
 "con_texto": true
 },
 "t-2016-213": {
@@ -522,6 +1370,54 @@
 "trib": 5,
 "con_texto": true
 },
+"t-2016-274": {
+"id": "t-2016-274",
+"anio": 2016,
+"num": "274",
+"fecha": "2016-04-14",
+"tema": "ESTADOS FINANCIEROS",
+"resumen": "",
+"consulta": "La Fundación Universitaria San Martin-FUSM, es una Institución de Educación superior de Naturaleza privada sin ánimo de lucro, con personería jurídica reconocida mediante Resolución Ministerial No. 12387 de Agosto 18 de 1981, que está sometida a las normas de inspección y vigilancia de la educación superior, contenidas en la Ley 1740 de Diciembre 23 de 2014. Sin embargo, la Fundación Universitaria San Martín decayó en una grave situación financiera por las irregularidades en que incurrió la Administración anterior, lo que desencadeno en una crisis total de inestabilidad económica, financiera y Administrativa, asi que a Diciembre de 2014, la Fundación Universitaria entre otras carencias no cuenta con información actualizada sobre su situación académica, financiera, administrativa y fiscal, ni de sus activos y pasivos y en algunas de las sedes tenían cortados los servicios públicos básicos para funcionar, presenta mora en el pago de salarios, prestaciones sociales, honorarios, y seguridad social a docentes y administrativos, así como en obligaciones fiscales y tributarias, no funcionaba la plataforma para los programas virtuales, no contaba con materiales de formación suficientes y …",
+"respuesta": "Cabe recordar que las funciones del Consejo Técnico de la Contaduría Pública fueron establecidas en el artículo 33 de la Ley 43 de 1990, en la Ley 1314 de 2009 y en el artículo 1? del Decreto 3567 de 2011. Dentro de las funciones señaladas en la normativa en mención, se observa que el Consejo Técnico de la Contaduría Pública no es competente para pronunciarse sobre temas fiscales, y que como se indica al comienzo de esta respuesta, este Organismo no se pronuncia sobre asuntos particulares porque está fuera de su función legal. Razón por la cual, la Dirección de Impuestos y Aduanas Nacionales dio respuesta a su consulta con el número de radicado 00082016016162 del 22 de Junio de 2016. Ahora bien, en cuanto a su consulta de quien debe firmas los estados financieros debemos traer a colación los siguientes artículos de la Ley 222 y 43, Artículo 37 de la Ley 222 de 1995 “Estados financieros certificados. El representante legal y el contador público bajo cuya responsabilidad se hubiesen preparado los estados financieros deberán certificar aquellos que se pongan a disposición de los asociados o de terceros. La certificación consiste en declarar que se han verificado previamente las afirmaciones contenidas en ellos, conforme al reglamento, y que las mismas se han tomado fielmente de los libros.” Artículo 10 de la Ley 43 de 1990. “De la fe pública. La atestación o firma de un Contador Público en los actos propios de su profesión hará presumir, salvo prueba en contrario, que el acto respectivo se ajusta a los requisitos legales, lo mismo que a los esfatutarios en el caso de personas jurídicas. Tratándose de balances, se presumirá además que los saldos se han tomado fielmente de los libros, que éstos se ajustan a las normas legales y que las cifras registradas en ellos reflejan …",
+"ponente": "Luis Henry Moya Moreno",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=f44ddcd2-d1d0-4d75-9b49-f56438de2fa0",
+"menciones": [],
+"otras": [
+"Ley 1314 de 2009",
+"Decreto 2496 de 2015",
+"Ley 43 de 1990",
+"Ley 222 de 1995"
+],
+"traslado": false,
+"trib": 16,
+"con_texto": true
+},
+"t-2016-73": {
+"id": "t-2016-73",
+"anio": 2016,
+"num": "73",
+"fecha": "2016-03-31",
+"tema": "SANCIONES POR NO APLICAR NIIF",
+"resumen": "",
+"consulta": "“Yo Mario Alejandro Gomez, Como Representante Legal de Conjunto residencial Portal de la Estación Ill. Le solicito me informe que inconvenientes Hay de presentar estados financieros del año 2015sin las normas niíf, el conjunto lo viene realizando solo a partir de este año, pero el 2015 no hay algún inconveniente. Quedo atento a su respuesta”",
+"respuesta": "Precisamos que tas funciones del Consejo Tecnico de la Contaduria Pública fueron establecidas en la Ley 1314 de 2009 y reglamentadas en el decreto 3567 de septiembre de 2011. Dentro de las funciones mencionadas en el artículo 1” del decreto en mención, se observa que el Consejo Tecnico de la Contaduría Pública no tiene facultad legal para imponer sanciones a las entidades que no apliquen el marco de principios de contabilidad generalmente aceptados en Colombia y por tanto no tiene la competencia para establecer sanciones por el incumplimiento de este marco de principios. En primer término, debemos aclarar que habiéndose emitido los decretos que ponen en vigencia los estándares de información financiera en Colombia, el tratamiento contable debe efectuarse teniendo en cuenta el marco técnico normativo que le corresponda a la entidad. Como no se indica en la consulta el grupo al que pertenece esta, este concepto se elabora teniendo como referente el marco técnico normativo para las entidades pertenecientes al Grupo 3, contenido en el Decreto 2420 de 2015 y modificaciones, es decir, la NIF para Microempresas. Ahora bien, el artículo 1.1.3.3. Del Decreto 2420 de 2015 establece: “Cronograma de aplicación del marco técnico normativo de información financiera para las microempresas. Para efectos de la aplicación del marco técnico normativo de información financiera para las microempresas deberán observarse los siguientes perfodos: (...) 5. Últimos estados financieros conforme a los Decretos números 2649 y 2650 de 1993 y normatividad vigente: Se refiere a los estados financieros preparados al 31 de diciembre de 2014 inmediatamente anterior a la fecha de aplicación. Para todos los efectos legales, esta preparación se hará de acuerdo con lo previsto en los Decretos números 2649 y …",
+"ponente": "Luís Henry Moya Moreno",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=8eed38d6-3f02-428a-8ecb-26081eca69e3",
+"menciones": [
+"et:655"
+],
+"otras": [
+"Ley 1314 de 2009",
+"Decreto 2420 de 2015 (DUR normas contables)",
+"Decreto 2496 de 2015",
+"Decreto 2649 de 1993",
+"Ley 43 de 1990",
+"Código de Comercio"
+],
+"traslado": false,
+"trib": 0,
+"con_texto": true
+},
 "t-2016-45": {
 "id": "t-2016-45",
 "anio": 2016,
@@ -540,6 +1436,32 @@
 ],
 "traslado": false,
 "trib": 10,
+"con_texto": true
+},
+"t-2016-4": {
+"id": "t-2016-4",
+"anio": 2016,
+"num": "4",
+"fecha": "2016-03-29",
+"tema": "PREGUNTAS CON RESPECTO A LA ORIENTACIÓN TÉCNICA NO. 16",
+"resumen": "",
+"consulta": "“Una vez leido detenidamente el Documento de Orientación Técnica 016 promulgado por ustedes el 16 de diciembre, me permito formularles los siguientes comentarios e interrogantes: 1. La Dirección de Gestión Jurídica de la DIAN en su Concepto 100202208 — 0512 de 5 de junio de 2015, Tema Normas Internacionales de Información Financiera NIF, Aplicación del Decreto 2548 de 2014, señala tres (3) procedimientos para el control de las diferencias entre la contabilidad y las bases fiscales. Ellos son: i) La contabilidad Nevada conforme a los nuevos marcos técnicos normativos, ii) Registros obligatorios llevados por un sistema de registro de diferencias junto con la contabilidad llevada bajo los nuevos marcos técnicos normativos, y li) Libro Tributario. ¿Por qué ustedes en la Orientación Técnica 016 tratan solamente dos (2): i) Sistema de Registros Obligatorios y li) Libro Tributario? 2. El artículo 44 del Decreto 2649 de 1993 define las Cuentas de Orden Fiscales. Las Cuentas de Orden en los Grupos 82 (Deudoras Fiscales) y 92 (Acreedoras Fiscales) del PUC para comerciantes pueden presentar saldos al 31 de diciembre de 2014, en una Pyme. En estas cuentas están registradas las diferencias …",
+"respuesta": "1. El Documento de Orientación Técnica (DOT) No. 16 se emitió con el fin de dar claridad a los contadores públicos y demás interesados sobre las connotaciones contables del Decreto 2543 de 2014 y los efectos prácticos que él puede generar durante el periodo de transición de cuatro años estipulado por el artículo 165 de la Ley 1607 de 2012, motivo por el cual, se constituye como una guía sobre el control de las diferencias que surgen entre las bases contables que resultan de aplicar los nuevos marcos técnicos normativos y las bases fiscales determinadas bajo las normas tributarias a través del Sistema de Registros Obligatorios o el Libro Tributario. A pesar de mencionarse 3 opciones, en el fondo se trata de dos (registro obligatorio o libro tributario), pero la primera de ellas presenta dos posibilidades: llevar cuentas de orden o llevar información separada para explicar las diferencias, puesto que llevar la contabilidad de acuerdo con los nuevos marcos no tiene nada que ver con lo fiscal. Como bien lo dice la DIAN en el concepto 512 de 2015, quien utilice lo que la opción que la DIAN llama la contabilidad llevada conforme a los nuevos marcos técnicos normativos, controlará las diferencias a través de cuentas de orden, y dichas cuentas harán las veces de registros obligatorios, sistema que es considerado en la Orientación Técnica No. 16, al igual que las opciones de llevar registros de las diferencias por otro método o llevar el libro tributario. 2. Cabe aclarar que las diferencias temporales y permanentes que se registraban en las cuentas de ordenes fiscales definidas en el artículo 44 del Decreto 2649 de 1993, no son parte de los nuevos marcos técnicos normativos debido a que eran parte del esquema contable anterior, por lo cual, el consultante puede identificarlas y …",
+"ponente": "Daniel Samiento P",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=221307c3-5998-4d1c-92c1-357276c07ec5",
+"menciones": [
+"et:714"
+],
+"otras": [
+"Decreto 2496 de 2015",
+"Decreto 2649 de 1993",
+"Ley 43 de 1990",
+"Ley 1607 de 2012",
+"NIC 12",
+"Sección 29 NIIF para las Pymes"
+],
+"traslado": false,
+"trib": 37,
 "con_texto": true
 },
 "t-2016-224": {
@@ -670,6 +1592,33 @@
 "trib": 11,
 "con_texto": true
 },
+"t-2016-48": {
+"id": "t-2016-48",
+"anio": 2016,
+"num": "48",
+"fecha": "2016-03-10",
+"tema": "TRATAMIENTO CONTABLE - OPERACIONES MONEDA EXTRANJERA",
+"resumen": "",
+"consulta": "1. Solicito se me informe si este tipo de operaciones a la luz de la normatividad aduanera, tributaria y fiscal es legal. En caso afirmativo solicito me informe cual es la normatividad que de forma específica regula este tipo de operaciones. 2. Solicito se me informe qué documento debe expedir Colombia a Costa Rica como soporte de la operación, Polonia a Colombia y a su vez Polonia a Costa Rica. 3. Cómo legaliza Colombia el pago de las divisas que realiza a Polonia, a su vez como legaliza las divisas que recibe por parte de Costa Rica, este último las que paga a Colombia y Polonia las que recibe de Colombia. Cuél es el marco jurídico para la expedición de dicho documento. 4. Qué debe registrar en su contabilidad cada participante de la operación, esto es Polonia, Costa Rica y Colombia para que la operación sea totalmente legal y que adicionalmente cubra los requerimientos impositivos. Cuál es el marco específico para dicho registro.”",
+"respuesta": "Dando respuesta a la pregunta No. 4, formulada por el peticionario, en nuestra opinión, los lineamientos para la contabilización de transacciones en moneda extranjera (Estados Financieros de Propósito General) están contenidos en los anexos técnicos incluidos en el Decreto Unico 2420 de 2015, y que se detallan a continuación: CONCEPTO 2 | GRUPO ¿NORMA 0 Std Grupo 1 Anexo No. 1 - Decreto 2420 de 2015 - NIC 2 - Inventarios <<] + Grupo.2,- | | Anexo No. 2- Decreto 2420 de 2018 - Sección 13. | Grupo3 | AnexoNo,3- Decreto 2420 de 2015 - Capitulo 9 od +: | Grupo 1. |. \"Anexo No. 1 Decreto 2420 de 2015 - NIC 18 Reconocimiento del Ingreso Grupo 2_ | Anexo No, 2- Decreto 2420 de 2015 - Sección 23 Grupo 3. | Anexo No. 3 - Decreto2420 de 2015 - Capitulo 12 . : Grupo 1 _Anexo No, 1 - Decreto 2420 de 2015 - NIC 21 a, | Grupo 2 Anexo No. 2- Decreto 2420 de 2015 - Sección 30. ] Grupo 3 N/A Respecto a los puntos 1, 2 y 3, efectuaremos traslado parcial a la Dirección de impuestos y Aduanas Nacionales (DIAN), quienes podrán dar solución a su aclaración de una manera más detallada. INDUSTRIA Y TURISMO NUEVO PAÍS PAZ EQUIDAD EMULACIÓN Consejo Tecnico dela Contaduría Pública Organismo adserto al Miristeno de Comercio, Industña y Turismo CTCP-10-00127-2016 Bogotá D. C., DIA ers Doctora 2le.da-1s 08.2 z ÓN pol: $ a ALBA LUCIA ROJAS OROZCO o e A HOYA MORENOLGONt Abogada Delegada Coordinación de Relatoría DES:DIAN -0 Subdirección de Gestión Normativa y Doctrina Dirección de Gestión Jurídica Po] DI AN »o. Radicado 0O0E 2016007362 Dirección de Impuestos y Aduanas Nacionales DIAN Remitente” INCOME 2 a Carrera 7 No 0-34 Edificio Sendas Destinatario Sede NIVEL CENTRAL o Bogotá - Colombia anexos Seven SUB GES NORMATIVA DOCTRINA Asunto: Consulta 1-2016-002204 [| | Il M MOI [ I | Destino: Externo …",
+"ponente": "Luis Henry Moya Moreno",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=e7e90f98-8f51-4565-ad0c-9021cafcaf3f",
+"menciones": [],
+"otras": [
+"Decreto 2420 de 2015 (DUR normas contables)",
+"Decreto 2496 de 2015",
+"Ley 43 de 1990",
+"Marco técnico NIIF plenas (Grupo 1)",
+"Marco técnico NIIF para las Pymes (Grupo 2)",
+"Marco técnico microempresas (Grupo 3)",
+"NIC 2",
+"NIC 18",
+"NIC 21"
+],
+"traslado": false,
+"trib": 6,
+"con_texto": true
+},
 "t-2016-1": {
 "id": "t-2016-1",
 "anio": 2016,
@@ -691,6 +1640,27 @@
 ],
 "traslado": false,
 "trib": 28,
+"con_texto": true
+},
+"t-2016-8": {
+"id": "t-2016-8",
+"anio": 2016,
+"num": "8",
+"fecha": "2016-03-01",
+"tema": "LOS ESTADOS FINANCIEROS PARA RENOVAR EL RUP DEBEN PREPARSE BAJO NIIF",
+"resumen": "",
+"consulta": "Con el ánimo de aportar a la formalización y aplicación de las NUF y NAl, me parece importante se aclare sí tos Estados Financieros a presentar en las inscripciones o renovaciones del RUP. ente las Cámaras de Comercio. se deben presentar bajo NIF, dependiendo el grupo que les corresponde, teniendo en cuenta que el grupo 2 que es el que más tiempo tenía, al cierre del 2015, deberán emitir tos primeros E. S. F. O al menos pronunciarse haciendo las aclaraciones respectivas, lo digo por el Decreto 1082 del Mayo de 2015 establece lo siguiente: Subsección 5 Articulo 2.2.1.1.1.5,2, Región 1.3, TRANSCRIBO: Si la persona está obligada a Hevar contabilidad, copia de la información contable del vitimo año exigida por las normas tributarias. Personas jurídicas región 2.3",
+"respuesta": "a cero ¿ga? TODOSPORUN INDUSTRIA Y TURISM wr NUEVO PAÍS or, BS PAT EQUIOA Fria Consejo Técnico de la Contaduria Pública Orgarasreo edicrio al Missteno de Comercio, fadustia y Fuismo En orden a los planteamientos e inquietudes del consultante, nos permitimos señalar: Una vez analizado el artículo 2.2.1.1.1.5.2 del Decreto 1082 del 26/05/2015, que establece que las personas naturales obligadas a llevar contabilidad deben presentar información contable establecida por las normas tributarias, este Consejo ha concluido que los estados financieros a los que hace referencia el Decreto 1082 del 26/05/2015, son los estados financieros preparados de acuerdo con los principios de contabilidad generalmente aceptados en Colombia, que fueron recopilados en el Decreto 2420 de 2015. El tema de las conciliaciones entre las bases contables y tributarias ha sido tratado por este Consejo en la Orientación Técnica No. 15 Elementos Contables para la Interacción entre la Base Contable y la Fiscal durante los cuatro años de Conmulador (571) 6067476 S ] a wwe mUnelt.goy,co Mia 0 Consejo Tocnico dela Contadmia Peblea Ogiasmo diera hiiatesio de Comercio, [ndustria y Futaro Dactor VERE 101 MÍNncIT PEDRO PABLO CONTRERAS CAMARGO pelin . Subcirección de Gestión Juridica 29-000 e, 48: ¿Ba an gen DIAN MELO MAR PRATICO FRAN Carrera 8 N* 6 € - 38 Edificio San Agustin Bogotá DES: DIAN\" Asunto: Consulta Destino: Extema Origen: 10 06 de 01 de 2016 Entidad de Origen Consejo Técnico de fa Contaduria Pública ¡N* de Radicación CTCP 2016-008 CONSULTA Tema TRASLADO Los estados “inancieros para renovar el RUP deben Por considerarko de su competencia, nos permitimos trasiadar consulta recibida del señor JOSE MANUEL BELTRAN BUENDIA, de acuerdo son lo previsto en el articulo 21 de la Ley 1755 de 2015, Sabremos …",
+"ponente": "",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=671f118c-48ce-40c8-b281-24c3072e1dfb",
+"menciones": [],
+"otras": [
+"Decreto 2420 de 2015 (DUR normas contables)",
+"Decreto 2496 de 2015",
+"Ley 43 de 1990"
+],
+"traslado": false,
+"trib": 6,
 "con_texto": true
 },
 "t-2016-15": {

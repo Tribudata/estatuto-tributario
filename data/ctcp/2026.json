@@ -737,5 +737,58 @@
 "traslado": false,
 "trib": 9,
 "con_texto": true
+},
+"t-2026-0264": {
+"id": "t-2026-0264",
+"anio": 2026,
+"num": "0264",
+"fecha": "2026-12-08",
+"tema": "Tratamiento del impuesto en uniones temporales",
+"resumen": "La Unión Temporal no debería reconocer un gasto ni un pasivo por impuesto sobre la renta cuando dicha obligación corresponda exclusivamente a sus integrantes, conforme a la NIC 12 del Anexo para el Grupo 1 y la Sección 29 del Anexo para el Grupo 2 del DUR 2420 de 2015. En consecuencia, deberá evaluar el saldo pendiente y, si no existe una obligación propia, realizar el ajuste contable correspondiente, aplicando las disposiciones sobre corrección de errores de la NIC 8 o la Sección 10, según el grupo al que pertenezca y considerando la materialidad y el periodo en que se originó el error.",
+"consulta": "“1. ¿Es correcto que la Unión Temporal reconozca anualmente un gasto y un pasivo por concepto del impuesto sobre la renta, teniendo en cuenta que esta obligación tributaria corresponde a sus integrantes? 2. Una vez certificados los valores a los integrantes y presentadas sus respectivas declaraciones de renta, ¿cuál es el tratamiento contable que debe aplicarse al saldo del pasivo que permanece registrado en la contabilidad de la Unión Temporal?”",
+"respuesta": "El ámbito de aplicación de la respuesta se limita al tratamiento contable de acuerdo con lo establecido en los marcos técnicos normativos incorporados en el DUR 2420 de 2015. Para la determinación de la calidad de contribuyente y de las obligaciones tributarias de una Unión Temporal y de sus integrantes corresponde a la DIAN. Este análisis se basa en lo informado por la consultante, según lo cual la obligación por impuesto sobre la renta corresponde exclusivamente a los integrantes de la Union Temporal. 1. ¿Es correcto que la Unión Temporal reconozca anualmente un gasto y un pasivo por concepto del impuesto sobre la renta, teniendo en cuenta que esta obligación tributaria corresponde a sus integrantes? Para el análisis contable debe considerarse que la Union Temporal constituye un acuerdo de colaboración entre sus integrantes. En consecuencia, deberán examinar las condiciones del acuerdo, los derechos y obligaciones de las partes y el alcance de la información financiera que se prepara, para identificar las operaciones y los saldos que corresponde reconocer. La existencia de registros contables de la Unión Temporal no implica, por sí misma, que el impuesto sobre la renta de sus integrantes constituya un gasto o un pasivo propio. De conformidad con el marco técnico normativo incorporado en el DUR 2420 de 2015, tanto el Anexo para el Grupo 1, correspondiente a las NIIF plenas, como el Anexo para el Grupo 2, correspondiente a la NIIF para las Pymes, establecen que el reconocimiento del impuesto a las ganancias debe efectuarse atendiendo a las obligaciones fiscales de la entidad que informa. La NIC 12, párrafos 12 sustenta el reconocimiento del impuesto corriente; el párrafo 46 corresponde a su medición; mientras que en la Sección 29, párrafos 29.2 y 29.4, establece los …",
+"ponente": "Sandra Consuelo Muñoz Moreno",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=0b453d52-810e-45a3-9075-6ec0bf8652c1",
+"menciones": [],
+"otras": [
+"Ley 1314 de 2009",
+"Decreto 2420 de 2015 (DUR normas contables)",
+"Ley 43 de 1990",
+"NIC 8",
+"NIC 12"
+],
+"traslado": false,
+"trib": 29,
+"con_texto": true
+},
+"t-2026-0261": {
+"id": "t-2026-0261",
+"anio": 2026,
+"num": "0261",
+"fecha": "2026-12-08",
+"tema": "Tratamiento contable de operaciones entre partes relacionadas",
+"resumen": "El tratamiento contable de las operaciones de cesión de derechos de cobro y recepción de bienes en dación en pago deberá fundamentarse en la sustancia económica de las transacciones, las condiciones contractuales y los criterios de reconocimiento, medición, baja en cuentas, presentación y revelación establecidos en los marcos técnicos normativos vigentes en Colombia. En consecuencia, corresponde a la administración de",
+"consulta": "“1. Tratamiento contable de la cesión de la cuenta por cobrar Agradecemos su orientación respecto de los siguientes aspectos: 1. ¿Cuál sería el tratamiento contable aplicable para la Sociedad A, como cedente, y para la Sociedad B, como cesionaria, considerando que se trata de entidades vinculadas? 2. ¿Cómo debería reconocerse contablemente la operación teniendo en cuenta que no existirá pago ni contraprestación por parte de la Sociedad B a favor de la Sociedad A? 3. Considerando la ausencia de contraprestación, ¿la operación podría calificarse contablemente como una transferencia gratuita, aporte, distribución, donación u otra operación entre entidades vinculadas? En caso contrario, ¿cuál sería la naturaleza contable apropiada de la transacción? 4. ¿Por qué valor debería reconocer inicialmente la Sociedad B el derecho de cobro recibido: valor nominal de la cartera, valor en libros de la entidad cedente, valor razonable, valor recuperable u otra base de medición prevista bajo las NIIF? 5. ¿Qué incidencia tiene en el tratamiento de la Sociedad B el hecho de que, en los estados financieros de la Sociedad A, la cuenta por cobrar estuviera previamente deteriorada al 100%? 6. En caso de …",
+"respuesta": "1. Tratamiento contable de la cesión de la cuenta por cobrar 1.1. Tratamiento para la Sociedad A y la Sociedad B. La Sociedad A, como cedente, deberá evaluar la baja en cuentas del activo financiero conforme a los requerimientos del capítulo 3 de la NIIF 9, considerando si se han transferido los derechos contractuales sobre los flujos de efectivo y si se han transferido sustancialmente los riesgos y ventajas inherentes a la propiedad del activo. Cuando no se hayan transferido ni retenido sustancialmente dichos riesgos y ventajas, deberá evaluar si ha transferido el control del activo financiero. Por su parte, la Sociedad B, como cesionaria, deberá evaluar el reconocimiento inicial del activo financiero, atendiendo los criterios de reconocimiento y medición establecidos en la NIIF 9, así como las condiciones contractuales y económicas de la operación, incluida la contraprestación pactada y la naturaleza de la relación entre partes. Cuando las sociedades formen parte de un mismo grupo y preparen estados financieros consolidados, deberá considerarse que la sola cesión intragrupo no modifica, el reconocimiento del activo financiero frente al tercero deudor en dichos estados financieros, sin perjuicio de las eliminaciones que correspondan por las operaciones y saldos recíprocos entre las entidades del grupo, conforme a lo establecido en el párrafo B 86 (c) de la NIIF 10. 1.2. Reconocimiento sin contraprestación. La sola ausencia de contraprestación no impide el reconocimiento contable de la operación. No obstante, las sociedades deberán evaluar la sustancia económica y las condiciones en que se realiza, a fin de determinar el tratamiento contable aplicable, de conformidad con el Marco Conceptual para la Información Financiera y las normas correspondientes. Para ello, …",
+"ponente": "Jorge Hernando Rodríguez Herrera",
+"url": "https://www.ctcp.gov.co/CMSPages/GetFile.aspx?guid=fd7511ce-59bd-47a2-827d-55e6ab0dffe0",
+"menciones": [],
+"otras": [
+"Ley 1314 de 2009",
+"Ley 43 de 1990",
+"NIC 1",
+"NIC 2",
+"NIC 8",
+"NIC 12",
+"NIC 24",
+"NIC 27",
+"NIIF 5",
+"NIIF 9",
+"NIIF 10",
+"NIIF 13"
+],
+"traslado": false,
+"trib": 20,
+"con_texto": true
 }
 }
