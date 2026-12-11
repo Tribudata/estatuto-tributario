@@ -886,6 +886,11 @@ details.desp-ctcp{--c:var(--c-ctcp)}
 .cta-link:disabled{color:var(--tenue);text-decoration:none;cursor:default}
 .cta-chk{display:flex;gap:10px;align-items:flex-start;margin:14px 0 0;font-size:13px;line-height:1.5;color:var(--tinta)}
 .cta-chk input{margin-top:3px;width:17px;height:17px;flex-shrink:0;accent-color:var(--acento)}
+.cta-req{font-size:12px;font-weight:600;color:var(--der)}
+.cta-chk-ok .cta-req{color:var(--vig)}
+.cta-nota-obl{margin:4px 0 0 27px;font-size:12px;color:var(--tenue)}
+.cta-chk-ok+.cta-nota-obl{display:none}
+.cta-prim:disabled{opacity:.45;cursor:not-allowed}
 .cta-opc{font-weight:400;color:var(--tenue)}
 .cta-ocupado{cursor:progress}
 .cta-ocupado .cta-prim,.cta-ocupado .cta-google{opacity:.6}

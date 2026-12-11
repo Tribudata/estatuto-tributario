@@ -137,7 +137,7 @@
         return listo().then(function (c) {
           return c.from("perfiles").upsert({
             id: u.id, nombre: p.nombre, perfil: p.perfil, celular: p.celular || null,
-            autoriza_datos: true, version_politica: CFG.version_politica || "1.0", acepta_comunicaciones: !!p.acepta_comunicaciones,
+            autoriza_datos: p.autoriza_datos === true, version_politica: CFG.version_politica || "1.0", acepta_comunicaciones: !!p.acepta_comunicaciones,
           });
         }).then(falla);
       },
@@ -171,7 +171,7 @@
   }
   window.ETC_CUENTA = { actual: function () { return cuenta; }, abrir: function () { mostrar(false, true); },
     boletin: function () { if (cuenta) pasoBoletin(); else { quiereBoletin = true; mostrar(false, true); } } };
-  var quiereBoletin = false;   // llegó desde «Recibir por correo»: la casilla de novedades viene marcada
+  var quiereBoletin = false;   // llegó desde «Recibir por correo» (la casilla de novedades ya viene marcada siempre)
 
   /* «Recibir por correo» con la cuenta ya creada: muestra si el boletín está activo y permite activarlo */
   function pasoBoletin() {
@@ -228,7 +228,7 @@
     }
     hueco.innerHTML = '<button type="button" class="btn-cuenta" aria-haspopup="true" aria-expanded="false" title="' + esc(cuenta.nombre) + '">' + esc(iniciales(cuenta.nombre)) + "</button>" +
       '<div class="menu-cuenta" hidden><p class="mc-nombre">' + esc(cuenta.nombre) + '</p><p class="mc-correo">' + esc(cuenta.correo || "") + "</p>" +
-      '<p class="mc-plan">Plan ' + (cuenta.plan === "premium" ? "premium" : "gratuito") + "</p>" +
+      '<p class="mc-plan">Plan ' + (cuenta.plan === "premium" ? "premium" : "Freemium") + "</p>" +
       '<a href="' + PREF + 'privacidad.html">Tratamiento de datos</a><button type="button" class="mc-salir">Cerrar sesión</button></div>';
     var b = hueco.querySelector(".btn-cuenta"), m = hueco.querySelector(".menu-cuenta");
     b.addEventListener("click", function (e) { e.stopPropagation(); m.hidden = !m.hidden; b.setAttribute("aria-expanded", String(!m.hidden)); });
@@ -289,8 +289,8 @@
 
   function pasoInicio(n, voluntario) {
     var caja = marco(
-      '<div class="cta-cab"><span class="cta-sello">Gratis</span><h2 id="cta-tit">' + (voluntario ? "Ingresa o regístrate" : "Regístrate gratis para seguir consultando") + "</h2>" +
-      '<p class="cta-lead">El registro no tiene costo: el Estatuto Tributario de Tribudata.co sigue siendo de uso <b>gratuito</b>. ' +
+      '<div class="cta-cab"><span class="cta-sello">Freemium</span><h2 id="cta-tit">' + (voluntario ? "Ingresa o regístrate" : "Regístrate gratis para seguir consultando") + "</h2>" +
+      '<p class="cta-lead">El registro no tiene costo: con el plan <b>Freemium</b> la consulta del Estatuto Tributario de Tribudata.co es <b>gratuita</b>. ' +
       "Lo pedimos para cuidar el servicio y evitar el uso abusivo.</p></div>" +
       (CFG.google === false ? "" : '<button type="button" class="cta-google">' + G + "<span>Continuar con Google</span></button>" +
         '<div class="cta-o"><span>o con tu correo</span></div>') +
@@ -367,12 +367,18 @@
       '<label class="cta-lbl" for="cta-perfil">Profesión o perfil</label><select id="cta-perfil" required><option value="">Selecciona…</option>' +
       PERFILES.map(function (p) { return "<option>" + esc(p) + "</option>"; }).join("") + "</select>" +
       '<label class="cta-lbl" for="cta-cel">Celular' + (oblCel ? "" : ' <span class="cta-opc">(opcional)</span>') + '</label><input id="cta-cel" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="300 123 4567"' + (oblCel ? " required" : "") + ">" +
-      '<label class="cta-chk"><input type="checkbox" id="cta-autoriza" required> <span>Autorizo a ' + esc(CFG.responsable || "Tribudata.co") +
-      " el tratamiento de mis datos personales para gestionar mi cuenta y el servicio, según la " + POLITICA + " (Ley 1581 de 2012).</span></label>" +
-      '<label class="cta-chk"><input type="checkbox" id="cta-comunic"' + (quiereBoletin ? " checked" : "") + '> <span>Quiero recibir novedades y ofertas, incluidas las de los futuros planes premium. <span class="cta-opc">(Opcional)</span></span></label>' +
-      '<p class="cta-err" role="alert" hidden></p><button type="submit" class="btn cta-prim cta-ancho">Guardar y continuar gratis</button></form>');
+      '<label class="cta-chk cta-chk-obl"><input type="checkbox" id="cta-autoriza" required aria-describedby="cta-autoriza-nota"> <span>Autorizo a ' + esc(CFG.responsable || "Tribudata.co") +
+      " el tratamiento de mis datos personales para gestionar mi cuenta y el servicio, según la " + POLITICA + " (Ley 1581 de 2012). <span class=\"cta-req\">(Obligatorio)</span></span></label>" +
+      '<p class="cta-nota-obl" id="cta-autoriza-nota">Sin esta autorización no podemos crear tu cuenta.</p>' +
+      '<label class="cta-chk"><input type="checkbox" id="cta-comunic" checked> <span>Quiero mantenerme actualizado y recibir ofertas, incluidas las de los futuros planes premium. <span class="cta-opc">(Opcional - Puedes desmarcar la casilla si no quieres recibir estas actualizaciones y ofertas)</span></span></label>' +
+      '<p class="cta-err" role="alert" hidden></p><button type="submit" class="btn cta-prim cta-ancho" disabled>Guardar y continuar</button></form>');
     var err = caja.querySelector(".cta-err");
     var fallo = function (e) { err.textContent = e.message || String(e); err.hidden = false; ocupado(caja, false); };
+    /* la autorización de datos es obligatoria: sin ella el botón no se habilita y el registro no se envía */
+    var autoriza = caja.querySelector("#cta-autoriza"), enviar = caja.querySelector(".cta-perfil .cta-prim");
+    var revisar = function () { enviar.disabled = !autoriza.checked; caja.querySelector(".cta-chk-obl").classList.toggle("cta-chk-ok", autoriza.checked); };
+    autoriza.addEventListener("change", function () { revisar(); if (autoriza.checked) err.hidden = true; });
+    revisar();
     caja.querySelector(".cta-form").addEventListener("submit", function (e) {
       e.preventDefault();
       var p = {
@@ -380,11 +386,12 @@
         perfil: caja.querySelector("#cta-perfil").value,
         celular: caja.querySelector("#cta-cel").value.trim(),
         acepta_comunicaciones: caja.querySelector("#cta-comunic").checked,
+        autoriza_datos: autoriza.checked,
       };
       if (p.nombre.length < 3) return fallo(new Error("Escribe tu nombre completo."));
       if (!p.perfil) return fallo(new Error("Selecciona tu profesión o perfil."));
       if ((p.celular || oblCel) && !/^\+?[\d\s-]{7,20}$/.test(p.celular)) return fallo(new Error("Revisa el número de celular."));
-      if (!caja.querySelector("#cta-autoriza").checked) return fallo(new Error("Para registrarte debes autorizar el tratamiento de datos."));
+      if (!p.autoriza_datos) { revisar(); autoriza.focus(); return fallo(new Error("Para registrarte debes autorizar el tratamiento de tus datos personales.")); }
       err.hidden = true; ocupado(caja, true);
       api.guardarPerfil(u, p).then(function () {
         fijarCuenta({ id: u.id, correo: u.email, nombre: p.nombre, plan: "gratis", verificado: Date.now() });
@@ -396,7 +403,7 @@
   function bienvenida() {
     obligatorio = false;
     var caja = marco('<div class="cta-cab cta-ok"><h2 id="cta-tit">¡Listo, ' + esc((cuenta && cuenta.nombre || "").split(" ")[0]) + "!</h2>" +
-      '<p class="cta-lead">Tu cuenta gratuita quedó activa. Ya puedes seguir consultando sin interrupciones.</p></div>' +
+      '<p class="cta-lead">Tu cuenta Freemium quedó activa. Ya puedes seguir consultando sin interrupciones.</p></div>' +
       '<button type="button" class="btn cta-prim cta-ancho cta-seguir">Seguir consultando</button>');
     caja.querySelector(".cta-seguir").addEventListener("click", cerrar);
     setTimeout(function () { if (caja.isConnected) caja.querySelector(".cta-seguir").focus(); }, 30);
