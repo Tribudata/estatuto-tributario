@@ -134,10 +134,16 @@
         return listo().then(function (c) { return c.from("perfiles").update({ acepta_comunicaciones: true }).eq("id", u.id); }).then(falla);
       },
       guardarPerfil: function (u, p) {
+        var fila = {
+          id: u.id, nombre: p.nombre, perfil: p.perfil, celular: p.celular || null,
+          autoriza_datos: p.autoriza_datos === true, version_politica: CFG.version_politica || "1.0", acepta_comunicaciones: !!p.acepta_comunicaciones,
+          ciudad: p.ciudad || null, pais: p.pais || null,
+        };
         return listo().then(function (c) {
-          return c.from("perfiles").upsert({
-            id: u.id, nombre: p.nombre, perfil: p.perfil, celular: p.celular || null,
-            autoriza_datos: p.autoriza_datos === true, version_politica: CFG.version_politica || "1.0", acepta_comunicaciones: !!p.acepta_comunicaciones,
+          return c.from("perfiles").upsert(fila).then(function (r) {
+            // si la base todavía no tiene las columnas ciudad y país (esquema sin actualizar), el registro no se pierde
+            if (r.error && /ciudad|pais/i.test(r.error.message || "")) { delete fila.ciudad; delete fila.pais; return c.from("perfiles").upsert(fila); }
+            return r;
           });
         }).then(falla);
       },
@@ -168,6 +174,26 @@
     ls("etc_cuenta", c ? JSON.stringify(c) : null);
     pintarBarra();
     try { document.dispatchEvent(new CustomEvent("etc-cuenta", { detail: c })); } catch (e) {}
+    rutear();
+  }
+
+  /* ---------------------------------------------------------------- versión según el plan
+     La premium (estatuto.tribudata.co) es para los usuarios con plan premium; la gratuita (estatuto.estudioypracticataci.com)
+     para los demás. Las dos comparten la base de usuarios: al ingresar, cada quien queda en la versión de su plan, en la
+     misma página que estaba consultando. */
+  var SITIO = CFG.sitio || "";
+  var LIBRES = /(^|\/)(index\.html)?$|(acceso|baja|privacidad|terminos|preliminar)\.html$/;
+  function destino(base) {
+    var ruta = location.pathname.replace(/^\/+/, "");
+    if (SITIO === "premium" && /^res227/.test(ruta)) ruta = "";        // la gratuita no lleva la Resolución 227
+    return base.replace(/\/?$/, "/") + ruta + location.search + location.hash;
+  }
+  var enBienvenida = false;
+  function rutear() {
+    if (!cuenta || !SITIO || EMBEBIDO || enBienvenida) return false;
+    if (SITIO === "premium" && cuenta.plan !== "premium" && CFG.url_gratuito) { location.replace(destino(CFG.url_gratuito)); return true; }
+    if (SITIO === "gratuito" && cuenta.plan === "premium" && CFG.url_premium) { location.replace(destino(CFG.url_premium)); return true; }
+    return false;
   }
   window.ETC_CUENTA = { actual: function () { return cuenta; }, abrir: function () { mostrar(false, true); },
     boletin: function () { if (cuenta) pasoBoletin(); else { quiereBoletin = true; mostrar(false, true); } } };
@@ -279,6 +305,7 @@
   }
 
   function pie(n, voluntario) {
+    if (obligatorio && SITIO === "premium") return '<p class="cta-nota cta-obl">Esta página es parte de la versión premium.</p>';
     if (obligatorio) return '<p class="cta-nota cta-obl">Para seguir consultando necesitas registrarte. <b>Sigue siendo gratis.</b></p>';
     if (voluntario || !n) return "";
     var quedan = OBLIG - 1 - n;
@@ -287,11 +314,24 @@
         : "Aviso " + n + " de " + (OBLIG - 1) + ": en el siguiente el registro ya será necesario.") + "</p>";
   }
 
+  function cabecera(voluntario) {
+    if (SITIO === "premium")
+      return '<div class="cta-cab"><span class="cta-sello">Premium</span><h2 id="cta-tit">Ingresa a la versión premium</h2>' +
+        '<p class="cta-lead">El Estatuto Tributario de Tribudata.co con su reglamentación, la doctrina DIAN, la jurisprudencia del Consejo de Estado ' +
+        'y los conceptos del CTCP es para los usuarios con plan <b>premium</b>. Ingresa con tu cuenta.' +
+        (CFG.url_gratuito ? ' Si aún no tienes plan premium, consulta gratis la <a href="' + esc(destino(CFG.url_gratuito)) + '">versión gratuita en E&amp;P</a>.' : "") + "</p></div>";
+    if (CFG.marca === "ep")
+      return '<div class="cta-cab">' + (CFG.logo_ep ? '<div class="cta-logo-ep">' + CFG.logo_ep + "</div>" : "") + '<span class="cta-sello">E&amp;P · Gratuita</span><h2 id="cta-tit">' + (voluntario ? "Ingresa o regístrate" : "Regístrate gratis para seguir consultando") + "</h2>" +
+        '<p class="cta-lead">La consulta del Estatuto Tributario concordado con el Decreto 1625 de 2016 en Estudio y Práctica TACI es <b>gratuita</b>. ' +
+        "Pedimos el registro para cuidar el servicio y evitar el uso abusivo.</p></div>";
+    return '<div class="cta-cab"><span class="cta-sello">Freemium</span><h2 id="cta-tit">' + (voluntario ? "Ingresa o regístrate" : "Regístrate gratis para seguir consultando") + "</h2>" +
+      '<p class="cta-lead">El registro no tiene costo: con el plan <b>Freemium</b> la consulta del Estatuto Tributario de Tribudata.co es <b>gratuita</b>. ' +
+      "Lo pedimos para cuidar el servicio y evitar el uso abusivo.</p></div>";
+  }
+
   function pasoInicio(n, voluntario) {
     var caja = marco(
-      '<div class="cta-cab"><span class="cta-sello">Freemium</span><h2 id="cta-tit">' + (voluntario ? "Ingresa o regístrate" : "Regístrate gratis para seguir consultando") + "</h2>" +
-      '<p class="cta-lead">El registro no tiene costo: con el plan <b>Freemium</b> la consulta del Estatuto Tributario de Tribudata.co es <b>gratuita</b>. ' +
-      "Lo pedimos para cuidar el servicio y evitar el uso abusivo.</p></div>" +
+      cabecera(voluntario) +
       (CFG.google === false ? "" : '<button type="button" class="cta-google">' + G + "<span>Continuar con Google</span></button>" +
         '<div class="cta-o"><span>o con tu correo</span></div>') +
       '<form class="cta-form" novalidate><label class="cta-lbl" for="cta-correo">Correo electrónico</label>' +
@@ -366,6 +406,10 @@
       '<label class="cta-lbl" for="cta-nombre">Nombre completo</label><input id="cta-nombre" autocomplete="name" maxlength="120" required>' +
       '<label class="cta-lbl" for="cta-perfil">Profesión o perfil</label><select id="cta-perfil" required><option value="">Selecciona…</option>' +
       PERFILES.map(function (p) { return "<option>" + esc(p) + "</option>"; }).join("") + "</select>" +
+      '<label class="cta-lbl" for="cta-ciudad">Ciudad</label><div class="cta-ac"><input id="cta-ciudad" autocomplete="off" maxlength="120" required ' +
+      'role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="cta-ciudad-lista" placeholder="Escribe y elige tu ciudad">' +
+      '<ul class="cta-ac-lista" id="cta-ciudad-lista" role="listbox" hidden></ul></div>' +
+      '<div class="cta-pais" hidden><label class="cta-lbl" for="cta-pais">País</label><input id="cta-pais" autocomplete="country-name" maxlength="60" placeholder="País donde vives"></div>' +
       '<label class="cta-lbl" for="cta-cel">Celular' + (oblCel ? "" : ' <span class="cta-opc">(opcional)</span>') + '</label><input id="cta-cel" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="300 123 4567"' + (oblCel ? " required" : "") + ">" +
       '<label class="cta-chk cta-chk-obl"><input type="checkbox" id="cta-autoriza" required aria-describedby="cta-autoriza-nota"> <span>Autorizo a ' + esc(CFG.responsable || "Tribudata.co") +
       " el tratamiento de mis datos personales para gestionar mi cuenta y el servicio, según la " + POLITICA + " (Ley 1581 de 2012). <span class=\"cta-req\">(Obligatorio)</span></span></label>" +
@@ -379,6 +423,7 @@
     var revisar = function () { enviar.disabled = !autoriza.checked; caja.querySelector(".cta-chk-obl").classList.toggle("cta-chk-ok", autoriza.checked); };
     autoriza.addEventListener("change", function () { revisar(); if (autoriza.checked) err.hidden = true; });
     revisar();
+    var ciudad = campoCiudad(caja);
     caja.querySelector(".cta-form").addEventListener("submit", function (e) {
       e.preventDefault();
       var p = {
@@ -387,25 +432,102 @@
         celular: caja.querySelector("#cta-cel").value.trim(),
         acepta_comunicaciones: caja.querySelector("#cta-comunic").checked,
         autoriza_datos: autoriza.checked,
+        ciudad: ciudad.valor(), pais: ciudad.pais(),
       };
       if (p.nombre.length < 3) return fallo(new Error("Escribe tu nombre completo."));
       if (!p.perfil) return fallo(new Error("Selecciona tu profesión o perfil."));
+      if (!p.ciudad) { caja.querySelector("#cta-ciudad").focus(); return fallo(new Error("Escribe tu ciudad y elígela de la lista (o «Otro país»).")); }
+      if (p.ciudad === OTRO_PAIS && p.pais.length < 2) { caja.querySelector("#cta-pais").focus(); return fallo(new Error("Escribe el país donde vives.")); }
       if ((p.celular || oblCel) && !/^\+?[\d\s-]{7,20}$/.test(p.celular)) return fallo(new Error("Revisa el número de celular."));
       if (!p.autoriza_datos) { revisar(); autoriza.focus(); return fallo(new Error("Para registrarte debes autorizar el tratamiento de tus datos personales.")); }
       err.hidden = true; ocupado(caja, true);
       api.guardarPerfil(u, p).then(function () {
+        enBienvenida = true;
         fijarCuenta({ id: u.id, correo: u.email, nombre: p.nombre, plan: "gratis", verificado: Date.now() });
+        enBienvenida = false;
         bienvenida();
       }, fallo);
     });
   }
 
+  /* Ciudad: municipios de Colombia filtrados al escribir (sin tildes ni mayúsculas) y «Otro país», que abre el campo País */
+  var OTRO_PAIS = "Otro país";
+  var municipios = null;
+  function cargarMunicipios() {
+    if (window.ETC_MUNICIPIOS) return Promise.resolve(window.ETC_MUNICIPIOS);
+    if (!municipios) municipios = new Promise(function (ok) {
+      var s = document.createElement("script"); s.src = PREF + "assets/municipios.js";
+      s.onload = function () { ok(window.ETC_MUNICIPIOS || []); }; s.onerror = function () { ok([]); };
+      document.head.appendChild(s);
+    });
+    return municipios;
+  }
+  function sinTildes(t) { return String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\s+/g, " ").trim(); }
+  function campoCiudad(caja) {
+    var inp = caja.querySelector("#cta-ciudad"), ul = caja.querySelector("#cta-ciudad-lista"),
+      bloquePais = caja.querySelector(".cta-pais"), pais = caja.querySelector("#cta-pais");
+    var lista = [], elegida = "", activo = -1, vistas = [];
+    cargarMunicipios().then(function (l) { lista = l; });
+    function elegir(v) {
+      elegida = v; inp.value = v; ul.hidden = true; inp.setAttribute("aria-expanded", "false");
+      bloquePais.hidden = v !== OTRO_PAIS;
+      if (v === OTRO_PAIS) setTimeout(function () { pais.focus(); }, 0);
+    }
+    function pintar() {
+      var q = sinTildes(inp.value);
+      if (!q) { ul.hidden = true; inp.setAttribute("aria-expanded", "false"); return; }
+      var empiezan = [], contienen = [];
+      lista.forEach(function (m) {
+        var n = sinTildes(m), c = n.split(",")[0];
+        if (c.indexOf(q) === 0) empiezan.push(m); else if (n.indexOf(q) >= 0) contienen.push(m);
+      });
+      vistas = empiezan.concat(contienen).slice(0, 8);
+      vistas.push(OTRO_PAIS);
+      activo = -1;
+      ul.innerHTML = vistas.map(function (m, i) {
+        return '<li role="option" id="cta-ciu-' + i + '" data-i="' + i + '"' + (m === OTRO_PAIS ? ' class="cta-ac-otro"' : "") + ">" + esc(m) + "</li>";
+      }).join("");
+      ul.hidden = false; inp.setAttribute("aria-expanded", "true");
+    }
+    function marcar(i) {
+      activo = i;
+      Array.prototype.forEach.call(ul.children, function (li, j) { li.classList.toggle("activo", j === i); li.setAttribute("aria-selected", j === i ? "true" : "false"); });
+      if (i >= 0) inp.setAttribute("aria-activedescendant", "cta-ciu-" + i); else inp.removeAttribute("aria-activedescendant");
+    }
+    inp.addEventListener("input", function () { elegida = ""; bloquePais.hidden = true; pintar(); });
+    inp.addEventListener("focus", function () { if (inp.value && !elegida) pintar(); });
+    inp.addEventListener("keydown", function (e) {
+      if (ul.hidden) return;
+      if (e.key === "ArrowDown") { e.preventDefault(); marcar(Math.min(activo + 1, vistas.length - 1)); }
+      else if (e.key === "ArrowUp") { e.preventDefault(); marcar(Math.max(activo - 1, 0)); }
+      else if (e.key === "Enter" && activo >= 0) { e.preventDefault(); elegir(vistas[activo]); }
+      else if (e.key === "Escape") { ul.hidden = true; inp.setAttribute("aria-expanded", "false"); }
+    });
+    ul.addEventListener("mousedown", function (e) {
+      var li = e.target.closest("li"); if (!li) return;
+      e.preventDefault(); elegir(vistas[Number(li.getAttribute("data-i"))]);
+    });
+    inp.addEventListener("blur", function () {
+      setTimeout(function () {
+        ul.hidden = true; inp.setAttribute("aria-expanded", "false");
+        if (!elegida) {           // escrita completa sin elegirla de la lista: se acepta si coincide con un municipio
+          var q = sinTildes(inp.value), m = lista.filter(function (x) { return sinTildes(x) === q || sinTildes(x.split(",")[0]) === q; });
+          if (m.length === 1) elegir(m[0]); else if (q === sinTildes(OTRO_PAIS)) elegir(OTRO_PAIS);
+        }
+      }, 120);
+    });
+    return { valor: function () { return elegida; }, pais: function () { return elegida === OTRO_PAIS ? pais.value.trim().replace(/\s+/g, " ") : ""; } };
+  }
+
   function bienvenida() {
     obligatorio = false;
     var caja = marco('<div class="cta-cab cta-ok"><h2 id="cta-tit">¡Listo, ' + esc((cuenta && cuenta.nombre || "").split(" ")[0]) + "!</h2>" +
-      '<p class="cta-lead">Tu cuenta Freemium quedó activa. Ya puedes seguir consultando sin interrupciones.</p></div>' +
+      '<p class="cta-lead">' + (SITIO === "premium" && (!cuenta || cuenta.plan !== "premium")
+        ? "Tu cuenta quedó activa. Mientras activamos tu plan premium, la consulta sigue en la versión gratuita de E&amp;P."
+        : CFG.marca === "ep" ? "Tu cuenta quedó activa. Ya puedes seguir consultando sin interrupciones."
+        : "Tu cuenta Freemium quedó activa. Ya puedes seguir consultando sin interrupciones.") + "</p></div>" +
       '<button type="button" class="btn cta-prim cta-ancho cta-seguir">Seguir consultando</button>');
-    caja.querySelector(".cta-seguir").addEventListener("click", cerrar);
+    caja.querySelector(".cta-seguir").addEventListener("click", function () { obligatorio = false; cerrar(); rutear(); });
     setTimeout(function () { if (caja.isConnected) caja.querySelector(".cta-seguir").focus(); }, 30);
   }
 
@@ -448,6 +570,10 @@
       }).catch(function () {});
     }, 4000);
   }
-  if (!cuenta && num("etc_avisos") >= OBLIG && !sesionGuardada) mostrar(false);
+  if (cuenta && rutear()) return;
+  if (SITIO === "premium" && !cuenta && !sesionGuardada && !LIBRES.test(location.pathname)) {
+    ls("etc_avisos", String(Math.max(num("etc_avisos"), OBLIG)));       // la premium no tiene periodo de prueba
+    mostrar(false);
+  } else if (!cuenta && num("etc_avisos") >= OBLIG && !sesionGuardada) mostrar(false);
   iniciarReloj();
 })();

@@ -173,7 +173,7 @@ def _esc(t) -> str:
 def telegram(e: dict) -> str:
     """Mensaje del canal (HTML de Telegram)."""
     a = lambda t, u: f'<a href="{u}">{_esc(t)}</a>'
-    L = ["📘 <b>Estatuto Tributario · Novedades</b>", f"{_esc(e['fecha'])} · corte del normograma DIAN: {_esc(e['corte'])}", "",
+    L = ["📘 <b>Estatuto Tributario · Novedades</b>", _esc(e['fecha']) + (f" · corte del normograma DIAN: {_esc(e['corte'])}" if e.get('corte') else ""), "",
          f"<b>{_esc(e['frase'])}</b>"]
     for s in e["segs"]:
         L += ["", f'{s["emoji"]} <b>{a(s["titulo"], s["u"])}</b> ({s["n"]})']
@@ -208,7 +208,7 @@ def armar(d: dict, nombre: str = "", baja_url: str = "#", limites: tuple = (8, 4
         segs.append(_seg(s["k"], titulo, items, pie, sub=NOMBRE[s["k"]] != s["titulo"]))
 
     saludo = f"Hola, {E(nombre.split()[0])}:" if nombre else "Hola:"
-    preheader = f"{e['fecha']} · corte del normograma DIAN: {e['corte']}. {e['frase']}."
+    preheader = f"{e['fecha']}{' · corte del normograma DIAN: ' + e['corte'] if e.get('corte') else ''}. {e['frase']}."
     cuerpo = f"""<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>{E(asunto)}</title></head>
@@ -226,7 +226,7 @@ def armar(d: dict, nombre: str = "", baja_url: str = "#", limites: tuple = (8, 4
 </td></tr>
 <tr><td style="padding:26px 32px 4px;font:400 15px/1.6 Arial,Helvetica,sans-serif;color:#2B3542">
   <p style="margin:0 0 10px">{saludo}</p>
-  <p style="margin:0 0 6px;color:#5B6474">{E(e['fecha'])} · corte del normograma DIAN: {E(e['corte'])}</p>
+  <p style="margin:0 0 6px;color:#5B6474">{E(e['fecha'])}{' · corte del normograma DIAN: ' + E(e['corte']) if e.get('corte') else ''}</p>
   <p style="margin:0 0 4px;font-weight:700;color:#14202E">{E(e['frase'])}</p>
 </td></tr>
 {''.join(segs)}
@@ -243,7 +243,7 @@ def armar(d: dict, nombre: str = "", baja_url: str = "#", limites: tuple = (8, 4
 
     # versión de texto: el mismo mensaje del canal, con las direcciones a la vista
     plano = lambda t, u: f"{t} ({u})"
-    texto = [saludo, "", "📘 Estatuto Tributario · Novedades", f"{e['fecha']} · corte del normograma DIAN: {e['corte']}", "", e["frase"]]
+    texto = [saludo, "", "📘 Estatuto Tributario · Novedades", e['fecha'] + (f" · corte del normograma DIAN: {e['corte']}" if e.get('corte') else ""), "", e["frase"]]
     for s in e["segs"]:
         texto += ["", f"{s['emoji']} {s['titulo']} ({s['n']}): {s['u']}"]
         for it in s["items"]:

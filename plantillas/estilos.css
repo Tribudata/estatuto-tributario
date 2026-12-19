@@ -1372,3 +1372,127 @@ body{overflow-x:clip}
 /* fórmulas y gráficas del normograma (GIF con fondo blanco): en modo oscuro se muestran sobre una tarjeta clara */
 [data-tema="oscuro"] .articulo img[src*="graficas/"]{background:#fff;padding:3px;border-radius:4px}
 @media (max-width:720px){.lg-dian img{height:auto;width:min(150px,100%)}.fuentes-of li{min-width:0}.fuentes-of .lg{max-width:100%;padding:6px 4px}.lg-cc{gap:6px}.lg-cc img{height:40px}.lg-txt{padding-left:6px}.lg-txt b{font-size:9px;max-width:9em}.lg-txt small{font-size:7.5px}}
+/* ---- versión propia: recorrido de reformas de cada artículo y valor de la UVT */
+.panel-historial{background:var(--sup);border:1px solid var(--linea);border-radius:var(--r-placa);margin:0 0 22px}
+svg.graf-hist .eje{stroke:var(--linea-2);stroke-width:1.5}
+svg.graf-hist .tic{stroke:var(--linea-2)}
+svg.graf-hist .ev{stroke-width:2;fill:var(--sup)}
+svg.graf-hist .ev-origen{stroke:var(--tenue);fill:var(--tenue)}
+svg.graf-hist .ev-mod{stroke:var(--azul);fill:var(--azul)}
+svg.graf-hist .ev-inx{stroke:var(--der);fill:var(--sup)}
+svg.graf-hist .ev-der{stroke:var(--der);fill:var(--der)}
+.leyenda i.ev-ley{border-width:2px}
+.leyenda i.ev-origen{border-color:var(--tenue);background:var(--tenue)}
+.leyenda i.ev-mod{border-color:var(--azul);background:var(--azul)}
+.leyenda i.ev-inx{border-color:var(--der)}
+.leyenda i.ev-der{border-color:var(--der);background:var(--der)}
+.hist-lista{padding:0 22px 16px}
+.hist-lista summary{cursor:pointer;font-size:13.5px;font-weight:500;color:var(--azul);list-style:none}
+.hist-lista summary::-webkit-details-marker{display:none}
+.hist-lista summary::before{content:"+";display:inline-block;width:16px;font-weight:600}
+.hist-lista[open] summary::before{content:"−"}
+.hist-lista ol{list-style:none;margin:10px 0 0;padding:0;border-left:2px solid var(--linea);font-size:14px}
+.ev-li{display:flex;gap:14px;padding:5px 0 5px 14px;position:relative;color:var(--suave)}
+.ev-li::before{content:"";position:absolute;left:-6px;top:11px;width:10px;height:10px;border-radius:50%;background:var(--azul)}
+.ev-li-origen::before{background:var(--tenue)}
+.ev-li-inx::before{background:var(--sup);border:2px solid var(--der);width:6px;height:6px}
+.ev-li-der::before{background:var(--der)}
+.ev-li b{font-variant-numeric:tabular-nums;color:var(--texto);min-width:3em}
+svg.graf-uvt .barra{fill:var(--azul);opacity:.75}
+svg.graf-uvt .barra-ult{fill:var(--oro-2);opacity:1}
+svg.graf-uvt .val-ult{font-weight:600;fill:var(--texto)}
+.formula-pendiente{display:inline-block;padding:2px 8px;border:1px dashed var(--linea-2);border-radius:6px;font-size:13px;color:var(--tenue)}
+/* ---- reporte privado de diferencias con la versión propia */
+.diferencias .dif-doc{margin:28px 0}
+.diferencias .dif-doc h2{font:500 22px/1.2 var(--serif)}
+.dif-art{border:1px solid var(--linea);border-radius:10px;margin:8px 0;background:var(--sup)}
+.dif-art summary{cursor:pointer;padding:10px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.dif-est{font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--acento-fondo,#E6EDF6);color:var(--azul)}
+.dif-nuevo{background:#E3F0E8;color:#24704F}.dif-retirado,.dif-editado{background:#F6E4E1;color:#A3392F}
+.dif-cmd{padding:0 14px;font-size:13px;color:var(--suave)}
+.dif-texto{padding:6px 14px 14px;font-size:14.5px;line-height:1.6}
+.dif-texto del{background:#F6E4E1;color:#A3392F}.dif-texto ins{background:#E3F0E8;color:#24704F;text-decoration:none}
+.dif-ok{padding:18px;border:1px solid var(--linea);border-radius:10px;background:var(--sup)}
+
+/* versión completa en el sitio privado: franja con el enlace al reporte de diferencias */
+.aviso-privado{display:flex;gap:14px;justify-content:center;align-items:center;flex-wrap:wrap;padding:8px 16px;background:#FFF6E0;color:#6B4E00;font-size:14px;border-bottom:1px solid #F0DCA0}
+.aviso-privado span{font-weight:700}
+.aviso-privado a{color:#6B4E00}
+[data-tema="oscuro"] .aviso-privado{background:#2A2414;color:#F3D98A;border-color:#4A3E1C}
+[data-tema="oscuro"] .aviso-privado a{color:#F3D98A}
+
+/* fórmulas, tablas y gráficas transcritas como texto propio (contenido/formulas/) */
+.formula{display:block;margin:16px 0;padding:14px 18px;background:var(--sup-2);border-left:3px solid var(--acento);border-radius:0 var(--r-ctrl,8px) var(--r-ctrl,8px) 0;
+  font-family:"Cambria Math","STIX Two Math","Latin Modern Math","Times New Roman",serif;font-style:italic;font-size:1.08em;line-height:1.5;text-align:center;overflow-x:auto;color:var(--tinta)}
+.formula-in{font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;font-style:italic;white-space:nowrap}
+.formula sub,.formula-in sub,.formula-pasos sub{font-size:.68em;font-style:normal}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .25em}
+.frac>span{padding:.05em .35em}
+.frac>span:first-child{border-bottom:1.5px solid currentColor}
+.formula-bloque{margin:14px 0;padding:12px 18px;background:var(--sup-2);border-left:3px solid var(--acento);border-radius:0 8px 8px 0}
+.formula-bloque p{margin:.35em 0}
+.formula-pasos{padding-left:1.6em;font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;line-height:1.7}
+table.tabla-propia{border-collapse:collapse;margin:16px 0;width:100%;font-size:.95em}
+table.tabla-propia th,table.tabla-propia td{border:1px solid var(--linea-2);padding:7px 10px;vertical-align:top;text-align:left}
+table.tabla-propia th{background:var(--sup-2);font-weight:700;text-align:center;vertical-align:middle}
+table.tabla-propia td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+figure.grafica-propia{margin:16px 0;max-width:460px}
+figure.grafica-propia svg{width:100%;height:auto;font:12px var(--sans);fill:var(--tinta)}
+figure.grafica-propia .ejes line{stroke:var(--tinta);stroke-width:1.4}
+figure.grafica-propia .ejes path{fill:var(--tinta)}
+figure.grafica-propia .marcas line{stroke:var(--tinta)}
+figure.grafica-propia .marcas text,figure.grafica-propia .et{fill:var(--suave);font-size:12px}
+figure.grafica-propia .tit{fill:var(--tinta);font-weight:600;font-size:12.5px}
+figure.grafica-propia .serie{fill:none;stroke:var(--acento);stroke-width:3;stroke-linejoin:round}
+figure.grafica-propia .guia{stroke:var(--suave);stroke-dasharray:4 4;stroke-width:1}
+
+/* versión propia: referencias y anotaciones al final de cada artículo */
+.menu-final{margin:34px 0 10px;padding-top:22px;border-top:2px solid var(--linea)}
+.menu-final-t{font:600 1.25rem/1.2 var(--serif);color:var(--titulo);margin:0 0 14px}
+.menu-final details.desp{margin:0 0 8px}
+.menu-final .sec-vacia{color:var(--tenue);font-size:.95em;margin:.2em 0}
+.menu-final svg.candado{width:15px;height:15px;margin-left:8px;vertical-align:-2px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.7}
+.menu-final .aviso-premium{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:.3em 0;font-size:1rem}
+.menu-final .aviso-premium svg.candado{margin:0;width:18px;height:18px;opacity:1;color:var(--acento)}
+.menu-final .aviso-premium b{color:var(--titulo)}
+.menu-final .aviso-premium .btn{margin-left:auto}
+@media print{.menu-final .desp-bloqueada{display:none}}
+
+/* registro: ciudad con lista filtrada al escribir */
+.cta-ac{position:relative}
+.cta-ac-lista{position:absolute;z-index:5;left:0;right:0;top:calc(100% + 4px);margin:0;padding:4px;list-style:none;background:var(--sup);border:1px solid var(--linea-2);border-radius:11px;box-shadow:0 10px 30px -12px rgba(10,26,51,.35);max-height:260px;overflow:auto}
+.cta-ac-lista li{padding:8px 10px;border-radius:8px;cursor:pointer;font-size:14.5px;color:var(--tinta)}
+.cta-ac-lista li:hover,.cta-ac-lista li.activo{background:var(--hover)}
+.cta-ac-lista li.cta-ac-otro{border-top:1px solid var(--linea);margin-top:4px;color:var(--acento);font-weight:600}
+
+/* UVT: valor en cada barra e histórico con su resolución */
+svg.graf-uvt .val-barra{fill:#fff;font-size:9.5px;font-weight:600;font-variant-numeric:tabular-nums}
+svg.graf-uvt .barra-ult+.val-barra{fill:#1A2433}
+.uvt-hist-t{font:600 1.02rem var(--serif);color:var(--titulo);margin:18px 0 8px}
+.uvt-hist{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+table.tabla-uvt{width:100%;border-collapse:separate;border-spacing:0;font-size:13.5px;border:1px solid var(--linea);border-radius:12px;overflow:hidden;background:var(--sup)}
+table.tabla-uvt th,table.tabla-uvt td{padding:8px 12px;text-align:left;vertical-align:middle;white-space:nowrap}
+table.tabla-uvt thead th{background:var(--navy,#0B1E3F);color:#fff;font-size:11.5px;font-weight:700;letter-spacing:.02em}
+table.tabla-uvt tbody tr:nth-child(even) td{background:var(--sup-2)}
+table.tabla-uvt tbody tr:hover td{background:var(--hover)}
+table.tabla-uvt tbody td{border-top:1px solid var(--linea)}
+table.tabla-uvt td:first-child{font-weight:700;color:var(--titulo);font-variant-numeric:tabular-nums}
+table.tabla-uvt td.num{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;color:var(--titulo)}
+table.tabla-uvt tr.uvt-actual td{background:color-mix(in srgb,var(--oro,#C9A45C) 16%,var(--sup))}
+table.tabla-uvt tr.uvt-actual td:first-child{box-shadow:inset 3px 0 0 var(--oro,#C9A45C)}
+@media (max-width:760px){.uvt-hist{grid-template-columns:1fr}svg.graf-uvt .anio-impar{display:none}}
+
+/* recorrido de la tarifa de otros artículos */
+.leyenda i.ley-o{border-color:var(--tenue)}
+.nota-tarifa{font-size:13.5px;color:var(--suave);margin:-6px 0 0;padding:0 22px 18px;max-width:80ch}
+.panel-uvt .uvt-hist-t{padding:0 22px}
+.panel-uvt .uvt-hist{padding:0 22px 18px}
+table.tabla-uvt th:first-child{width:58px}
+table.tabla-uvt th:last-child{width:80px;text-align:right}
+/* todos los títulos del menú en azul oscuro (sin el color de cada tipo de desplegable) */
+.menu-final details.desp{--c:#14336B}
+[data-tema="oscuro"] .menu-final details.desp{--c:#9CC3FF}
+.menu-final details.desp>summary,.menu-final .desp-bloqueada summary{color:var(--c)}
+.menu-final-t{color:#14336B}
+[data-tema="oscuro"] .menu-final-t{color:#9CC3FF}
+.marca-ep .menu-final-t{color:#042F66}

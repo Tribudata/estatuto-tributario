@@ -1053,7 +1053,8 @@
     $$(":scope > details.desp, .cuerpo-norma details.desp", art).forEach(function (d, i) {
       var et = $(".desp-et", d); if (!et) return;
       var c = $(".cuenta", et);
-      var t = et.textContent.replace(/^⇄\s*/, "").replace(c ? c.textContent : "", "").replace(/[:\s]+$/, "").trim();
+      var sinCuenta = et.cloneNode(true); $$(".cuenta", sinCuenta).forEach(function (x) { x.remove(); });   // el número no se borra de la fecha (p. ej. «2016»)
+      var t = sinCuenta.textContent.replace(/^⇄\s*/, "").replace(/[:\s]+$/, "").trim();
       if (!d.id) d.id = "sec-" + (i + 1);
       secciones.push({ el: d, t: t, n: c ? c.textContent : "", tipo: d.getAttribute("data-tipo") });
     });

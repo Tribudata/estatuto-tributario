@@ -115,7 +115,7 @@ def datos_correo(entradas: list[dict]) -> dict:
     for e in sorted(entradas, key=lambda x: x["fecha"]):
         # los artículos cuyo único cambio fue de formato en el normograma no se anuncian
         slug = slug_fecha(e["fecha"])
-        det = leer(DATA / "cambios_detalle" / f"{slug}.json", {})
+        det = leer(DATA / ("cambios_detalle_propio" if e.get("propio") else "cambios_detalle") / f"{slug}.json", {})
         e = dict(e, modificados=[i for i in e.get("modificados", []) if det.get(i, {"sin_detalle": True})])
         for i in e.get("nuevos", []) + e.get("modificados", []) + e.get("doctrina_ids", []) + e.get("jurisprudencia_ids", []) + e.get("ctcp_ids", []):
             anclas[i] = slug
@@ -301,7 +301,10 @@ def main():
     cfg = leer(DATA / "cuenta.json", {})
     remitente = (cfg.get("correo_nombre") or "Tribudata.co", cfg.get("correo_remitente") or "tribudata@tribudata.co")
     maximo = int(cfg.get("correo_max_diario") or 250)
-    cambios = leer(DATA / "cambios.json", [])
+    # la versión publicada es la propia: se anuncian los cambios que el dueño aplicó a su texto y las novedades
+    # automáticas de doctrina, Consejo de Estado y CTCP (ver scripts/contenido.py)
+    import contenido
+    cambios = contenido.cambios_premium()
     estado = leer(ESTADO, {})
     hoy = datetime.now(BOGOTA).strftime("%Y-%m-%d")
     if a.telegram:

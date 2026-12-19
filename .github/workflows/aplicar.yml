@@ -1,0 +1,65 @@
+name: Aplicar cambios a la versión propia
+
+# Lleva a contenido/ (su versión propia) los cambios del texto oficial que muestra el reporte privado de diferencias.
+# Solo lo que se aplica aquí se publica en la versión premium y gratuita y se anuncia por correo y Telegram.
+on:
+  workflow_dispatch:
+    inputs:
+      articulos:
+        description: "Artículos a aplicar, separados por coma (240, dur:1.2.1.1.2, r227:1.1.1.4) o «todos»"
+        type: string
+        required: true
+      registrar:
+        description: "Anunciar como novedad una edición que usted hizo a mano en contenido/ (en lugar de aplicar el texto oficial)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: estatuto-tributario
+  cancel-in-progress: false
+
+jobs:
+  aplicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Aplicar
+        env:
+          ARTICULOS: ${{ inputs.articulos }}
+        run: |
+          python scripts/aplicar_cambio.py --listar
+          if [ "$(echo "$ARTICULOS" | tr '[:upper:]' '[:lower:]' | xargs)" = "todos" ]; then
+            python scripts/aplicar_cambio.py --todos
+          else
+            python scripts/aplicar_cambio.py ${{ inputs.registrar && '--registrar' || '' }} $(echo "$ARTICULOS" | tr ',;' '  ')
+          fi
+
+      - name: Guardar en el repositorio
+        id: guardar
+        run: |
+          git config user.name "tribudata-bot"
+          git config user.email "actions@users.noreply.github.com"
+          for f in contenido data/cambios_propios.json data/cambios_detalle_propio; do [ -e "$f" ] && git add "$f"; done
+          if git diff --cached --quiet; then echo "Nada que guardar"; echo "hay=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -m "Versión propia: ${{ inputs.registrar && 'edición registrada' || 'cambios aplicados' }} (${{ inputs.articulos }})"
+          git pull --rebase --autostash -q && git push
+          echo "hay=true" >> "$GITHUB_OUTPUT"
+
+      - name: Publicar
+        # un push hecho por el robot no dispara otros flujos; se lanza la publicación a mano
+        if: steps.guardar.outputs.hay == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run actualizar.yml --ref main

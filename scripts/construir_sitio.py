@@ -40,12 +40,20 @@ MARCA = "Tribudata.co"
 ap = argparse.ArgumentParser()
 ap.add_argument("--base-url", default="https://estatuto.tribudata.co/")
 ap.add_argument("--salida", default=str(RAIZ / "site"))
+ap.add_argument("--perfil", choices=["completo", "premium", "gratuito"], default="completo",
+                help="completo: todo el material del normograma (uso privado); premium: versión propia de Tribudata.co; "
+                     "gratuito: versión propia de E&P (texto y concordancia con el DUR 1625)")
 ARGS, _ = ap.parse_known_args()
+PERFIL = ARGS.perfil
+PROPIO = PERFIL != "completo"      # texto de contenido/ y nada del editor del normograma
+GRATIS = PERFIL == "gratuito"
 SITE = Path(ARGS.salida)
 BASE_URL = ARGS.base_url.rstrip("/") + "/"
 E = H.escape
 
-DOCINFO = {k: dict(v, fin=("disposiciones-finales.html" if k == "et" else v["pre"])) for k, v in DOCUMENTOS.items()}
+DOCINFO = {k: dict(v, fin=("disposiciones-finales.html" if k == "et" else v["pre"])) for k, v in DOCUMENTOS.items()
+           if not (GRATIS and k == "r227")}      # la gratuita lleva el Estatuto y el DUR 1625
+HECHOS = {}        # versión propia: hechos de vigencia de cada artículo, tomados antes de quitar las notas del normograma
 DOCS, ANCLAS, ARTS, REL = {}, {}, {}, {}
 TIPOREL = {}        # (artículo de menor rango, artículo de mayor rango) -> reglamenta | cita | concordancia
 REFS, CITADO = {}, {}   # remisiones dentro de la misma norma: id -> [ids a los que remite] / [ids que lo citan]
@@ -126,6 +134,8 @@ def sin_notas(t: str) -> str:
 
 
 def titulo_bonito(t: str) -> str:
+    if PROPIO:      # la versión propia no lleva las llamadas del editor del normograma en los títulos
+        return re.sub(r"\s*&lt;.*?&gt;", "", E(t)).strip()
     return re.sub(r"&lt;(.*?)&gt;", r'<span class="nota-ed">&lt;\1&gt;</span>', E(t))
 
 
@@ -177,6 +187,7 @@ def resolver(fr: str, prefijo: str, graf: set, doc_actual: str) -> str:
 
 # ------------------------------------------------------------------ plantilla
 import diseno  # noqa: E402  (piezas visuales del diseño 2026)
+diseno.NORMAS, diseno.CON_MTC, diseno.CON_CORTE = tuple(DOCINFO), not PROPIO, not PROPIO
 FUENTES = diseno.FUENTES
 LOGO = diseno.LOGO
 FAVICON = diseno.FAVICON
@@ -603,7 +614,13 @@ button:disabled{{opacity:.6;cursor:progress}}a{{color:#1D6FA3}}[data-tema="oscur
 
 CUENTA = _cuenta_cfg()
 CUENTA_ACTIVA = bool(CUENTA.get("supabase_url") and CUENTA.get("supabase_clave_publica")) or bool(CUENTA.get("demo"))
-CUENTA_JS = json.dumps(CUENTA, ensure_ascii=False, separators=(",", ":"))
+if os.environ.get("ET_SITIO_PRIVADO") and PERFIL == "completo":     # el sitio privado (Cloudflare Access) no pide registro
+    CUENTA_ACTIVA = False
+# cada versión sabe cuál es y dónde está la otra: al ingresar, cada usuario queda en la versión de su plan
+URL_PREMIUM = (os.environ.get("ET_URL_PREMIUM") or "https://estatuto.tribudata.co/").rstrip("/") + "/"
+URL_GRATUITO = (os.environ.get("ET_URL_GRATUITO") or "https://estatuto.estudioypracticataci.com/").rstrip("/") + "/"
+CUENTA_JS = json.dumps(dict(CUENTA, **({"sitio": PERFIL, "url_premium": URL_PREMIUM, "url_gratuito": URL_GRATUITO} if PROPIO else {}),
+                            **({"marca": "ep", "logo_ep": diseno.logo_ep()} if GRATIS else {})), ensure_ascii=False, separators=(",", ":"))
 
 
 def _tg_nov() -> str:
@@ -719,7 +736,7 @@ def detalle_enlazado(det: dict) -> dict:
     out = {}
     for aid, d in det.items():
         d = dict(d)
-        if d.get("notas"):
+        if d.get("notas") and not GRATIS:
             d["notas"] = {k: [x[:2] + ([f] if (f := enlazar_nota(x[1])) else []) for x in v] for k, v in d["notas"].items()}
         out[aid] = d
     return out
@@ -808,8 +825,8 @@ def bitacora_entrada(c: dict, abierta: bool = False) -> str:
     def art_li(i, tipo):
         if i not in ARTS:
             return f"<li>{E(i)}</li>"
-        cab = (f'<a href="{ruta(i)}"><b>{E(etiqueta_art(ARTS[i]))}</b></a>'
-               f'<span class="tema">{E(oracion(ARTS[i]["epigrafe"])[:120])}</span>')
+        cab = ((f'<b>{E(etiqueta_art(ARTS[i]))}</b>' if GRATIS else f'<a href="{ruta(i)}"><b>{E(etiqueta_art(ARTS[i]))}</b></a>')
+               + f'<span class="tema">{E(oracion(ARTS[i]["epigrafe"])[:120])}</span>')
         if tipo == "mod" and i in det:
             return (f'<li class="art-li" id="n-{slug}-{E(i)}"><details class="art-dif" data-f="{slug}" data-id="{E(i)}"><summary>'
                     f'<span class="art-enc">{cab}</span><span class="dif-tipo">{E(etiqueta_cambio(det[i]))}</span>'
@@ -875,7 +892,7 @@ def bitacora_entrada(c: dict, abierta: bool = False) -> str:
     return (f'<details class="cambio" id="n-{slug}"{" open" if abierta else ""}><summary>'
             f'<span class="cambio-txt"><span class="cambio-fecha">{E(fecha_bitacora(c.get("fecha", "")))}</span>'
             f'<span class="cambio-res">{E(frase[:1].upper() + frase[1:])}</span>'
-            f'<span class="cambio-corte">Corte del normograma: {E(c.get("corte", ""))}</span></span>'
+            + (f'<span class="cambio-corte">Corte del normograma: {E(c.get("corte", ""))}</span>' if c.get("corte") and not PROPIO else "") + '</span>'
             f'<span class="cambio-mas" aria-hidden="true"></span></summary>'
             f'<div class="cambio-det">{"".join(segs) or "<p>Sin detalle registrado.</p>"}</div></details>')
 
@@ -912,6 +929,8 @@ MTC_PIE = ("<p><b>Marco Técnico Contable:</b> Ley 1314 de 2009 y Decreto 2420 d
 
 def pagina(titulo, desc, cuerpo, prefijo, canonical, clase="", extra_head="", doc="et", meta=None, lateral=None):
     corte = E(meta["corte_normograma"]) if meta else ""
+    if GRATIS:      # la versión gratuita lleva la marca de E&P en el título de la pestaña
+        titulo = re.sub(r"\s*[|—]\s*Tribudata\.co$", "", titulo) + " | E&P Estudio y Práctica TACI"
     if lateral:     # índice propio de la página (p. ej. la política de datos): títulos enlazados, sin el árbol ni la búsqueda del Estatuto
         aside = f"""  <aside id="lateral" class="lateral lateral-doc" aria-label="{E(lateral[0])}: contenido">
     <div class="lateral-cab"><span>{E(lateral[0])}</span></div>
@@ -928,47 +947,47 @@ def pagina(titulo, desc, cuerpo, prefijo, canonical, clase="", extra_head="", do
     <nav id="arbol" class="arbol-lateral"><p class="cargando">Cargando índice…</p></nav>
   </aside>"""
     return f"""<!DOCTYPE html>
-<html lang="es">
+<html lang="es"{' class="marca-ep"' if GRATIS else ''}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(titulo)}</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{E(canonical)}">
-<meta property="og:site_name" content="{MARCA}">
+<meta property="og:site_name" content="{'E&amp;P Estudio y Práctica TACI' if GRATIS else MARCA}">
 <meta property="og:title" content="{E(titulo)}">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{E(canonical)}">
-{FUENTES.format(p=prefijo)}
-<link rel="icon" href="{FAVICON}">
+{FUENTES.format(p=prefijo) if not GRATIS else diseno.FUENTES_EP.format(p=prefijo)}
+<link rel="icon" href="{FAVICON if not GRATIS else diseno.FAVICON_EP}">
 {TEMA_HEAD}
-<link rel="stylesheet" href="{prefijo}assets/estilos.css">
+<link rel="stylesheet" href="{prefijo}assets/estilos.css">{f'<link rel="stylesheet" href="{prefijo}assets/marca-ep.css">' if GRATIS else ''}
 {extra_head}
-{INTRO_HEAD if clase == "pag-portada" else ""}
+{INTRO_HEAD if clase == "pag-portada" and not GRATIS else ""}
 </head>
 <body class="{clase}" data-prefijo="{prefijo}" data-doc="{doc}">
-{INTRO if clase == "pag-portada" else ""}
+{INTRO if clase == "pag-portada" and not GRATIS else ""}
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="barra">
   <div class="barra-in">
     <button class="btn-menu" aria-label="Abrir índice" aria-controls="lateral" aria-expanded="false"><span></span><span></span><span></span></button>
-    <a class="marca" href="{prefijo}index.html">{LOGO}<span class="marca-txt"><b>{MARCA}</b><small class="lema">Analytics and Taxes</small></span></a>
+    {diseno.marca_ep(prefijo) if GRATIS else f'<a class="marca" href="{prefijo}index.html">{LOGO}<span class="marca-txt"><b>{MARCA}</b><small class="lema">Analytics and Taxes</small></span></a>'}
     {diseno.menu(prefijo, NOV)}
     <form class="buscador-barra" action="{prefijo}index.html" method="get" role="search" autocomplete="off">
       <input type="search" name="q" placeholder="Buscar artículo, concepto o tema" aria-label="Buscar en el Estatuto Tributario, el Decreto 1625, la Resolución 227, la doctrina DIAN, el Consejo de Estado y el CTCP" aria-autocomplete="list">
     </form>
-    <div class="barra-acc">{diseno.VOLVER}{BTN_TEMA}{'<span class="cuenta-barra"></span>' if CUENTA_ACTIVA else ''}
+    <div class="barra-acc">{diseno.VOLVER_EP if GRATIS else diseno.VOLVER}{BTN_TEMA}{'<span class="cuenta-barra"></span>' if CUENTA_ACTIVA else ''}
     <a class="btn-inicio" href="{prefijo}index.html" title="Volver al inicio">{CASA}<span>Inicio</span></a></div>
   </div>
 </header>
-<div class="marco">
+{AVISO_PRIVADO[0].format(p=prefijo) if AVISO_PRIVADO else ""}<div class="marco">
 {aside}
   <main id="contenido" class="principal">
 {cuerpo}
   </main>
 </div>
-{diseno.pie(prefijo, meta["corte_normograma"] if meta else "", TG_URL, CUENTA_ACTIVA, MTC_PIE if clase == "pag-mtc" else "")}
+{diseno.pie_ep(prefijo, CUENTA_ACTIVA) if GRATIS else diseno.pie(prefijo, meta["corte_normograma"] if meta else "", TG_URL, CUENTA_ACTIVA, MTC_PIE if clase == "pag-mtc" else "")}
 {diseno.NOV_JS}
 <script>window.ETC_DOCS={DOCS_JS};</script>
 <script src="{prefijo}assets/app.js" defer></script>{f'<script>window.ETC_CUENTA_CFG={CUENTA_JS};</script><script src="{prefijo}assets/cuenta.js" defer></script>' if CUENTA_ACTIVA else ''}
@@ -1028,12 +1047,12 @@ def tipo_rel(x: str, y: str) -> str:
     return TIPOREL.get((bajo, alto), "concordancia")
 
 
-def bloque_concordia(a, prefijo):
+def bloque_concordia(a, prefijo, solo=None):
     doc = doc_de(a["id"])
     out = []
     for otro in DOCINFO:
         lista = REL.get(a["id"], {}).get(otro, [])
-        if otro == doc or not lista:
+        if otro == doc or not lista or (solo and otro != solo):
             continue
         verbo = "Reglamentación en" if doc == "et" else "Concordancia con"
         titulo = f'{verbo} {E(DOCINFO[otro]["con_articulo"])} <span class="cuenta">{len(lista)}</span>'
@@ -1060,6 +1079,87 @@ def bloque_concordia(a, prefijo):
                    f'<div class="desp-cont">{ayuda}<ul class="lista-concordia">{"".join(items)}</ul></div></details>')
     return "\n".join(out)
 
+
+
+# ------------------------------------------------------------------ menú final de la versión propia
+SECCIONES_PROPIAS = [("comentarios", "Comentarios y Definiciones"), ("ilustraciones", "Ilustraciones"),
+                     ("anteriores", "Referencia a Disposiciones Anteriores"), ("bibliografia", "Referencias Bibliográficas"),
+                     ("anexos", "Anexos"), ("relacionada", "Disposición Relacionada - No Incorporada al Estatuto"),
+                     ("notas", "Notas del Autor")]
+NOMBRE_REF = {"et": "Referencias al Estatuto Tributario", "dur": "Referencias al DUR 1625 de 2016",
+              "r227": "Referencias a Resolución Única DIAN 227 de 2025"}
+CANDADO = ('<svg class="candado" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/>'
+           '<path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>')
+ANOT = {}
+
+
+def _rotular(bloque: str, rotulo: str) -> str:
+    """Cambia el rótulo de un desplegable existente y conserva su número."""
+    m = re.search(r'<span class="cuenta">([^<]*)</span>', bloque)
+    cuenta = f' <span class="cuenta">{m.group(1)}</span>' if m else ""
+    return re.sub(r'<span class="desp-et">.*?</summary>', f'<span class="desp-et">{E(rotulo)}{cuenta}</span></summary>', bloque, count=1, flags=re.S)
+
+
+def anotaciones_propias(aid: str) -> dict:
+    """Secciones escritas por el autor en contenido/anotaciones/<doc>/<n>.md (encabezados «## Nombre de la sección»)."""
+    if aid in ANOT:
+        return ANOT[aid]
+    import contenido
+    doc = doc_de(aid)
+    f = contenido.CONT / "anotaciones" / doc / f'{aid[len(DOCINFO[doc]["prefijo"]):]}.md'
+    out = {}
+    if f.exists():
+        _meta, cuerpo = contenido.leer_md(f)
+        claves = {norm(t): k for k, t in SECCIONES_PROPIAS}
+        partes = re.split(r"^##\s+(.+?)\s*$", cuerpo, flags=re.M)
+        for i in range(1, len(partes) - 1, 2):
+            k = claves.get(norm(partes[i]))
+            if k and partes[i + 1].strip():
+                out[k] = contenido.a_html(partes[i + 1].strip())
+    ANOT[aid] = out
+    return out
+
+
+def _desp_final(clave: str, rotulo: str, cuerpo: str, cuenta: str = "", bloqueado: bool = False) -> str:
+    c = f' <span class="cuenta">{cuenta}</span>' if cuenta else ""
+    return (f'<details class="desp desp-final{" desp-bloqueada" if bloqueado else ""}" data-tipo="final-{clave}">'
+            f'<summary><span class="desp-et">{E(rotulo)}{c}{CANDADO if bloqueado else ""}</span></summary>'
+            f'<div class="desp-cont">{cuerpo}</div></details>')
+
+
+def menu_final(a, doc) -> str:
+    """Referencias y anotaciones al final de cada artículo. En la gratuita solo se abre la concordancia Estatuto ↔ DUR 1625;
+    las demás secciones muestran «Disponible en la Versión Premium»."""
+    premium = (f'<p class="aviso-premium">{CANDADO}<b>Disponible en la Versión Premium</b>'
+               f'<a class="btn btn-sec" href="{E(URL_PREMIUM)}">Conocer la versión premium</a></p>')
+    vacio = '<p class="sec-vacia">Esta sección está en preparación.</p>'
+    otros = [d for d in ("et", "dur", "r227") if d != doc]
+    items = []
+    if GRATIS:
+        items.append(_desp_final("jur", "Referencias a Sentencias del Consejo de Estado", premium, bloqueado=True))
+        items.append(_desp_final("doc", "Referencias a Conceptos y Oficios DIAN", premium, bloqueado=True))
+        for o in otros:
+            b = bloque_concordia(a, "../", solo=o) if o in DOCINFO else ""
+            items.append(_rotular(b, NOMBRE_REF[o]) if b else
+                         _desp_final(o, NOMBRE_REF[o], premium if o == "r227" else '<p class="sec-vacia">Sin artículos relacionados.</p>',
+                                     bloqueado=o == "r227"))
+        items.append(_desp_final("contable", "Concordancia Contable", premium, bloqueado=True))
+        items += [_desp_final(k, t, premium, bloqueado=True) for k, t in SECCIONES_PROPIAS]
+    else:
+        bj, bd, bc = bloque_jurisprudencia(a), bloque_doctrina(a, "../"), bloque_ctcp(a)
+        items.append(_rotular(bj, "Referencias a Sentencias del Consejo de Estado") if bj else
+                     _desp_final("jur", "Referencias a Sentencias del Consejo de Estado", '<p class="sec-vacia">Ninguna sentencia del Consejo de Estado lo cita todavía.</p>'))
+        items.append(_rotular(bd, "Referencias a Conceptos y Oficios DIAN") if bd else
+                     _desp_final("doc", "Referencias a Conceptos y Oficios DIAN", '<p class="sec-vacia">Ningún concepto u oficio DIAN lo cita todavía.</p>'))
+        for o in otros:
+            b = bloque_concordia(a, "../", solo=o)
+            items.append(_rotular(b, NOMBRE_REF[o]) if b else _desp_final(o, NOMBRE_REF[o], '<p class="sec-vacia">Sin artículos relacionados.</p>'))
+        items.append(_rotular(bc, "Concordancia Contable") if bc else
+                     _desp_final("contable", "Concordancia Contable", '<p class="sec-vacia">Sin conceptos del CTCP ni normas contables relacionadas todavía.</p>'))
+        propias = anotaciones_propias(a["id"])
+        items += [_desp_final(k, t, propias.get(k) or vacio) for k, t in SECCIONES_PROPIAS]
+    return (f'<section class="menu-final" id="referencias" data-toc="Referencias y anotaciones" aria-labelledby="mf-{a["id"]}">'
+            f'<h2 class="menu-final-t" id="mf-{a["id"]}">Referencias y anotaciones</h2>{"".join(items)}</section>')
 
 def lista_refs(ids, prefijo, tope=80):
     """Lista compacta de artículos (vista rápida al hacer clic)."""
@@ -1089,6 +1189,8 @@ def panel_cifras(a, prefijo) -> str:
             donde = {"et": "artículos del Estatuto", "dur": "artículos del DUR 1625", "r227": "artículos de la Res. 227"}.get(otro, DOCINFO[otro]["corto"])
             filas.append((f'<a href="#" data-ir="conc-{otro}"><b>{len(lst)}</b></a>', f'{donde}{extra}'))
     nd, nj, nt = len(DOCT.get(aid, [])), len(JURA.get(aid, [])), len(CTCPA.get(aid, []))
+    if GRATIS:
+        nd = nj = nt = 0
     if nd:
         filas.append((f'<a href="#" data-ir="desp-doctrinadian"><b>{miles(nd)}</b></a>', "conceptos DIAN"))
     if nj:
@@ -1096,7 +1198,7 @@ def panel_cifras(a, prefijo) -> str:
     if nt:
         filas.append((f'<a href="#" data-ir="desp-ctcp"><b>{miles(nt)}</b></a>', "conceptos del CTCP" if nt > 1 else "concepto del CTCP"))
     cifras = "".join(f'<div class="cifra"><dt>{v}</dt><dd>{t}</dd></div>' for v, t in filas)
-    remite, citan = REFS.get(aid, []), CITADO.get(aid, [])
+    remite, citan = ([], []) if GRATIS else (REFS.get(aid, []), CITADO.get(aid, []))
     refs = ""
     if remite:
         refs += f'<details class="refs"><summary>Remite a <b>{len(remite)}</b></summary>{lista_refs(remite, prefijo)}</details>'
@@ -1380,7 +1482,7 @@ def barra_herramientas(tipos_presentes, url_dian):
     <button type="button" class="btn" data-accion="expandir">Expandir todo</button>
     <button type="button" class="btn" data-accion="contraer">Contraer todo</button>
     <button type="button" class="btn btn-sec" data-accion="copiar">Copiar enlace</button>
-    <a class="btn btn-sec" href="{E(url_dian)}" target="_blank" rel="noopener">Ver en normograma DIAN ↗</a>
+    <a class="btn btn-sec" href="{E(url_dian)}" target="_blank" rel="noopener">{"Compilación oficial DIAN" if PROPIO else "Ver en normograma DIAN"} ↗</a>
   </div>
   {f'<div class="filtros" aria-label="Mostrar desplegables">{chips}</div>' if chips else ''}
 </div>"""
@@ -1461,6 +1563,8 @@ RE_MOD = re.compile(r"(modificad|adicionad|sustituid|subrogad|derogad|reformad)\
 def modificaciones(a):
     """(número de normas que modificaron el artículo, año de la última) según sus notas de vigencia;
     no cuenta la norma que lo creó (<Artículo adicionado por …>)."""
+    if a["id"] in HECHOS:
+        return HECHOS[a["id"]]["mod"]
     cab = a["texto"][:400]
     m0 = re.search(r"<Art[íi]culo adicionado por[^>]*?(\d+[A-Z]?) de (\d{4})", cab)
     origen = (m0.group(1), m0.group(2)) if m0 else None
@@ -1478,6 +1582,8 @@ def modificaciones(a):
 
 def ultima_reforma(a) -> str:
     """Norma más reciente que modificó el artículo según sus notas de vigencia: 'Ley 2277 de 2022'."""
+    if a["id"] in HECHOS:
+        return HECHOS[a["id"]]["ult"]
     cab = a["texto"][:400]
     m0 = re.search(r"<Art[íi]culo adicionado por[^>]*?(\d+[A-Z]?) de (\d{4})", cab)
     origen = (m0.group(1), m0.group(2)) if m0 else None
@@ -1504,7 +1610,7 @@ SELLOS_EXTRA = {"240": [("der", "D. Leg. 1474/2025 · inexequible C-079-26",
 
 def sellos(a, doc) -> str:
     """Sellos de vigencia del artículo: vigente o derogado y la última norma que lo modificó."""
-    if a.get("anexo"):
+    if a.get("anexo") or GRATIS:
         return ""
     if a["derogado"]:
         h = '<span class="sello sello-der">Derogado</span>'
@@ -1571,7 +1677,239 @@ def plano_html(h: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", H.unescape(h))).strip()
 
 
+
+# ------------------------------------------------------------------ versión propia (premium y gratuita)
+ORIGEN_DOC = {"et": ("Decreto", "624", "1989"), "dur": ("Decreto", "1625", "2016"), "r227": ("Resolución DIAN", "227", "2025")}
+RE_EVENTO = re.compile(
+    r"(?:(?P<parte>art[íi]culo|incisos?|par[áa]grafos?|numerales?|literales?|apartes?|expresi[óo]n|frase|tabla)[^.;:]{0,40}?\s+)?"
+    r"(?P<acc>modificad|adicionad|adicioand|sustituid|subrogad|derogad|reformad)\w*\s+(?:t[áa]citamente\s+)?por\s+(?:el|los)\s+"
+    r"(?:art[íi]culos?|numeral|literal)\s+(?P<art>[\w.\-]{1,12}(?:\s*(?:,|y)\s*[\w.\-]{1,12}){0,3})\s+(?:de\s+la|del)\s+"
+    r"(?P<tipo>Ley|Decreto(?:\s+Legislativo|\s+Ley|\s+Extraordinario)?|Resoluci[óo]n(?:\s+DIAN)?)\s+(?P<num>\d+[A-Z]?)\s+de\s+(?P<anio>\d{4})", re.I)
+RE_FALLO = re.compile(
+    r"(?P<antes>[^.\-]{0,160}?)\b(?P<dec>INEXEQUIBLES?|SUSPENDID[OA]S?)\b[^.]{0,200}?(?:Sentencia|Auto)\s+(?P<sent>[CA]-\s?\d{1,4}-\s?\d{2,4})", re.S)
+ACCION = {"modificad": "Modificado", "adicionad": "Adicionado", "adicioand": "Adicionado", "sustituid": "Sustituido",
+          "subrogad": "Subrogado", "derogad": "Derogado", "reformad": "Modificado"}
+
+
+def historial(a) -> list:
+    """Reformas e inexequibilidades del artículo, como hechos: [{anio, tipo, texto}] ordenados por año.
+    Se toman de las notas de vigencia antes de quitarlas; la redacción es propia."""
+    doc = doc_de(a["id"])
+    ev, vistos = [], set()
+    cab = H.unescape(re.sub(r"<[^>]+>", " ", a["texto"][:500]))
+    m0 = re.search(r"<Art[íi]culo adicionado por el art[íi]culo\s+([\w.\-]+)\s+(?:de la|del)\s+(Ley|Decreto(?: Legislativo| Ley)?|Resoluci[óo]n(?: DIAN)?)\s+(\d+[A-Z]?)\s+de\s+(\d{4})", cab, re.I)
+    if m0:
+        de = "del" if m0.group(2).lower().startswith("decreto") else "de la"
+        ev.append({"anio": int(m0.group(4)), "tipo": "origen", "texto": f"Adicionado por el art. {m0.group(1)} {de} {m0.group(2)} {m0.group(3)} de {m0.group(4)}"})
+        vistos.add((m0.group(3), m0.group(4)))
+    elif not a.get("anexo"):
+        t, n, y = ORIGEN_DOC.get(doc, ("", "", ""))
+        if y:
+            ev.append({"anio": int(y), "tipo": "origen", "texto": f"Texto original · {t} {n} de {y}"})
+    for b in a["bloques"]:
+        if b["tipo"] != "seccion":
+            continue
+        t = re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", " ", b["html"])))
+        et = b["etiqueta"].lower()
+        if et.startswith("notas de vigencia"):
+            for m in RE_EVENTO.finditer(t):
+                clave = (m.group("num"), m.group("anio"), m.group("acc").lower()[:6])
+                if clave in vistos or (m.group("num"), m.group("anio")) in vistos and m.group("acc").lower().startswith("adicion"):
+                    continue
+                vistos.add(clave)
+                previo = t[max(0, m.start("acc") - 70):m.start("acc")].lower()
+                partes = re.findall(r"art[íi]culo|inciso|par[áa]grafo|numeral|literal|aparte|expresi[óo]n|frase|tabla", previo)
+                parte = (partes[-1] if partes else (m.group("parte") or "")).strip().lower()
+                parte = {"paragrafo": "parágrafo", "expresion": "expresión", "articulo": "artículo"}.get(parte, parte).rstrip("s")
+                acc = ACCION.get(m.group("acc").lower()[:9], m.group("acc").capitalize())
+                total = parte in ("", "artículo")
+                quien = "" if total else f" ({parte})"
+                tipo_n = re.sub(r"\s+", " ", m.group("tipo")).strip()
+                tipo_n = tipo_n[:1].upper() + tipo_n[1:].lower().replace("dian", "DIAN")
+                de = "del" if tipo_n.startswith("Decreto") else "de la"
+                ev.append({"anio": int(m.group("anio")), "tipo": "der" if acc == "Derogado" and total else "mod",
+                           "texto": f"{acc}{quien} por el art. {m.group('art')} {de} {tipo_n} {m.group('num')} de {m.group('anio')}"})
+        elif "jurisprudencia vigencia" in et:
+            for m in RE_FALLO.finditer(t):
+                sent = re.sub(r"\s", "", m.group("sent")).upper()
+                k = sent.split("-")
+                anio = int(k[2]) if len(k[2]) == 4 else 2000 + int(k[2]) if int(k[2]) < 50 else 1900 + int(k[2])
+                if ("fallo", sent) in vistos:
+                    continue
+                vistos.add(("fallo", sent))
+                dec = "Suspendido" if m.group("dec").upper().startswith("SUSPEND") else "Inexequible"
+                antes = m.group("antes").lower()
+                parcial = "" if re.search(r"\b(ley|decreto)\b.*declarad", antes) else " (parcial)" if re.search(r"inciso|aparte|par[áa]grafo|numeral|literal|expresi|frase|texto", antes) else ""
+                ev.append({"anio": anio, "tipo": "inx", "texto": f"{dec}{parcial} · {'Auto' if sent.startswith('A') else 'Sentencia'} {k[0]}-{k[1]} de {anio}"})
+    if a.get("derogado") and not any(e["tipo"] == "der" for e in ev):
+        ev.append({"anio": 0, "tipo": "der", "texto": "Derogado"})
+    return sorted(ev, key=lambda e: (e["anio"] or 9999, {"origen": 0, "mod": 1, "inx": 2, "der": 3}[e["tipo"]]))
+
+
+def _podar(nodos):
+    out = []
+    for n in nodos:
+        if "art" in n:
+            if n["art"] in ARTS:
+                out.append(n)
+        else:
+            h = _podar(n["hijos"])
+            if h:
+                out.append(dict(n, hijos=h))
+    return out
+
+
+def preparar_propio():
+    """Reemplaza el texto de cada artículo por el de la copia propia (contenido/) y retira todo el material del editor
+    del normograma (notas, concordancias, doctrina y jurisprudencia concordante, legislación anterior, notas de pie).
+    Antes de quitar las notas guarda los hechos de vigencia (reformas, inexequibilidades) para los sellos y el recorrido."""
+    import contenido
+    for d, info in DOCINFO.items():
+        propio = contenido.cargar_propio(d, info["prefijo"])
+        quedan = []
+        for a in DOCS[d]["articulos"]:
+            HECHOS[a["id"]] = {"mod": modificaciones(a), "ult": ultima_reforma(a), "hist": historial(a)}
+            p = propio.get(a["id"])
+            if p is None:                 # aún no está en la versión propia: no se publica
+                ARTS.pop(a["id"], None)
+                continue
+            if p["meta"].get("epigrafe"):
+                a["epigrafe"] = p["meta"]["epigrafe"] or "Sin epígrafe"
+            a["bloques"] = [{"tipo": "texto", "html": p["html"]}]
+            a["texto"] = contenido.plano(p["html"])
+            a["anotaciones"] = ""
+            quedan.append(a)
+        DOCS[d]["articulos"] = quedan
+        DOCS[d]["arbol"] = _podar(DOCS[d]["arbol"])
+        DOCS[d]["notas_pie"] = ""
+        for parte in ("preliminar", "final"):
+            h = contenido.parte_propia(d, parte)
+            DOCS[d][parte] = [{"tipo": "texto", "html": h}] if h else []
+
+
+def paneles_recorrido(a, doc) -> str:
+    """Gráficas del artículo: recorrido de reformas (versión propia), tarifa del Art. 240 y valor de la UVT (Art. 868)."""
+    out = ""
+    if not PROPIO:
+        return diseno.panel_recorrido_240() if doc == "et" and a["numero"] == "240" else ""
+    if GRATIS:
+        return ""
+    if doc == "et" and a["numero"] == "240":
+        out += diseno.panel_recorrido_240(fuente="")
+    if doc == "et" and a["numero"] == "868":
+        out += diseno.panel_uvt(*serie_uvt())
+    if doc == "et":
+        out += diseno.panel_tarifa(a["numero"])
+    ev = HECHOS.get(a["id"], {}).get("hist", [])
+    if ev:
+        out += enlazar_normas(diseno.panel_historial(ev, a["id"]), "../")
+    return out
+
+
+RE_NORMA_CITA = re.compile(r"(?<![\w>])(Ley|Decreto|Resolución|Acto Legislativo) (\d[\d.]*) de (\d{4})(?![^<]*</a>)")
+
+
+def enlazar_normas(h: str, prefijo: str) -> str:
+    """Enlaza a su página propia cada «Ley N de AAAA» (o decreto, resolución) que ya la tenga, solo en el texto visible."""
+    if not NORMAS_P:
+        return h
+    hay = {(n["tipo"], n["numero"].replace(".", ""), n["anio"]): n["slug"] for n in NORMAS_P}
+    def rep(m):
+        slug = hay.get((m.group(1), m.group(2).replace(".", ""), m.group(3)))
+        return f'<a class="ref-norma" href="{prefijo}normas/{slug}.html">{m.group(0)}</a>' if slug else m.group(0)
+    partes = re.split(r"(<[^>]+>)", h)
+    return "".join(x if x.startswith("<") else RE_NORMA_CITA.sub(rep, x) for x in partes)
+
+
+def paginas_normas(meta):
+    """Páginas propias de leyes, decretos y resoluciones (versión premium) y su índice."""
+    if not NORMAS_P:
+        return
+    (SITE / "normas").mkdir(parents=True, exist_ok=True)
+    for n in NORMAS_P:
+        cab = (f'<header class="art-cab"><p class="art-num">{E(n["tipo"])}</p><h1>{E(n["titulo"])}</h1>'
+               + (f'<p class="bajada">{E(n["epigrafe"])}</p>' if n["epigrafe"] else "")
+               + (f'<p class="norma-fecha">{E(n["fecha"])}</p>' if n["fecha"] else "")
+               + (f'<p><a href="{E(n["enlace"])}" target="_blank" rel="noopener">Texto oficial ↗</a></p>' if n["enlace"] else "") + "</header>")
+        cuerpo = f'<article class="articulo norma-propia">{cab}<div class="cuerpo-norma texto-norma">{n["html"]}</div></article>'
+        (SITE / "normas" / f'{n["slug"]}.html').write_text(pagina(f'{n["nombre"]} | {MARCA}', n["epigrafe"] or n["titulo"], cuerpo, "../",
+                                                                  BASE_URL + f'normas/{n["slug"]}.html', meta=meta), encoding="utf-8")
+    grupos = {}
+    for n in sorted(NORMAS_P, key=lambda n: (n["anio"], n["numero"].zfill(6)), reverse=True):
+        grupos.setdefault(n["tipo"], []).append(n)
+    lst = "".join(f'<section class="normas-grupo"><h2>{E(t)}{"es" if t == "Ley" else "s"}</h2><ul class="lista-normas">'
+                  + "".join(f'<li><a href="{n["slug"]}.html"><b>{E(n["nombre"])}</b>{(" · " + E(n["epigrafe"])) if n["epigrafe"] else ""}</a></li>' for n in v)
+                  + "</ul></section>" for t, v in grupos.items())
+    cuerpo = (f'<article class="articulo"><header class="art-cab"><p class="art-num">Normas</p><h1>Leyes, decretos y resoluciones</h1>'
+              f'<p class="bajada">Normas que modifican o reglamentan el Estatuto Tributario, con página propia.</p></header>{lst}</article>')
+    (SITE / "normas" / "index.html").write_text(pagina(f"Leyes, decretos y resoluciones | {MARCA}", "Normas tributarias con página propia.",
+                                                       cuerpo, "../", BASE_URL + "normas/index.html", meta=meta), encoding="utf-8")
+
+
+def serie_uvt() -> tuple:
+    """Valor de la UVT por año: histórico fijo más el valor vigente que trae el artículo 1.2.1 de la Resolución 227
+    (cada año la DIAN lo sustituye con el valor del año siguiente, y la sincronización lo recoge sola), con la resolución que lo fijó."""
+    serie, normas = dict(diseno.UVT_HISTORICA), {}
+    for a in json.loads((RAIZ / "data" / "res227.json").read_text(encoding="utf-8"))["articulos"] if (RAIZ / "data" / "res227.json").exists() else []:
+        if a["numero"] == "1.2.1":
+            for m in re.finditer(r"\(\$\s?([\d.]+)\)[^.]{0,120}?(?:durante|para)\s+el\s+año\s+(\d{4})", a["texto"]):
+                anio = int(m.group(2))
+                serie[anio] = int(m.group(1).replace(".", ""))
+                r = re.search(r"sustituido por el art[íi]culo \d+ de la Resoluci[óo]n (\d+) de (\d{4})", a["texto"])
+                if r and anio not in diseno.UVT_NORMAS:
+                    normas[anio] = f"Resolución DIAN {int(r.group(1)):06d} de {r.group(2)}"
+    return sorted(serie.items()), normas
+
+
+def pagina_diferencias(meta) -> int:
+    """Versión completa (privada): reporte de diferencias entre el texto oficial vigente y la copia propia."""
+    import contenido
+    pref = {d: DOCINFO[d]["prefijo"] for d in contenido.DOCS_PROPIOS if d in DOCINFO}
+    difs = contenido.diferencias(DOCS, pref)
+    grupos = {}
+    for x in difs:
+        grupos.setdefault(x["doc"], []).append(x)
+    etq = {"modificado": "Cambió el texto oficial", "nuevo": "Artículo nuevo en el normograma", "retirado": "Ya no está en el normograma"}
+    secciones = ""
+    for d, lst in grupos.items():
+        filas = ""
+        for x in lst:
+            nombre = f'{d}:{x["numero"]}' if d != "et" else x["numero"]
+            editado = x["estado"] == "modificado" and contenido.huella(x["propio"]) != contenido.huella(x["base"])
+            filas += (f'<details class="dif-art"><summary><b>{E(DOCINFO[d]["corto"])} {E(x["numero"])}</b> {E(oracion(x["epigrafe"] or ""))}'
+                      f'<span class="dif-est dif-{x["estado"]}">{etq[x["estado"]]}</span>'
+                      + ('<span class="dif-est dif-editado">Usted ya editó este artículo</span>' if editado else "") + '</summary>'
+                      f'<p class="dif-cmd">Para llevarlo a su versión: <code>python scripts/aplicar_cambio.py {E(nombre)}</code></p>'
+                      f'<div class="dif-texto">{contenido.diff_html(x["base"], x["oficial"])}</div></details>')
+        secciones += f'<section class="dif-doc"><h2>{E(DOCINFO[d]["nombre"])} <span class="cuenta">{len(lst)}</span></h2>{filas}</section>'
+    cuerpo = f"""<article class="articulo diferencias"><header class="art-cab"><p class="art-num">Uso privado</p><h1>Diferencias con su versión</h1>
+<p class="bajada">Artículos cuyo texto oficial cambió desde la última vez que se llevó a su copia (carpeta <code>contenido/</code>). Lo tachado es el texto
+con el que se sincronizó su versión; lo resaltado, el texto oficial vigente. Aplique un cambio con <code>python scripts/aplicar_cambio.py</code>
+o desde GitHub, en Actions → «Aplicar cambios a la versión propia». Solo los cambios aplicados se publican y se anuncian.</p></header>
+{secciones or '<p class="dif-ok">Su versión está al día: no hay diferencias con el texto oficial.</p>'}
+</article>"""
+    (SITE / "privado").mkdir(parents=True, exist_ok=True)
+    (SITE / "privado" / "diferencias.html").write_text(
+        pagina(f"Diferencias con la versión propia | {MARCA}", "Reporte privado de diferencias.", cuerpo, "../",
+               BASE_URL + "privado/diferencias.html", meta=meta), encoding="utf-8")
+    return len(difs)
+
+
+def conteo_datos(carpeta: str) -> int:
+    """Número de fichas guardadas en data/<carpeta>/*.json (sin cargarlas en el sitio)."""
+    n = 0
+    for f in (RAIZ / "data" / carpeta).glob("*.json") if (RAIZ / "data" / carpeta).exists() else []:
+        try:
+            n += len(json.loads(f.read_text(encoding="utf-8")))
+        except Exception:  # noqa: BLE001
+            pass
+    return n
+
 # ------------------------------------------------------------------ main
+NORMAS_P = []           # versión premium: leyes, decretos y resoluciones con página propia (contenido/normas/)
+AVISO_PRIVADO = []      # versión completa en el sitio privado: franja con el enlace al reporte de diferencias
+
+
 def main():
     for d, info in DOCINFO.items():
         DOCS[d] = json.loads((RAIZ / "data" / info["json"]).read_text(encoding="utf-8"))
@@ -1580,8 +1918,31 @@ def main():
             if not a["epigrafe"].strip():
                 a["epigrafe"] = "Sin epígrafe"
             ARTS[a["id"]] = a
+    if PROPIO:
+        preparar_propio()
+        if not GRATIS:
+            import contenido
+            NORMAS_P.extend(contenido.cargar_normas())
+            diseno.NORMAS_PROPIAS = bool(NORMAS_P)
+    elif os.environ.get("ET_SITIO_PRIVADO"):
+        try:
+            import contenido
+            n = len(contenido.diferencias(DOCS, {d: DOCINFO[d]["prefijo"] for d in contenido.DOCS_PROPIOS if d in DOCINFO}))
+            AVISO_PRIVADO.append('<div class="aviso-privado"><span>Versión completa · uso privado</span><a href="{p}privado/diferencias.html">'
+                                 + (f"{n} artículo{'s' if n != 1 else ''} con diferencias frente a su versión propia" if n else "Su versión propia está al día")
+                                 + " ›</a></div>")
+        except Exception as e:  # noqa: BLE001
+            print(f"Aviso privado: no se pudo calcular ({e})")
     REL.update(concordar(DOCS))
     TIPOREL.update(tipos_relacion(DOCS, REL))
+    if PROPIO:      # solo las relaciones que salen del texto (se descartan las concordancias del editor del normograma)
+        for x in list(REL):
+            for d2 in list(REL[x]):
+                REL[x][d2] = [y for y in REL[x][d2] if tipo_rel(x, y) != "concordancia"]
+                if not REL[x][d2]:
+                    del REL[x][d2]
+            if not REL[x]:
+                del REL[x]
     REFS.update(referencias_internas(DOCS))
     for _o, _lst in REFS.items():
         for _x in _lst:
@@ -1589,11 +1950,20 @@ def main():
     _orden = {a["id"]: i for d in DOCS.values() for i, a in enumerate(d["articulos"])}
     for _x in CITADO:
         CITADO[_x].sort(key=lambda y: _orden.get(y, 0))
-    cargar_doctrina()
-    cargar_jurisprudencia()
-    cargar_ctcp()
+    if not GRATIS:
+        cargar_doctrina()
+        cargar_jurisprudencia()
+        cargar_ctcp()
     meta = DOCS["et"]["meta"]
-    cambios = cambios_visibles(json.loads(CAMBIOS.read_text(encoding="utf-8")) if CAMBIOS.exists() else [])
+    if PROPIO:
+        import contenido
+        DETALLE.clear()
+        DETALLE.update(contenido.detalle_premium())
+        cambios = contenido.cambios_premium()
+        if GRATIS:      # la gratuita muestra solo los cambios de texto (portada y bitácora), sin enlaces
+            cambios = [c for c in cambios if c.get("nuevos") or c.get("modificados") or c.get("eliminados")]
+    else:
+        cambios = cambios_visibles(json.loads(CAMBIOS.read_text(encoding="utf-8")) if CAMBIOS.exists() else [])
     global INTRO
     if cambios:     # número de novedades de la última actualización (el menú lo muestra si fue hoy)
         x = dict(IDS_BITACORA.get(cambios[0].get("fecha", ""), {}), **cambios[0])
@@ -1615,13 +1985,13 @@ def main():
         (SITE / "CNAME").write_text(host + "\n")  # dominio propio para GitHub Pages
     graf = set()
     origen_graf = RAIZ / "data" / "graficas"
-    if origen_graf.exists() and any(origen_graf.iterdir()):
+    if not PROPIO and origen_graf.exists() and any(origen_graf.iterdir()):   # la versión propia transcribe las fórmulas
         shutil.copytree(origen_graf, SITE / "graficas", dirs_exist_ok=True)
         graf = {p.name for p in origen_graf.iterdir()}
-    for f in ("estilos.css", "app.js", "cuenta.js", "supabase.js", "mtc.js"):
+    for f in ("estilos.css", "app.js", "cuenta.js", "supabase.js", "mtc.js", "municipios.js") + (("marca-ep.css",) if GRATIS else ()):
         if (PLANTILLAS / f).exists():
             shutil.copy(PLANTILLAS / f, SITE / "assets" / f)
-    for sub in ("fonts", "fuentes"):     # tipografías propias y logos de las fuentes oficiales
+    for sub in ("fonts", "fuentes") + (("fonts-ep",) if GRATIS else ()):     # tipografías propias y logos de las fuentes oficiales
         if (PLANTILLAS / sub).exists():
             shutil.copytree(PLANTILLAS / sub, SITE / "assets" / sub, dirs_exist_ok=True)
     paginas_cuenta()
@@ -1639,15 +2009,19 @@ def main():
             conc = bloque_concordia(a, "../")
             if conc:
                 tipos.add("concordia")
-            bdoc = bloque_doctrina(a, "../")
+            if PROPIO:      # versión propia: todo va al menú «Referencias y anotaciones» del final del artículo
+                final, conc, tipos = menu_final(a, doc), "", set()
+            else:
+                final = ""
+            bdoc = "" if (GRATIS or PROPIO) else bloque_doctrina(a, "../")
             if bdoc:
                 tipos.add("doctrinadian")
                 conc += bdoc
-            bjur = bloque_jurisprudencia(a)
+            bjur = "" if (GRATIS or PROPIO) else bloque_jurisprudencia(a)
             if bjur:
                 tipos.add("jurce")
                 conc += bjur
-            bct = bloque_ctcp(a)
+            bct = "" if (GRATIS or PROPIO) else bloque_ctcp(a)
             if bct:
                 tipos.add("ctcp")
                 conc += bct
@@ -1666,13 +2040,13 @@ def main():
     <h1{' class="h1-largo"' if len(a['epigrafe']) > 95 else ''}>{titulo_bonito(oracion(a['epigrafe']).rstrip('.'))}</h1>
     {sellos(a, doc)}
   </header>
-  {diseno.panel_recorrido_240() if doc == "et" and a["numero"] == "240" else ""}
+  {paneles_recorrido(a, doc)}
   {panel_cifras(a, "../")}
   {barra_herramientas(tipos, url_dian)}
   {conc}
   <div class="cuerpo-norma" id="texto-vigente">
 {render_bloques(a['bloques'], '../', graf, doc)}
-  </div>
+  </div>{final}
   {nav}
 </article>"""
             nombre_doc = info["nombre"]
@@ -1717,7 +2091,7 @@ def main():
             busq.append([a["id"], a["numero"], oracion(a["epigrafe"]), texto_busqueda(a), 1 if a["derogado"] else 0,
                          ubicacion(a, doc), estado_norma(a, nmod, anio), [ncon, len(DOCT.get(a["id"], [])), len(JURA.get(a["id"], [])), nmod, len(CTCPA.get(a["id"], []))]])
         (SITE / "data" / f"busqueda-{doc}.json").write_text(json.dumps(busq, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-        anot = [[a["id"], " ".join(f"[{b['etiqueta']}] " + plano_html(b["html"]) for b in a["bloques"]
+        anot = [] if PROPIO else [[a["id"], " ".join(f"[{b['etiqueta']}] " + plano_html(b["html"]) for b in a["bloques"]
                                    if b["tipo"] == "seccion" and clasificar(b["etiqueta"]) != "anterior")] for a in A]
         (SITE / "data" / f"anotaciones-{doc}.json").write_text(json.dumps(anot, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
@@ -1852,7 +2226,7 @@ def main():
         "".join(f'<button type="button" class="atajo atajo-tema" data-q="{E(t)}">{E(t)}</button>' for t in ATAJOS_TEMA)
     # ---- Marco Técnico Contable (Ley 1314, DUR 2420, NIIF, Pymes, microempresas, NIA y conceptos del CTCP)
     MTC = None
-    if (RAIZ / "data" / "mtc" / "catalogo.json").exists():
+    if not PROPIO and (RAIZ / "data" / "mtc" / "catalogo.json").exists():
         try:
             import mtc_sitio
             MTC = mtc_sitio.Sitio(SITE, pagina, BASE_URL, meta, miles)
@@ -1868,12 +2242,12 @@ def main():
       <div class="segmentos" role="radiogroup" aria-label="Buscar en">
         <label><input type="radio" name="fuente" value="todo" checked> Todo</label>{radios}
       </div>
-      <label class="chk"><input type="checkbox" id="en-anotaciones"> Incluir notas, concordancias, doctrina y jurisprudencia</label>
+      {'' if GRATIS else f'<label class="chk"><input type="checkbox" id="en-anotaciones"> Incluir {"doctrina y jurisprudencia" if PROPIO else "notas, concordancias, doctrina y jurisprudencia"}</label>'}
       <label class="chk"><input type="checkbox" id="sin-derogados"> Excluir derogados</label>
     </div>
   </form>"""
     # ---- cifras de la portada: se recalculan en cada corrida con los datos sincronizados
-    r227 = diseno.res227_partes(DOCS["r227"]["articulos"])
+    r227 = diseno.res227_partes(DOCS["r227"]["articulos"]) if "r227" in DOCS else {"articulos": 0, "original": 0, "adicionados": 0, "anexos": 0}
     dur_arts = sum(1 for a in DOCS["dur"]["articulos"] if not a.get("anexo"))
     dur_anx = len(DOCS["dur"]["articulos"]) - dur_arts
     n_mtc = 0
@@ -1887,14 +2261,14 @@ def main():
     cifras_p = [
         (len(DOCS["et"]["articulos"]), "artículos del Estatuto Tributario", ""),
         (dur_arts, "artículos del DUR 1625 de 2016", f"y {plural(dur_anx, 'anexo', 'anexos')}" if dur_anx else ""),
-        (r227["articulos"], "artículos de la Resolución 227 de 2025",
+        (r227["articulos"] if "r227" in DOCINFO else 0, "artículos de la Resolución 227 de 2025",
          " · ".join(x for x in ((f"{miles(r227['original'])} del texto original y {miles(r227['adicionados'])} adicionados" if r227["adicionados"] else ""),
                                 plural(r227["anexos"], "anexo", "anexos") if r227["anexos"] else "") if x)),
         (n_rel, "concordancias entre normas", ""),
         (len(CONC), "conceptos y oficios de la DIAN", ""),
         (len(JUR), "sentencias del Consejo de Estado", ""),
         (len(CTCP), "conceptos del CTCP concordados con el Estatuto", ""),
-        (n_mtc, "conceptos y orientaciones del CTCP en el Marco Técnico Contable", ""),
+        (0 if PROPIO else n_mtc, "conceptos y orientaciones del CTCP en el Marco Técnico Contable", ""),
     ]
     # ---- artículo de muestra (240): hoja del códice y vista de la aplicación con sus datos reales
     a240 = por_num.get("240") or DOCS["et"]["articulos"][0]
@@ -1928,10 +2302,16 @@ def main():
                       __import__("diferencias").slug_fecha(c.get("fecha", "0000-00-00 00:00"))) for c in cambios[:3]],
         "cuenta": CUENTA_ACTIVA, "tg": TG_URL, "pestanas": pestanas, "indices": indices, "mtc": seccion_mtc,
     }
-    portada = diseno.portada(ctx)
+    if GRATIS:
+        ctx["url_premium"] = URL_PREMIUM
+        ctx["n_doc"], ctx["n_jur"] = conteo_datos("doctrina"), conteo_datos("jurisprudencia")
+        portada = diseno.portada_ep(ctx)
+    else:
+        portada = diseno.portada(ctx)
     (SITE / "index.html").write_text(pagina(
         f"Estatuto Tributario concordado con el DUR 1625 y la Resolución DIAN 227 | {MARCA}",
-        "Estatuto Tributario de Colombia, Decreto 1625 de 2016 y Resolución Única DIAN 227 de 2025 concordados: texto vigente, notas de vigencia, concordancias, doctrina DIAN y jurisprudencia, con búsqueda en vivo y actualización automática desde el normograma DIAN.",
+        ("Estatuto Tributario de Colombia, Decreto 1625 de 2016 y Resolución Única DIAN 227 de 2025 concordados: texto vigente, recorrido de reformas, reglamentación, doctrina DIAN, jurisprudencia del Consejo de Estado y conceptos del CTCP, con búsqueda en vivo." if PROPIO else
+         "Estatuto Tributario de Colombia, Decreto 1625 de 2016 y Resolución Única DIAN 227 de 2025 concordados: texto vigente, notas de vigencia, concordancias, doctrina DIAN y jurisprudencia, con búsqueda en vivo y actualización automática desde el normograma DIAN."),
         portada, "", BASE_URL, "pag-portada", meta=meta,
         extra_head='<script src="assets/mtc.js" defer></script>' if MTC else ""), encoding="utf-8")
     paginas_mtc = []
@@ -1954,6 +2334,13 @@ def main():
         (SITE / archivo).write_text(pagina(titulo, desc, cuerpo, "", BASE_URL + archivo, doc=doc, meta=meta), encoding="utf-8")
 
     pagina_advertencia(meta)
+    paginas_normas(meta)
+    if not PROPIO and os.environ.get("ET_SITIO_PRIVADO"):     # solo en el sitio privado (Cloudflare Access)
+        try:
+            n_dif = pagina_diferencias(meta)
+            print(f"Reporte de diferencias con la versión propia: {n_dif} artículos")
+        except Exception as e:  # noqa: BLE001 - el reporte nunca debe impedir publicar
+            print(f"Reporte de diferencias: no se pudo generar ({e})")
     notas_et = f'<div class="texto-norma notas-pie">{resolver(DOCS["et"]["notas_pie"], "", graf, "et")}</div>'
     pag_aux("et", DOCS["et"]["final"], notas_et, "Disposiciones finales y notas", "disposiciones-finales.html",
             f"Estatuto Tributario — disposiciones finales | {MARCA}", "Artículos segundo a cuarto del Decreto 624 de 1989 y notas de pie de página.")
@@ -1965,23 +2352,28 @@ def main():
                 f"{DOCINFO[d]['nombre']} — encabezado | {MARCA}", f"Encabezado, considerandos y resumen de notas de vigencia de {DOCINFO[d]['con_articulo']}.")
 
     items = [bitacora_entrada(c, abierta=(n == 0)) for n, c in enumerate(cambios)]
+    BAJADA_NOV = (('<p class="bajada">Aquí queda el registro de cada cambio en el texto del Estatuto'
+                   + (", del Decreto 1625 y de la Resolución 227" if not GRATIS else " y del Decreto 1625")
+                   + (" y de cada concepto DIAN, sentencia del Consejo de Estado y concepto del CTCP que se suma a la concordancia." if not GRATIS else ".")
+                   + f' Pulse <b>+</b> para ver el detalle de cada actualización.{"" if GRATIS else TG_NOV}</p>') if PROPIO else
+                  (f'<p class="bajada">Cada vez que el normograma DIAN publica una nueva versión del Estatuto, del Decreto 1625 o de la Resolución 227, o llegan conceptos y sentencias nuevos, el sitio se regenera y aquí queda el registro, con enlace a cada fuente. Pulse <b>+</b> para ver el detalle de cada actualización.{TG_NOV}</p>\n'
+                   '<p class="fecha-act"><span class="punto" aria-hidden="true"></span>Sincronización dos veces al día: 6:23 a. m. y 6:23 p. m.</p>'))
     if DETALLE:
         (SITE / "data" / "cambios").mkdir(parents=True, exist_ok=True)
         for k, v in DETALLE.items():
             (SITE / "data" / "cambios" / f"{k}.json").write_text(json.dumps(detalle_enlazado(v), ensure_ascii=False, separators=(",", ":")),
                                                                encoding="utf-8")
     suscr = ""
-    if CUENTA_ACTIVA or TG_URL:
+    if (CUENTA_ACTIVA or TG_URL) and not GRATIS:
         suscr = ('<aside class="suscr"><p class="suscr-t">Sabrá qué cambió antes que nadie</p><p>Un correo al día como máximo, solo cuando hay cambios.</p>'
                  + ('<button type="button" class="btn btn-prim btn-correo" data-abrir-cuenta data-boletin>Recibir las novedades por correo</button>' if CUENTA_ACTIVA else '')
                  + (f'<a class="btn btn-tg" href="{E(TG_URL)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>Unirme al canal de Telegram</a>' if TG_URL else '')
                  + '</aside>')
     nov = f"""<article class="articulo bitacora"><div class="bit-cab"><header class="art-cab"><p class="art-num">Al día, todos los días</p><h1>Bitácora de novedades</h1>
-<p class="bajada">Cada vez que el normograma DIAN publica una nueva versión del Estatuto, del Decreto 1625 o de la Resolución 227, o llegan conceptos y sentencias nuevos, el sitio se regenera y aquí queda el registro, con enlace a cada fuente. Pulse <b>+</b> para ver el detalle de cada actualización.{TG_NOV}</p>
-<p class="fecha-act"><span class="punto" aria-hidden="true"></span>Sincronización dos veces al día: 6:23 a. m. y 6:23 p. m.</p></header>{suscr}</div>
+{BAJADA_NOV}</header>{suscr}</div>
 {''.join(items) or '<p>Aún no se han detectado cambios desde la publicación inicial.</p>'}</article>
 <script>{BITACORA_JS}</script>"""
-    (SITE / "novedades.html").write_text(pagina(f"Novedades | {MARCA}", "Registro de artículos del Estatuto Tributario, el DUR 1625 y la Resolución 227 modificados según el normograma DIAN.",
+    (SITE / "novedades.html").write_text(pagina(f"Novedades | {MARCA}", ("Registro de los cambios en el texto del Estatuto Tributario y el DUR 1625." if GRATIS else "Registro de artículos del Estatuto Tributario, el DUR 1625 y la Resolución 227 modificados según el normograma DIAN."),
                                                 nov, "", BASE_URL + "novedades.html", meta=meta), encoding="utf-8")
 
     # ---- páginas de sentencias (relatoría tradicional): ficha + texto completo

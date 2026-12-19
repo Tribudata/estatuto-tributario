@@ -20,6 +20,10 @@ create table if not exists public.perfiles (
   actualizado           timestamptz not null default now()
 );
 
+-- ciudad (municipio de Colombia) o, si vive fuera, el país
+alter table public.perfiles add column if not exists ciudad text check (ciudad is null or char_length(ciudad) between 2 and 120);
+alter table public.perfiles add column if not exists pais   text check (pais is null or char_length(pais) between 2 and 60);
+
 -- token personal para darse de baja de las novedades con un clic (enlace de cada correo)
 alter table public.perfiles add column if not exists token_baja uuid not null default gen_random_uuid();
 create unique index if not exists perfiles_token_baja on public.perfiles (token_baja);
@@ -74,7 +78,8 @@ grant all on public.perfiles, public.planes to service_role;         -- reservad
 -- Vista para el administrador (solo desde el panel de Supabase): usuarios registrados con su perfil
 create or replace view public.registrados with (security_invoker = true) as
   select u.email, u.created_at as registrado, u.last_sign_in_at as ultimo_ingreso,
-         p.nombre, p.perfil, p.celular, p.acepta_comunicaciones, p.version_politica, coalesce(pl.plan, 'gratis') as plan
+         p.nombre, p.perfil, p.celular, p.acepta_comunicaciones, p.version_politica, coalesce(pl.plan, 'gratis') as plan,
+         p.ciudad, p.pais   -- al final: «create or replace view» solo admite columnas nuevas al final
   from auth.users u left join public.perfiles p on p.id = u.id left join public.planes pl on pl.usuario = u.id;
 revoke all on public.registrados from anon, authenticated;
 

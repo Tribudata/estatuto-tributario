@@ -1,0 +1,87 @@
+@font-face{font-family:"Fraunces Variable";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts-ep/fraunces-latin-wght-normal.woff2) format("woff2-variations")}
+@font-face{font-family:"Fraunces Variable";font-style:italic;font-weight:100 900;font-display:swap;src:url(fonts-ep/fraunces-latin-wght-italic.woff2) format("woff2-variations")}
+@font-face{font-family:"Manrope Variable";font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts-ep/manrope-latin-wght-normal.woff2) format("woff2-variations")}
+/* Versión gratuita en Estudio y Práctica TACI (estatuto.estudioypracticataci.com): identidad de marca E&P
+   sobre la misma aplicación. Colores del logo E&P (azul marino #042F66, azul #3579B6, verde azulado #027E9A,
+   azul pizarra #315F76), Fraunces en títulos y Manrope en el cuerpo. Se carga después de estilos.css. */
+html.marca-ep{
+  --navy:#042F66; --navy-2:#0A3F80; --navy-3:#3579B6; --navy-hondo:#021B3D;
+  --azul:#027E9A; --azul-fondo:#E2F1F4; --cian:#3BCCFF;
+  --oro:#027E9A; --oro-2:#027E9A; --oro-claro:#E2F1F4; --oro-tinta:#03697F; --cima:#027E9A;
+  --acento:#027E9A; --acento-tinta:#03697F; --acento-fondo:#E2F1F4; --anillo:rgba(2,126,154,.2);
+  --logo:#3579B6; --claim:#027E9A;
+  --fondo:#FFFFFF; --papel:#FFFFFF; --sup:#FFFFFF; --sup-2:#F4F7FA; --hover:#EEF3F7; --activo:#E2F1F4;
+  --tinta:#1A2433; --suave:#5A6678; --tenue:#7A8596;
+  --linea:#DCE3EB; --linea-2:#C9D3DE;
+  --titulo:#042F66; --enlace:#027E9A; --enlace-hover:#03697F;
+  --barra-fondo:rgba(255,255,255,.96); --barra-tinta:#042F66; --barra-linea:#DCE3EB;
+  --btn:#042F66; --btn-hover:#0A3F80; --btn-tinta:#FFFFFF;
+  --c-et:#042F66; --c-dur:#027E9A;
+  --serif:"Fraunces Variable","Fraunces",Georgia,serif;
+  --sans:"Manrope Variable","Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --r-placa:14px; --r-ctrl:8px;
+  --alto-barra:84px;
+}
+html.marca-ep[data-tema="oscuro"]{
+  --navy:#021B3D; --azul:#3BCCFF; --azul-fondo:rgba(59,204,255,.12); --acento:#3BCCFF; --acento-tinta:#5DD3FF;
+  --acento-fondo:rgba(59,204,255,.12); --anillo:rgba(59,204,255,.3); --logo:#3BCCFF; --cima:#3BCCFF; --oro:#3BCCFF; --oro-2:#3BCCFF;
+  --fondo:#0B1A2C; --papel:#0B1A2C; --sup:#102338; --sup-2:#0D1E31; --hover:#16304A; --activo:#1A3A57;
+  --tinta:#E9F0F7; --suave:#A5BBDB; --tenue:#7E93AE; --titulo:#FFFFFF; --enlace:#3BCCFF; --enlace-hover:#8FE3FF;
+  --linea:rgba(165,187,219,.16); --linea-2:rgba(165,187,219,.26);
+  --barra-fondo:rgba(11,26,44,.94); --barra-tinta:#E9F0F7; --barra-linea:rgba(165,187,219,.16);
+  --btn:#E9F0F7; --btn-hover:#FFFFFF; --btn-tinta:#042F66;
+  --c-et:#A5BBDB; --c-dur:#3BCCFF;
+}
+
+/* encabezado: logo E&P sobre blanco (mínimo 56 px de alto para que se lean las iniciales T A C I) */
+.marca-ep .marca-ep-enlace{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--titulo)}
+.marca-ep .marca-ep-enlace svg{height:58px;width:auto;display:block}
+.marca-ep .marca-ep-enlace .marca-txt{display:flex;flex-direction:column;padding-left:14px;border-left:1px solid rgba(4,47,102,.16);line-height:1.15}
+.marca-ep .marca-ep-enlace b{font:500 19px/1.15 var(--serif);color:var(--titulo)}
+.marca-ep .marca-ep-enlace small{font:600 12.5px/1.3 var(--sans);color:var(--acento);letter-spacing:.01em}
+[data-tema="oscuro"] .marca-ep-enlace svg .ep-amp{fill:#FFFFFF}
+[data-tema="oscuro"] .marca-ep-enlace svg .ep-ini{fill:#FFFFFF}
+[data-tema="oscuro"] .marca-ep-enlace svg .ep-fil{fill:#3BCCFF}
+@media (max-width:720px){.marca-ep .marca-ep-enlace svg{height:46px}.marca-ep .marca-ep-enlace .marca-txt{display:none}}
+
+/* pie en azul pizarra con el logo sobre azul y el lema sobre los pilares */
+.marca-ep .pie-ep{background:#315F76;color:#DCE8F2;margin-top:48px}
+.marca-ep .pie-ep a{color:#FFFFFF}
+.marca-ep .pie-ep .pie-in{max-width:1200px;margin:0 auto;padding:44px 32px 26px;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+.marca-ep .pie-ep svg{height:84px;width:auto;display:block}
+.marca-ep .pie-ep .lema-ep{display:block;max-width:380px;margin-top:14px;text-align:center}
+.marca-ep .pie-ep .lema-ep b{display:block;font:italic 500 23px/1.2 var(--serif);color:#5DD3FF}
+.marca-ep .pie-ep .lema-ep span{display:flex;justify-content:space-between;font:600 13.5px/1.6 var(--sans);color:#FFFFFF}
+.marca-ep .pie-ep .pie-col{display:flex;flex-direction:column;gap:8px;font-size:14.5px}
+.marca-ep .pie-ep .pie-col b{font:italic 500 19px var(--serif);color:#FFFFFF;padding-bottom:8px;border-bottom:1px solid #3BCCFF;margin-bottom:4px}
+.marca-ep .pie-ep .pie-nota{font-size:13px;color:#C9D9E6;margin-top:14px;max-width:420px}
+.marca-ep .pie-ep .pie-legal{border-top:1px solid rgba(255,255,255,.18);color:#C9D9E6}
+.marca-ep .pie-ep .pie-legal a{color:#FFFFFF}
+.marca-ep .pie-ep .franja-ep{display:flex;height:4px}
+.marca-ep .pie-ep .franja-ep i{flex:1}.marca-ep .pie-ep .franja-ep i:nth-child(1){background:#3579B6}
+.marca-ep .pie-ep .franja-ep i:nth-child(2){background:#042F66}.marca-ep .pie-ep .franja-ep i:nth-child(3){background:#027E9A}
+@media (max-width:860px){.marca-ep .pie-ep .pie-in{grid-template-columns:1fr}}
+
+/* portada de la versión gratuita */
+.marca-ep .heroe h1 em{color:var(--acento)}
+.marca-ep .ep-premium{margin:40px 0;padding:32px;border-radius:22px;background:linear-gradient(135deg,#021B3D,#315F76);color:#E9F0F7}
+.marca-ep .ep-premium h2{font:500 clamp(24px,3vw,34px)/1.15 var(--serif);color:#FFFFFF;margin:0 0 10px}
+.marca-ep .ep-premium h2 em{color:#3BCCFF}
+.marca-ep .ep-premium p{color:#A5BBDB;max-width:640px}
+.marca-ep .ep-premium ul{list-style:none;padding:0;margin:14px 0 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.marca-ep .ep-premium li{padding:10px 14px;border:1px solid rgba(165,187,219,.3);border-radius:10px;font-size:14.5px}
+.marca-ep .ep-premium .btn{background:#027E9A;color:#FFFFFF;border-color:#027E9A}
+.marca-ep .ep-premium .btn:hover{background:#03697F}
+.marca-ep .cta-sello{background:#E2F1F4;color:#03697F}
+.marca-ep .cta-prim{background:#027E9A;border-color:#027E9A}
+.marca-ep .cta-prim:hover{background:#03697F}
+.marca-ep .ad-lista li .ad-a{display:grid;grid-template-columns:235px 1fr;gap:18px;padding:18px 22px;color:var(--tinta)}
+@media (max-width:720px){.marca-ep .ad-lista li .ad-a{grid-template-columns:1fr;gap:4px}}
+/* ventana de registro con la identidad de E&P */
+.marca-ep .cta-logo-ep{display:flex;justify-content:center;margin:0 0 14px}
+.marca-ep .cta-logo-ep svg{height:60px;width:auto}
+.marca-ep .cta-cab h2{font-family:var(--serif);font-weight:500;color:var(--titulo)}
+.marca-ep .cta-google:hover{border-color:#027E9A}
+.marca-ep .cta-chk input,.marca-ep .cta-chk-obl input{accent-color:#027E9A}
+.marca-ep .menu-final details.desp{--c:#042F66}
+html.marca-ep[data-tema="oscuro"] .menu-final details.desp{--c:#9CC3FF}

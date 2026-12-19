@@ -25,7 +25,7 @@ on:
         default: false
   push:
     branches: [main]
-    paths: ["plantillas/**", "scripts/**", "data/*.json"]
+    paths: ["plantillas/**", "scripts/**", "data/*.json", "contenido/**"]
 
 permissions:
   contents: write
@@ -87,6 +87,23 @@ jobs:
           done
           git push
 
+      - name: Avisar al dueño las diferencias con la versión propia
+        # solo a usted (correo y/o Telegram privado); los usuarios no ven nada hasta que aplique el cambio
+        continue-on-error: true
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          AVISO_DUENO_CORREO: ${{ secrets.AVISO_DUENO_CORREO }}
+          AVISO_DUENO_TELEGRAM: ${{ secrets.AVISO_DUENO_TELEGRAM }}
+          ET_URL_PRIVADO: ${{ vars.URL_PRIVADO }}
+        run: |
+          python scripts/avisar_diferencias.py
+          git config user.name "tribudata-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/aviso_diferencias.json 2>/dev/null || true
+          git commit -m "Versión propia: aviso de diferencias" || echo "Sin avisos nuevos"
+          git pull --rebase --autostash -q && git push || echo "No se pudo guardar el estado del aviso"
+
       - name: ¿Publicar?
         id: decidir
         run: |
@@ -96,19 +113,53 @@ jobs:
             echo "publicar=false" >> "$GITHUB_OUTPUT"
           fi
 
+      # ---- Publicación en GitHub Pages (mientras vars.DESTINO no sea "cloudflare"): el sitio de siempre
       - name: Construir sitio
-        if: steps.decidir.outputs.publicar == 'true'
+        if: steps.decidir.outputs.publicar == 'true' && vars.DESTINO != 'cloudflare'
         run: python scripts/construir_sitio.py --base-url "${{ vars.BASE_URL || 'https://estatuto.tribudata.co/' }}"
 
       - name: Subir artefacto de Pages
-        if: steps.decidir.outputs.publicar == 'true'
+        if: steps.decidir.outputs.publicar == 'true' && vars.DESTINO != 'cloudflare'
         uses: actions/upload-pages-artifact@v3
         with:
           path: site
 
+      # ---- Publicación en Cloudflare Pages (vars.DESTINO = "cloudflare"): tres sitios
+      #   premium   → estatuto.tribudata.co            (versión propia, plan premium)
+      #   gratuito  → estatuto.estudioypracticataci.com (marca E&P: Estatuto + DUR 1625)
+      #   completo  → sitio privado tras Cloudflare Access (normograma completo y reporte de diferencias)
+      - name: Construir los tres sitios
+        if: steps.decidir.outputs.publicar == 'true' && vars.DESTINO == 'cloudflare'
+        env:
+          ET_URL_PREMIUM: ${{ vars.URL_PREMIUM || 'https://estatuto.tribudata.co/' }}
+          ET_URL_GRATUITO: ${{ vars.URL_GRATUITO || 'https://estatuto.estudioypracticataci.com/' }}
+        run: |
+          python scripts/construir_sitio.py --perfil premium  --salida site_premium  --base-url "$ET_URL_PREMIUM"
+          python scripts/construir_sitio.py --perfil gratuito --salida site_gratuito --base-url "$ET_URL_GRATUITO"
+          ET_SITIO_PRIVADO=1 python scripts/construir_sitio.py --perfil completo --salida site_completo --base-url "${{ vars.URL_PRIVADO || 'https://privado.invalid/' }}"
+          # el sitio privado nunca se indexa (además queda detrás de Cloudflare Access)
+          printf '/*\n  X-Robots-Tag: noindex, nofollow\n' > site_completo/_headers
+          printf 'User-agent: *\nDisallow: /\n' > site_completo/robots.txt
+          rm -f site_premium/CNAME site_gratuito/CNAME site_completo/CNAME
+          for d in site_premium site_gratuito site_completo; do echo "$d: $(find $d -type f | wc -l) archivos"; done
+
+      - name: Publicar en Cloudflare Pages
+        if: steps.decidir.outputs.publicar == 'true' && vars.DESTINO == 'cloudflare'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          publicar() {   # $1 carpeta, $2 proyecto de Cloudflare Pages (se crea la primera vez)
+            npx --yes wrangler@3 pages project create "$2" --production-branch=main >/dev/null 2>&1 || true
+            npx --yes wrangler@3 pages deploy "$1" --project-name="$2" --branch=main --commit-dirty=true
+          }
+          publicar site_premium  "${{ vars.CF_PROYECTO_PREMIUM  || 'estatuto-tribudata' }}"
+          publicar site_gratuito "${{ vars.CF_PROYECTO_GRATUITO || 'estatuto-ep' }}"
+          publicar site_completo "${{ vars.CF_PROYECTO_PRIVADO  || 'estatuto-privado' }}"
+
   publicar:
     needs: actualizar
-    if: needs.actualizar.outputs.publicar == 'true'
+    if: needs.actualizar.outputs.publicar == 'true' && vars.DESTINO != 'cloudflare'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -120,7 +171,7 @@ jobs:
   correo:
     # resumen de novedades por correo: una vez al día (corrida de las 6:23 p. m.), después de publicar el sitio,
     # o a mano desde "Run workflow" (envío real o prueba a un solo correo). Nunca afecta la publicación.
-    needs: [actualizar, publicar]
+    needs: [actualizar, publicar]   # con Cloudflare, «publicar» queda omitido y el correo igual sale
     if: always() && needs.actualizar.result == 'success' && ((github.event_name == 'schedule' && github.event.schedule == '23 23 * * *') || (github.event_name == 'workflow_dispatch' && (inputs.enviar_novedades || inputs.publicar_telegram || inputs.correo_prueba != '')))
     runs-on: ubuntu-latest
     steps:
